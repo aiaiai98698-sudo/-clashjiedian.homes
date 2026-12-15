@@ -1,0 +1,237 @@
+{
+  "auditedAt": "2026-12-15T06:53:17.201Z",
+  "v6Version": "V6.0 (2026-12-10)",
+  "domain": "https://clashjiedian.homes",
+  "candidateChecks": {
+    "htmlPages": 145,
+    "sitemapUrls": 143,
+    "sitemapExcludesSearchAnd404": true,
+    "sitemapHasValidLastmod": true,
+    "rssItems": 30,
+    "robotsAllowAll": true,
+    "twitterCardCount": 145,
+    "breadcrumbEnSlugs": 0,
+    "searchPageNoindex": true,
+    "notFoundPageNoindex": true
+  },
+  "defaultDevChecks": {
+    "robotsDisallowAll": true,
+    "sitemapUrlCount": 0,
+    "auditSeoDefaultPass": true
+  },
+  "uaSimulations": [
+    {
+      "crawler": "Googlebot",
+      "note": "Local ephemeral HTTP simulation only; not official remote crawler access.",
+      "probes": [
+        {
+          "path": "/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/nodes/hong-kong/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/brands/guangsuyun/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "contentType": "application/xml; charset=utf-8"
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "contentType": "text/plain; charset=utf-8"
+        },
+        {
+          "path": "/rss.xml",
+          "status": 200,
+          "contentType": "application/xml; charset=utf-8"
+        },
+        {
+          "path": "/og/clashjiedian-og.svg",
+          "status": 200,
+          "contentType": "image/svg+xml"
+        },
+        {
+          "path": "/pagefind/pagefind.js",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8"
+        },
+        {
+          "path": "/v6-missing-404/",
+          "status": 404,
+          "contentType": "text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "crawler": "bingbot",
+      "note": "Local ephemeral HTTP simulation only; not official remote crawler access.",
+      "probes": [
+        {
+          "path": "/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/nodes/hong-kong/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/brands/guangsuyun/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "contentType": "application/xml; charset=utf-8"
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "contentType": "text/plain; charset=utf-8"
+        },
+        {
+          "path": "/rss.xml",
+          "status": 200,
+          "contentType": "application/xml; charset=utf-8"
+        },
+        {
+          "path": "/og/clashjiedian-og.svg",
+          "status": 200,
+          "contentType": "image/svg+xml"
+        },
+        {
+          "path": "/pagefind/pagefind.js",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8"
+        },
+        {
+          "path": "/v6-missing-404/",
+          "status": 404,
+          "contentType": "text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "crawler": "Baiduspider",
+      "note": "Local ephemeral HTTP simulation only; not official remote crawler access.",
+      "probes": [
+        {
+          "path": "/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/nodes/hong-kong/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/brands/guangsuyun/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "contentType": "application/xml; charset=utf-8"
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "contentType": "text/plain; charset=utf-8"
+        },
+        {
+          "path": "/rss.xml",
+          "status": 200,
+          "contentType": "application/xml; charset=utf-8"
+        },
+        {
+          "path": "/og/clashjiedian-og.svg",
+          "status": 200,
+          "contentType": "image/svg+xml"
+        },
+        {
+          "path": "/pagefind/pagefind.js",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8"
+        },
+        {
+          "path": "/v6-missing-404/",
+          "status": 404,
+          "contentType": "text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "crawler": "yisouspider",
+      "note": "Local ephemeral HTTP simulation only; not official remote crawler access.",
+      "probes": [
+        {
+          "path": "/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/nodes/hong-kong/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/brands/guangsuyun/",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "contentType": "application/xml; charset=utf-8"
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "contentType": "text/plain; charset=utf-8"
+        },
+        {
+          "path": "/rss.xml",
+          "status": 200,
+          "contentType": "application/xml; charset=utf-8"
+        },
+        {
+          "path": "/og/clashjiedian-og.svg",
+          "status": 200,
+          "contentType": "image/svg+xml"
+        },
+        {
+          "path": "/pagefind/pagefind.js",
+          "status": 200,
+          "contentType": "application/javascript; charset=utf-8"
+        },
+        {
+          "path": "/v6-missing-404/",
+          "status": 404,
+          "contentType": "text/html; charset=utf-8"
+        }
+      ]
+    }
+  ],
+  "deploymentConfigs": {
+    "nodeVersion22": true,
+    "enginesNodeGte20": true,
+    "cfHeadersCleanNoNoindex": true,
+    "apacheHtaccessReady": true,
+    "apacheVhostReady": true,
+    "liveDeploymentVerified": "BLOCKED (awaiting external hosting & production DNS authorization)"
+  },
+  "blockers": []
+}

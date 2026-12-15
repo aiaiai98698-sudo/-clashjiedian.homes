@@ -1,0 +1,78 @@
+{
+  "cores": [
+    {
+      "coreId": "mihomo",
+      "name": "Mihomo（原 Clash.Meta）",
+      "aliases": ["Clash.Meta", "Clash Meta", "mihomo"],
+      "configFormat": "Clash YAML",
+      "supportedProtocols": ["Shadowsocks", "VMess", "VLESS", "Trojan", "Hysteria", "Hysteria 2", "TUIC", "WireGuard", "SOCKS5", "HTTP"],
+      "notes": "原 Clash 内核停止维护后，Mihomo 成为桌面与路由器规则客户端的主流延续内核。具体字段（如 dialer-proxy、tfo、reality-opts 等）须依据实际 Mihomo 内核版本核对。",
+      "canonicalUrl": "/network/mihomo/"
+    },
+    {
+      "coreId": "clash-legacy",
+      "name": "Clash 原版内核（已停止维护）",
+      "aliases": ["Clash Core", "Clash Premium"],
+      "configFormat": "Clash YAML（旧版字段子集）",
+      "supportedProtocols": ["Shadowsocks", "VMess", "Trojan", "SOCKS5", "HTTP"],
+      "notes": "已停止官方维护，原生不支持 VLESS、Hysteria 2 等新协议及 Mihomo 扩展配置字段；导入含 VLESS 的新版 YAML 订阅通常会报错。",
+      "canonicalUrl": "/network/mihomo/"
+    },
+    {
+      "coreId": "xray",
+      "name": "Xray-core",
+      "aliases": ["Xray"],
+      "configFormat": "Xray JSON / 节点分享 URI",
+      "supportedProtocols": ["VLESS", "VLESS-Reality", "VMess", "Trojan", "Shadowsocks", "SOCKS5"],
+      "notes": "v2rayN、v2rayNG、v2rayA 等客户端常用核心之一，与 Mihomo YAML 配置格式不同，但同样可处理主流节点协议（视具体客户端导入解析器而定）。",
+      "canonicalUrl": "/protocols/"
+    },
+    {
+      "coreId": "sing-box",
+      "name": "sing-box 通用代理平台",
+      "aliases": ["sing-box"],
+      "configFormat": "sing-box JSON",
+      "supportedProtocols": ["Shadowsocks", "VMess", "VLESS", "Trojan", "Hysteria", "Hysteria 2", "TUIC", "ShadowTLS"],
+      "notes": "采用严格 JSON 配置结构（inbounds / outbounds / route / dns）。官方图形客户端与 Karing、Hiddify 等客户端采用，不支持未经转换的 Clash YAML 覆写脚本。",
+      "canonicalUrl": "/protocols/"
+    }
+  ],
+  "protocols": [
+    {
+      "protocolId": "vless",
+      "name": "VLESS（含 Reality 传输）",
+      "category": "代理传输协议",
+      "transport": "TCP / gRPC / WebSocket / Reality / TLS",
+      "coresSupporting": ["Mihomo (1.15+)", "Xray-core", "sing-box"],
+      "legacyClashSupport": false,
+      "notes": "轻量化无状态验证协议，常与 TLS 或 Reality 搭配。原版 Clash 内核不支持 VLESS，必须使用基于 Mihomo、Xray 或 sing-box 的现代客户端。"
+    },
+    {
+      "protocolId": "trojan",
+      "name": "Trojan",
+      "category": "代理传输协议",
+      "transport": "TLS over TCP",
+      "coresSupporting": ["Mihomo", "Clash Legacy", "Xray-core", "sing-box"],
+      "legacyClashSupport": true,
+      "notes": "基于 TLS 握手特征设计的协议，主流内核与客户端普遍支持；但支持 Trojan 不代表一定能导入某品牌的专属客户端套餐。"
+    },
+    {
+      "protocolId": "shadowsocks",
+      "name": "Shadowsocks (SS)",
+      "category": "加密代理协议",
+      "transport": "TCP / UDP（AEAD / 2022 加密套件）",
+      "coresSupporting": ["Mihomo", "Clash Legacy", "Xray-core", "sing-box"],
+      "legacyClashSupport": true,
+      "notes": "早期广泛部署的代理协议，在机场早期订阅与测速图（如 2026-08-11 批次多数 SS 节点）中常见。Shadowsocks-2022 新加密方式需现代内核支持。"
+    },
+    {
+      "protocolId": "hysteria2",
+      "name": "Hysteria 2",
+      "category": "基于 QUIC 的代理协议",
+      "transport": "QUIC (UDP)",
+      "coresSupporting": ["Mihomo (1.16+)", "sing-box (1.5+)"],
+      "legacyClashSupport": false,
+      "notes": "基于 UDP/QUIC 协议族设计，在高丢包环境下具有特定拥塞控制机制，但受部分运营商 UDP QoS 或防火墙策略影响较大；旧版 Clash 与 Hysteria v1 不兼容。"
+    }
+  ]
+}

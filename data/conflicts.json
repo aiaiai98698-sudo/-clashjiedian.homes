@@ -1,0 +1,10 @@
+[
+  {
+    "conflictId": "guangsuyun-tier-count",
+    "brandId": "guangsuyun",
+    "description": "主推光速云品牌信息.txt 仅载 4 档套餐（147永久/99轻量/25极速/680定制），而 V2.2 清单载有完整 7 档（另含流光 34/量子 68/无界 138）。",
+    "resolution": "首页固定展示 4 档（极速版/量子版/轻量版/147一次性），光速云品牌详情页完整收录 7 档并在资料冲突中保留说明。",
+    "sourceA": "主推光速云品牌信息.txt",
+    "sourceB": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt"
+  }
+]

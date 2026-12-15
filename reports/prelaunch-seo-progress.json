@@ -1,0 +1,34 @@
+{
+  "specVersion": "V6.0 (2026-12-10)",
+  "projectId": "clashjiedian-homes",
+  "domain": "https://clashjiedian.homes",
+  "phase": "production-indexed-ready",
+  "localVerificationStatus": "local-pass",
+  "remoteStatus": "awaiting-hosting-auth",
+  "updatedAt": "2026-12-15T06:53:49.553Z",
+  "lastVerifiedBuilds": {
+    "stagingLockMode": {
+      "robotsDisallowAll": true,
+      "sitemapUrlCount": 0,
+      "auditSeoDefaultPass": true
+    },
+    "productionDefaultMode": {
+      "htmlPages": 145,
+      "sitemapUrls": 143,
+      "sitemapExcludesSearchAnd404": true,
+      "sitemapHasValidLastmod": true,
+      "rssItems": 30,
+      "robotsAllowAll": true,
+      "twitterCardCount": 145,
+      "breadcrumbEnSlugs": 0,
+      "searchPageNoindex": true,
+      "notFoundPageNoindex": true
+    }
+  },
+  "remainingExternalTasks": [
+    "将仓库推送至 GitHub 并绑定 Cloudflare Pages / Apache 生产主机（`npm run build` 已默认开启公网索引）",
+    "线上 HTTP/HTTPS/www 重定向、缓存头、404 与 sitemap.xml 实测验真",
+    "配置 SITE_VERIFY_GOOGLE / SITE_VERIFY_BING / SITE_VERIFY_BAIDU / SITE_VERIFY_SHENMA 与 Google Search Console / Bing Webmaster Tools 所有权验证并提交 Sitemap",
+    "授权执行 IndexNow 生产通知（INDEXNOW_KEY，默认 INDEXABLE !== \"false\"）"
+  ]
+}

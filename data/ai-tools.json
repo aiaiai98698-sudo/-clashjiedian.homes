@@ -1,0 +1,2076 @@
+[
+  {
+    "toolId": "ai-chatgpt",
+    "code": "AI-001",
+    "name": "ChatGPT",
+    "category": "对话助手",
+    "provider": "OpenAI",
+    "officialUrl": "https://chatgpt.com/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://chatgpt.com/pricing/",
+      "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories"
+    ],
+    "seoTitle": "ChatGPT｜ChatGPT文件分析、功能与使用条件详解",
+    "h1": "ChatGPT完整指南：对话助手功能、使用方法及费用条件",
+    "metaDescription": "通用对话、写作、文件分析及多模态任务平台；实际功能依套餐、模型和入口而异。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/chatgpt/",
+    "keywords": [
+      "ChatGPT官网",
+      "ChatGPT Plus",
+      "ChatGPT文件分析",
+      "ChatGPT登录失败",
+      "ChatGPT额度",
+      "ChatGPT与Claude区别",
+      "ChatGPT使用教程",
+      "ChatGPT功能介绍",
+      "ChatGPT收费规则",
+      "ChatGPT官方入口",
+      "ChatGPT常见问题",
+      "ChatGPT使用条件"
+    ],
+    "answerFirst": "ChatGPT：通用对话、写作、文件分析及多模态任务平台；实际功能依套餐、模型和入口而异。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "订阅权益不等于API余额；地区、年龄、账号、组织策略均可能限制功能。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "ChatGPT是什么，主要用来做什么？",
+        "answer": "通用对话、写作、文件分析及多模态任务平台；实际功能依套餐、模型和入口而异。"
+      },
+      {
+        "question": "如何评估ChatGPT是否适合实际任务？",
+        "answer": "用公开资料完成文章提纲、文件摘要和事实核查；保留原文引用。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用ChatGPT前有哪些条件需要检查？",
+        "answer": "订阅权益不等于API余额；地区、年龄、账号、组织策略均可能限制功能。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-claude",
+    "code": "AI-002",
+    "name": "Claude",
+    "category": "对话助手",
+    "provider": "Anthropic",
+    "officialUrl": "https://claude.ai/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://www.anthropic.com/legal/supported-regions"
+    ],
+    "seoTitle": "Claude｜Claude付费版、功能与使用条件详解",
+    "h1": "Claude完整指南：对话助手功能、使用方法及费用条件",
+    "metaDescription": "面向文本推理、文档理解、写作和知识工作的助手，与Claude Code及API分别管理。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/claude/",
+    "keywords": [
+      "Claude官网",
+      "Claude文档分析",
+      "Claude付费版",
+      "Claude使用限制",
+      "Claude与ChatGPT",
+      "Claude登录问题",
+      "Claude使用教程",
+      "Claude功能介绍",
+      "Claude收费规则",
+      "Claude官方入口",
+      "Claude常见问题",
+      "Claude使用条件"
+    ],
+    "answerFirst": "Claude：面向文本推理、文档理解、写作和知识工作的助手，与Claude Code及API分别管理。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "支持地区及产品权限应查看官方政策；长文输出不等于事实可靠。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Claude是什么，主要用来做什么？",
+        "answer": "面向文本推理、文档理解、写作和知识工作的助手，与Claude Code及API分别管理。"
+      },
+      {
+        "question": "如何评估Claude是否适合实际任务？",
+        "answer": "上传获准使用的资料，要求逐条引用出处，再进行文稿修订。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Claude前有哪些条件需要检查？",
+        "answer": "支持地区及产品权限应查看官方政策；长文输出不等于事实可靠。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-gemini",
+    "code": "AI-003",
+    "name": "Gemini",
+    "category": "对话助手",
+    "provider": "Google",
+    "officialUrl": "https://gemini.google.com/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://deepmind.google/models/gemini/",
+      "https://support.google.com/gemini/answer/13575153",
+      "https://support.google.com/gemini/answer/14579026"
+    ],
+    "seoTitle": "Gemini｜Gemini会员、功能与使用条件详解",
+    "h1": "Gemini完整指南：对话助手功能、使用方法及费用条件",
+    "metaDescription": "Google的通用AI助手；与Gemini模型、AI Studio及Workspace集成产品属于不同入口。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/gemini/",
+    "keywords": [
+      "Gemini官网",
+      "Gemini App",
+      "Gemini会员",
+      "Gemini文件分析",
+      "Gemini地区限制",
+      "Gemini与ChatGPT",
+      "Gemini使用教程",
+      "Gemini功能介绍",
+      "Gemini收费规则",
+      "Gemini官方入口",
+      "Gemini常见问题",
+      "Gemini使用条件"
+    ],
+    "answerFirst": "Gemini：Google的通用AI助手；与Gemini模型、AI Studio及Workspace集成产品属于不同入口。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "网页、App、Workspace及API的地区和账户条件不同。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Gemini是什么，主要用来做什么？",
+        "answer": "Google的通用AI助手；与Gemini模型、AI Studio及Workspace集成产品属于不同入口。"
+      },
+      {
+        "question": "如何评估Gemini是否适合实际任务？",
+        "answer": "用同一份公开文档比较摘要、来源及多模态理解；分别记录网页版与移动端。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Gemini前有哪些条件需要检查？",
+        "answer": "网页、App、Workspace及API的地区和账户条件不同。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-grok",
+    "code": "AI-004",
+    "name": "Grok",
+    "category": "对话助手",
+    "provider": "xAI（品牌与主体变化待核验）",
+    "officialUrl": "https://grok.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Grok｜Grok会员、功能与使用条件详解",
+    "h1": "Grok完整指南：对话助手功能、使用方法及费用条件",
+    "metaDescription": "通用问答与信息分析助手；与X平台的入口、权限应分别研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/grok/",
+    "keywords": [
+      "Grok官网",
+      "Grok搜索",
+      "Grok会员",
+      "Grok与ChatGPT",
+      "Grok图片功能",
+      "Grok账号问题",
+      "Grok使用教程",
+      "Grok功能介绍",
+      "Grok收费规则",
+      "Grok官方入口",
+      "Grok常见问题",
+      "Grok使用条件"
+    ],
+    "answerFirst": "Grok：通用问答与信息分析助手；与X平台的入口、权限应分别研究。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "社交平台信息并不一定可靠；主体名称、功能与价格需核对。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Grok是什么，主要用来做什么？",
+        "answer": "通用问答与信息分析助手；与X平台的入口、权限应分别研究。"
+      },
+      {
+        "question": "如何评估Grok是否适合实际任务？",
+        "answer": "以同一新闻问题核对原始发布时间和来源，而非仅看回答速度。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Grok前有哪些条件需要检查？",
+        "answer": "社交平台信息并不一定可靠；主体名称、功能与价格需核对。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-deepseek",
+    "code": "AI-005",
+    "name": "DeepSeek",
+    "category": "对话助手",
+    "provider": "深度求索",
+    "officialUrl": "https://chat.deepseek.com/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://api-docs.deepseek.com/guides/build_a_chatbot/"
+    ],
+    "seoTitle": "DeepSeek｜DeepSeek联网搜索、功能与使用条件详解",
+    "h1": "DeepSeek完整指南：对话助手功能、使用方法及费用条件",
+    "metaDescription": "提供对话、推理及编程相关能力，另有开发者API。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/deepseek/",
+    "keywords": [
+      "DeepSeek官网",
+      "DeepSeek深度思考",
+      "DeepSeek联网搜索",
+      "DeepSeek API",
+      "DeepSeek与ChatGPT",
+      "DeepSeek服务器繁忙",
+      "DeepSeek使用教程",
+      "DeepSeek功能介绍",
+      "DeepSeek收费规则",
+      "DeepSeek官方入口",
+      "DeepSeek常见问题",
+      "DeepSeek使用条件"
+    ],
+    "answerFirst": "DeepSeek：提供对话、推理及编程相关能力，另有开发者API。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "网页额度、API计费与开放模型许可证不能混为一谈。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "DeepSeek是什么，主要用来做什么？",
+        "answer": "提供对话、推理及编程相关能力，另有开发者API。"
+      },
+      {
+        "question": "如何评估DeepSeek是否适合实际任务？",
+        "answer": "用可验证的数学、代码和资料摘要任务比较结果；API成本独立计算。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用DeepSeek前有哪些条件需要检查？",
+        "answer": "网页额度、API计费与开放模型许可证不能混为一谈。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-kimi",
+    "code": "AI-006",
+    "name": "Kimi",
+    "category": "对话助手",
+    "provider": "月之暗面",
+    "officialUrl": "https://www.kimi.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Kimi｜Kimi论文阅读、功能与使用条件详解",
+    "h1": "Kimi完整指南：对话助手功能、使用方法及费用条件",
+    "metaDescription": "中文知识工作助手，重点研究长文档、资料整理及复杂任务的适用性。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/kimi/",
+    "keywords": [
+      "Kimi官网",
+      "Kimi长文档",
+      "Kimi论文阅读",
+      "Kimi会员",
+      "Kimi与DeepSeek",
+      "Kimi文件上传",
+      "Kimi使用教程",
+      "Kimi功能介绍",
+      "Kimi收费规则",
+      "Kimi官方入口",
+      "Kimi常见问题",
+      "Kimi使用条件"
+    ],
+    "answerFirst": "Kimi：中文知识工作助手，重点研究长文档、资料整理及复杂任务的适用性。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "实际文件容量及模型权限按产品页面确认；不上传未经许可的公司资料。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Kimi是什么，主要用来做什么？",
+        "answer": "中文知识工作助手，重点研究长文档、资料整理及复杂任务的适用性。"
+      },
+      {
+        "question": "如何评估Kimi是否适合实际任务？",
+        "answer": "用带页码的文档验证提取事实、表格和引用，记录是否遗漏。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Kimi前有哪些条件需要检查？",
+        "answer": "实际文件容量及模型权限按产品页面确认；不上传未经许可的公司资料。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-qwen",
+    "code": "AI-007",
+    "name": "千问（Qwen）",
+    "category": "对话助手",
+    "provider": "阿里巴巴",
+    "officialUrl": "https://www.qianwen.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "千问（Qwen）｜Qwen Chat、功能与使用条件详解",
+    "h1": "千问（Qwen）完整指南：对话助手功能、使用方法及费用条件",
+    "metaDescription": "中文通用AI助手；Qwen模型家族、国际对话入口与云端开发平台分别管理。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/qwen/",
+    "keywords": [
+      "千问官网",
+      "通义千问",
+      "Qwen Chat",
+      "Qwen API",
+      "千问与DeepSeek",
+      "Qwen本地部署",
+      "千问使用教程",
+      "千问功能介绍",
+      "千问收费规则",
+      "千问官方入口",
+      "千问常见问题",
+      "千问使用条件"
+    ],
+    "answerFirst": "千问（Qwen）：中文通用AI助手；Qwen模型家族、国际对话入口与云端开发平台分别管理。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不要把开放权重模型许可直接套用于网页版服务。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "千问是什么，主要用来做什么？",
+        "answer": "中文通用AI助手；Qwen模型家族、国际对话入口与云端开发平台分别管理。"
+      },
+      {
+        "question": "如何评估千问是否适合实际任务？",
+        "answer": "比较中文文稿、表格理解及任务回答；分别记录国内外入口。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用千问前有哪些条件需要检查？",
+        "answer": "不要把开放权重模型许可直接套用于网页版服务。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-doubao",
+    "code": "AI-008",
+    "name": "豆包",
+    "category": "对话助手",
+    "provider": "字节跳动",
+    "officialUrl": "https://www.doubao.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "豆包｜豆包语音、功能与使用条件详解",
+    "h1": "豆包完整指南：对话助手功能、使用方法及费用条件",
+    "metaDescription": "面向中文对话、内容创作和多模态应用；开发者服务须单独研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/doubao/",
+    "keywords": [
+      "豆包官网",
+      "豆包AI写作",
+      "豆包语音",
+      "豆包文件分析",
+      "豆包与千问",
+      "豆包会员",
+      "豆包使用教程",
+      "豆包功能介绍",
+      "豆包收费规则",
+      "豆包官方入口",
+      "豆包常见问题",
+      "豆包使用条件"
+    ],
+    "answerFirst": "豆包：面向中文对话、内容创作和多模态应用；开发者服务须单独研究。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "网页、手机、企业及API的模型能力和使用权限可能不同。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "豆包是什么，主要用来做什么？",
+        "answer": "面向中文对话、内容创作和多模态应用；开发者服务须单独研究。"
+      },
+      {
+        "question": "如何评估豆包是否适合实际任务？",
+        "answer": "以同一中文客服问题、文案与图片任务检查内容可用性。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用豆包前有哪些条件需要检查？",
+        "answer": "网页、手机、企业及API的模型能力和使用权限可能不同。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-yuanbao",
+    "code": "AI-009",
+    "name": "腾讯元宝",
+    "category": "对话助手",
+    "provider": "腾讯",
+    "officialUrl": "https://yuanbao.tencent.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "腾讯元宝｜元宝AI搜索、功能与使用条件详解",
+    "h1": "腾讯元宝完整指南：对话助手功能、使用方法及费用条件",
+    "metaDescription": "中文AI助手，适合研究日常问答、文档及腾讯生态相关入口。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/yuanbao/",
+    "keywords": [
+      "腾讯元宝官网",
+      "元宝文档分析",
+      "元宝AI搜索",
+      "元宝与豆包",
+      "元宝模型选择",
+      "元宝手机端",
+      "腾讯元宝使用教程",
+      "腾讯元宝功能介绍",
+      "腾讯元宝收费规则",
+      "腾讯元宝官方入口",
+      "腾讯元宝常见问题",
+      "腾讯元宝使用条件"
+    ],
+    "answerFirst": "腾讯元宝：中文AI助手，适合研究日常问答、文档及腾讯生态相关入口。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不能假定所有腾讯服务数据均可被助手读取。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "腾讯元宝是什么，主要用来做什么？",
+        "answer": "中文AI助手，适合研究日常问答、文档及腾讯生态相关入口。"
+      },
+      {
+        "question": "如何评估腾讯元宝是否适合实际任务？",
+        "answer": "验证公开文章摘要和事实出处；区分工具输出与原文观点。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用腾讯元宝前有哪些条件需要检查？",
+        "answer": "不能假定所有腾讯服务数据均可被助手读取。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-microsoft-copilot",
+    "code": "AI-010",
+    "name": "Microsoft Copilot",
+    "category": "办公翻译",
+    "provider": "Microsoft",
+    "officialUrl": "https://copilot.microsoft.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Microsoft Copilot｜Microsoft 365 Copilot、功能与使用条件详解",
+    "h1": "Microsoft Copilot完整指南：办公翻译功能、使用方法及费用条件",
+    "metaDescription": "微软AI助手；消费版、Microsoft 365 Copilot与GitHub Copilot为不同产品。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/microsoft-copilot/",
+    "keywords": [
+      "Microsoft Copilot官网",
+      "Copilot与ChatGPT",
+      "Microsoft 365 Copilot",
+      "Copilot办公",
+      "Copilot账号",
+      "Copilot订阅",
+      "Microsoft Copilot使用教程",
+      "Microsoft Copilot功能介绍",
+      "Microsoft Copilot收费规则",
+      "Microsoft Copilot官方入口",
+      "Microsoft Copilot常见问题",
+      "Microsoft Copilot使用条件"
+    ],
+    "answerFirst": "Microsoft Copilot：微软AI助手；消费版、Microsoft 365 Copilot与GitHub Copilot为不同产品。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "工作账户、许可和租户权限决定办公数据访问范围。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Microsoft Copilot是什么，主要用来做什么？",
+        "answer": "微软AI助手；消费版、Microsoft 365 Copilot与GitHub Copilot为不同产品。"
+      },
+      {
+        "question": "如何评估Microsoft Copilot是否适合实际任务？",
+        "answer": "分别研究网页问答与获授权的办公文档工作流。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Microsoft Copilot前有哪些条件需要检查？",
+        "answer": "工作账户、许可和租户权限决定办公数据访问范围。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-codex",
+    "code": "AI-011",
+    "name": "OpenAI Codex",
+    "category": "编程开发",
+    "provider": "OpenAI",
+    "officialUrl": "https://github.com/openai/codex",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://github.com/openai/codex",
+      "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+      "https://learn.chatgpt.com/docs/pricing"
+    ],
+    "seoTitle": "OpenAI Codex｜Codex使用教程、功能与使用条件详解",
+    "h1": "OpenAI Codex完整指南：编程开发功能、使用方法及费用条件",
+    "metaDescription": "编码代理；支持终端工作流，其他产品形态和权限按官方说明核对。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/codex/",
+    "keywords": [
+      "Codex CLI",
+      "Codex官网",
+      "Codex使用教程",
+      "Codex额度",
+      "Codex与Antigravity",
+      "Codex Astro建站",
+      "OpenAI Codex使用教程",
+      "OpenAI Codex功能介绍",
+      "OpenAI Codex收费规则",
+      "OpenAI Codex官方入口",
+      "OpenAI Codex常见问题",
+      "OpenAI Codex使用条件"
+    ],
+    "answerFirst": "OpenAI Codex：编码代理；支持终端工作流，其他产品形态和权限按官方说明核对。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "ChatGPT额度和API key计费分开；禁止默认部署或提交生产代码。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "OpenAI Codex是什么，主要用来做什么？",
+        "answer": "编码代理；支持终端工作流，其他产品形态和权限按官方说明核对。"
+      },
+      {
+        "question": "如何评估OpenAI Codex是否适合实际任务？",
+        "answer": "在隔离工作区执行读取项目、修改组件、运行测试及diff审查；以真实构建报告验收。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用OpenAI Codex前有哪些条件需要检查？",
+        "answer": "ChatGPT额度和API key计费分开；禁止默认部署或提交生产代码。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-antigravity",
+    "code": "AI-012",
+    "name": "Google Antigravity",
+    "category": "编程开发",
+    "provider": "Google",
+    "officialUrl": "https://antigravity.google/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://antigravity.google/docs/overview/",
+      "https://antigravity.google/pricing",
+      "https://antigravity.google/docs/models/"
+    ],
+    "seoTitle": "Google Antigravity｜Antigravity建站、功能与使用条件详解",
+    "h1": "Google Antigravity完整指南：编程开发功能、使用方法及费用条件",
+    "metaDescription": "面向代理式软件开发的产品体系，包含应用、CLI及IDE扩展等形态。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/antigravity/",
+    "keywords": [
+      "Antigravity反重力",
+      "Antigravity下载",
+      "Antigravity建站",
+      "Antigravity额度",
+      "Antigravity模型选择",
+      "Antigravity与Codex",
+      "Google Antigravity使用教程",
+      "Google Antigravity功能介绍",
+      "Google Antigravity收费规则",
+      "Google Antigravity官方入口",
+      "Google Antigravity常见问题",
+      "Google Antigravity使用条件"
+    ],
+    "answerFirst": "Google Antigravity：面向代理式软件开发的产品体系，包含应用、CLI及IDE扩展等形态。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "具体模型、额度和执行权限随账户及版本变化；不可凭旧截图断言。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Google Antigravity是什么，主要用来做什么？",
+        "answer": "面向代理式软件开发的产品体系，包含应用、CLI及IDE扩展等形态。"
+      },
+      {
+        "question": "如何评估Google Antigravity是否适合实际任务？",
+        "answer": "对Astro或VitePress项目先审计、再修改、执行浏览器及构建测试；写入阶段进度。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Google Antigravity前有哪些条件需要检查？",
+        "answer": "具体模型、额度和执行权限随账户及版本变化；不可凭旧截图断言。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-claude-code",
+    "code": "AI-013",
+    "name": "Claude Code",
+    "category": "编程开发",
+    "provider": "Anthropic",
+    "officialUrl": "https://code.claude.com/docs/en/overview",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://code.claude.com/docs/en/overview",
+      "https://www.anthropic.com/legal/supported-regions"
+    ],
+    "seoTitle": "Claude Code｜Claude Code额度、功能与使用条件详解",
+    "h1": "Claude Code完整指南：编程开发功能、使用方法及费用条件",
+    "metaDescription": "面向代码仓库的开发代理，终端及编辑器等入口按文档使用。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/claude-code/",
+    "keywords": [
+      "Claude Code安装",
+      "Claude Code教程",
+      "Claude Code额度",
+      "Claude Code代码审计",
+      "Claude Code与Codex",
+      "Claude Code权限",
+      "Claude Code使用教程",
+      "Claude Code功能介绍",
+      "Claude Code收费规则",
+      "Claude Code官方入口",
+      "Claude Code常见问题",
+      "Claude Code使用条件"
+    ],
+    "answerFirst": "Claude Code：面向代码仓库的开发代理，终端及编辑器等入口按文档使用。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "CLI登录、API key、权限批准及费用不能与Claude网页默认等同。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Claude Code是什么，主要用来做什么？",
+        "answer": "面向代码仓库的开发代理，终端及编辑器等入口按文档使用。"
+      },
+      {
+        "question": "如何评估Claude Code是否适合实际任务？",
+        "answer": "先阅读仓库规范，提出改动计划，再执行有限文件修改和测试。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Claude Code前有哪些条件需要检查？",
+        "answer": "CLI登录、API key、权限批准及费用不能与Claude网页默认等同。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-cursor",
+    "code": "AI-014",
+    "name": "Cursor",
+    "category": "编程开发",
+    "provider": "Cursor / Anysphere（主体待核验）",
+    "officialUrl": "https://cursor.com/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://cursor.com/pricing"
+    ],
+    "seoTitle": "Cursor｜Cursor Agent、功能与使用条件详解",
+    "h1": "Cursor完整指南：编程开发功能、使用方法及费用条件",
+    "metaDescription": "AI代码编辑与代理工作环境，可研究项目上下文、代码修改及任务协作。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/cursor/",
+    "keywords": [
+      "Cursor官网",
+      "Cursor下载",
+      "Cursor Agent",
+      "Cursor订阅价格",
+      "Cursor与Antigravity",
+      "Cursor代码补全",
+      "Cursor使用教程",
+      "Cursor功能介绍",
+      "Cursor收费规则",
+      "Cursor官方入口",
+      "Cursor常见问题",
+      "Cursor使用条件"
+    ],
+    "answerFirst": "Cursor：AI代码编辑与代理工作环境，可研究项目上下文、代码修改及任务协作。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "模型费用及套餐权益须查最新价格；不保证第三方模型全部包含。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Cursor是什么，主要用来做什么？",
+        "answer": "AI代码编辑与代理工作环境，可研究项目上下文、代码修改及任务协作。"
+      },
+      {
+        "question": "如何评估Cursor是否适合实际任务？",
+        "answer": "以同一小型网站仓库测试修改范围、编译通过及审查成本。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Cursor前有哪些条件需要检查？",
+        "answer": "模型费用及套餐权益须查最新价格；不保证第三方模型全部包含。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-github-copilot",
+    "code": "AI-015",
+    "name": "GitHub Copilot",
+    "category": "编程开发",
+    "provider": "GitHub",
+    "officialUrl": "https://github.com/features/copilot",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://github.com/features/copilot"
+    ],
+    "seoTitle": "GitHub Copilot｜Copilot Agent、功能与使用条件详解",
+    "h1": "GitHub Copilot完整指南：编程开发功能、使用方法及费用条件",
+    "metaDescription": "与GitHub及开发环境关联的编码助手，支持补全、聊天和代理等产品能力。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/github-copilot/",
+    "keywords": [
+      "GitHub Copilot官网",
+      "Copilot VS Code",
+      "Copilot Agent",
+      "Copilot订阅",
+      "Copilot与Cursor",
+      "Copilot代码审查",
+      "GitHub Copilot使用教程",
+      "GitHub Copilot功能介绍",
+      "GitHub Copilot收费规则",
+      "GitHub Copilot官方入口",
+      "GitHub Copilot常见问题",
+      "GitHub Copilot使用条件"
+    ],
+    "answerFirst": "GitHub Copilot：与GitHub及开发环境关联的编码助手，支持补全、聊天和代理等产品能力。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "组织许可和编辑器版本可能限制功能；生成代码需审查。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "GitHub Copilot是什么，主要用来做什么？",
+        "answer": "与GitHub及开发环境关联的编码助手，支持补全、聊天和代理等产品能力。"
+      },
+      {
+        "question": "如何评估GitHub Copilot是否适合实际任务？",
+        "answer": "以授权仓库的问题修复验证补全、代码差异及测试。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用GitHub Copilot前有哪些条件需要检查？",
+        "answer": "组织许可和编辑器版本可能限制功能；生成代码需审查。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-devin-desktop",
+    "code": "AI-016",
+    "name": "Devin Desktop（原Windsurf）",
+    "category": "编程开发",
+    "provider": "Cognition",
+    "officialUrl": "https://devin.ai/desktop",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://devin.ai/desktop"
+    ],
+    "seoTitle": "Devin Desktop（原Windsurf）｜Windsurf迁移、功能与使用条件详解",
+    "h1": "Devin Desktop（原Windsurf）完整指南：编程开发功能、使用方法及费用条件",
+    "metaDescription": "原Windsurf改名后的桌面开发产品，旧教程需标记版本。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/devin-desktop/",
+    "keywords": [
+      "Windsurf改名",
+      "Devin Desktop官网",
+      "Windsurf迁移",
+      "Devin Desktop下载",
+      "Devin与Cursor",
+      "Windsurf订阅",
+      "Devin Desktop使用教程",
+      "Devin Desktop功能介绍",
+      "Devin Desktop收费规则",
+      "Devin Desktop官方入口",
+      "Devin Desktop常见问题",
+      "Devin Desktop使用条件"
+    ],
+    "answerFirst": "Devin Desktop（原Windsurf）：原Windsurf改名后的桌面开发产品，旧教程需标记版本。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不要将桌面产品和云端Devin代理的额度、授权混同。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Devin Desktop是什么，主要用来做什么？",
+        "answer": "原Windsurf改名后的桌面开发产品，旧教程需标记版本。"
+      },
+      {
+        "question": "如何评估Devin Desktop是否适合实际任务？",
+        "answer": "先查官方迁移说明，备份配置并比较新版工作区行为。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Devin Desktop前有哪些条件需要检查？",
+        "answer": "不要将桌面产品和云端Devin代理的额度、授权混同。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-google-ai-studio",
+    "code": "AI-017",
+    "name": "Google AI Studio",
+    "category": "编程开发",
+    "provider": "Google",
+    "officialUrl": "https://aistudio.google.com/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://aistudio.google.com/welcome",
+      "https://ai.google/build/"
+    ],
+    "seoTitle": "Google AI Studio｜AI Studio提示词、功能与使用条件详解",
+    "h1": "Google AI Studio完整指南：编程开发功能、使用方法及费用条件",
+    "metaDescription": "Gemini API的开发与提示实验入口；用于原型、模型试验及API开发。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/google-ai-studio/",
+    "keywords": [
+      "Google AI Studio官网",
+      "Gemini API Key",
+      "AI Studio提示词",
+      "AI Studio与Gemini",
+      "AI Studio建站",
+      "AI Studio计费",
+      "Google AI Studio使用教程",
+      "Google AI Studio功能介绍",
+      "Google AI Studio收费规则",
+      "Google AI Studio官方入口",
+      "Google AI Studio常见问题",
+      "Google AI Studio使用条件"
+    ],
+    "answerFirst": "Google AI Studio：Gemini API的开发与提示实验入口；用于原型、模型试验及API开发。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "免费试验额度与生产API价格不同；地区、数据使用条款必须核对。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Google AI Studio是什么，主要用来做什么？",
+        "answer": "Gemini API的开发与提示实验入口；用于原型、模型试验及API开发。"
+      },
+      {
+        "question": "如何评估Google AI Studio是否适合实际任务？",
+        "answer": "用非敏感输入测试提示词，记录模型ID、输出和实际用量；密钥只放服务端。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Google AI Studio前有哪些条件需要检查？",
+        "answer": "免费试验额度与生产API价格不同；地区、数据使用条款必须核对。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-perplexity",
+    "code": "AI-018",
+    "name": "Perplexity",
+    "category": "搜索研究",
+    "provider": "Perplexity",
+    "officialUrl": "https://www.perplexity.ai/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://www.perplexity.ai/zh/hub/products/search"
+    ],
+    "seoTitle": "Perplexity｜Perplexity搜索、功能与使用条件详解",
+    "h1": "Perplexity完整指南：搜索研究功能、使用方法及费用条件",
+    "metaDescription": "以检索与来源引用为主要特色的AI搜索平台。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/perplexity/",
+    "keywords": [
+      "Perplexity官网",
+      "Perplexity Pro",
+      "Perplexity搜索",
+      "Perplexity引用",
+      "Perplexity与ChatGPT",
+      "Perplexity学术研究",
+      "Perplexity使用教程",
+      "Perplexity功能介绍",
+      "Perplexity收费规则",
+      "Perplexity官方入口",
+      "Perplexity常见问题",
+      "Perplexity使用条件"
+    ],
+    "answerFirst": "Perplexity：以检索与来源引用为主要特色的AI搜索平台。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "存在引文错误及过时来源，不能把引用数量作为正确率。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Perplexity是什么，主要用来做什么？",
+        "answer": "以检索与来源引用为主要特色的AI搜索平台。"
+      },
+      {
+        "question": "如何评估Perplexity是否适合实际任务？",
+        "answer": "对同一研究问题核对每个引用是否支持具体陈述，并记录日期。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Perplexity前有哪些条件需要检查？",
+        "answer": "存在引文错误及过时来源，不能把引用数量作为正确率。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-notebooklm",
+    "code": "AI-019",
+    "name": "Gemini Notebook（原NotebookLM）",
+    "category": "搜索研究",
+    "provider": "Google",
+    "officialUrl": "https://workspace.google.com/products/gemini-notebook/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://workspace.google.com/products/gemini-notebook/"
+    ],
+    "seoTitle": "Gemini Notebook（原NotebookLM）｜NotebookLM改名、功能与使用条件详解",
+    "h1": "Gemini Notebook（原NotebookLM）完整指南：搜索研究功能、使用方法及费用条件",
+    "metaDescription": "基于用户提供来源进行学习及研究，原NotebookLM名称保留为别名。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/notebooklm/",
+    "keywords": [
+      "NotebookLM官网",
+      "Gemini Notebook",
+      "NotebookLM改名",
+      "NotebookLM论文",
+      "NotebookLM音频概览",
+      "NotebookLM资料整理",
+      "Gemini Notebook使用教程",
+      "Gemini Notebook功能介绍",
+      "Gemini Notebook收费规则",
+      "Gemini Notebook官方入口",
+      "Gemini Notebook常见问题",
+      "Gemini Notebook使用条件"
+    ],
+    "answerFirst": "Gemini Notebook（原NotebookLM）：基于用户提供来源进行学习及研究，原NotebookLM名称保留为别名。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "来源覆盖、账户权限、文件上限及音频功能按当前文档确认。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Gemini Notebook是什么，主要用来做什么？",
+        "answer": "基于用户提供来源进行学习及研究，原NotebookLM名称保留为别名。"
+      },
+      {
+        "question": "如何评估Gemini Notebook是否适合实际任务？",
+        "answer": "导入获准使用的PDF或文本，核对答案与原始页码。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Gemini Notebook前有哪些条件需要检查？",
+        "answer": "来源覆盖、账户权限、文件上限及音频功能按当前文档确认。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-elicit",
+    "code": "AI-020",
+    "name": "Elicit",
+    "category": "搜索研究",
+    "provider": "Elicit",
+    "officialUrl": "https://elicit.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Elicit｜Elicit系统综述、功能与使用条件详解",
+    "h1": "Elicit完整指南：搜索研究功能、使用方法及费用条件",
+    "metaDescription": "文献发现、研究问题及证据提取工具，适合辅助学术检索。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/elicit/",
+    "keywords": [
+      "Elicit官网",
+      "Elicit论文搜索",
+      "Elicit系统综述",
+      "Elicit文献筛选",
+      "Elicit与Consensus",
+      "Elicit价格",
+      "Elicit使用教程",
+      "Elicit功能介绍",
+      "Elicit收费规则",
+      "Elicit官方入口",
+      "Elicit常见问题",
+      "Elicit使用条件"
+    ],
+    "answerFirst": "Elicit：文献发现、研究问题及证据提取工具，适合辅助学术检索。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "检索范围及提取可能遗漏，不替代完整系统综述。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Elicit是什么，主要用来做什么？",
+        "answer": "文献发现、研究问题及证据提取工具，适合辅助学术检索。"
+      },
+      {
+        "question": "如何评估Elicit是否适合实际任务？",
+        "answer": "设置研究问题和筛选标准，逐篇核对原论文。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Elicit前有哪些条件需要检查？",
+        "answer": "检索范围及提取可能遗漏，不替代完整系统综述。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-consensus",
+    "code": "AI-021",
+    "name": "Consensus",
+    "category": "搜索研究",
+    "provider": "Consensus",
+    "officialUrl": "https://consensus.app/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Consensus｜Consensus学术搜索、功能与使用条件详解",
+    "h1": "Consensus完整指南：搜索研究功能、使用方法及费用条件",
+    "metaDescription": "面向学术文献的AI搜索与研究辅助工具。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/consensus/",
+    "keywords": [
+      "Consensus官网",
+      "Consensus论文问答",
+      "Consensus学术搜索",
+      "Consensus引用",
+      "Consensus与Elicit",
+      "Consensus会员",
+      "Consensus使用教程",
+      "Consensus功能介绍",
+      "Consensus收费规则",
+      "Consensus官方入口",
+      "Consensus常见问题",
+      "Consensus使用条件"
+    ],
+    "answerFirst": "Consensus：面向学术文献的AI搜索与研究辅助工具。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "研究间存在异质性，不能把简化结论当作科学共识。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Consensus是什么，主要用来做什么？",
+        "answer": "面向学术文献的AI搜索与研究辅助工具。"
+      },
+      {
+        "question": "如何评估Consensus是否适合实际任务？",
+        "answer": "检查研究设计、样本及结论适用范围，而非只读摘要。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Consensus前有哪些条件需要检查？",
+        "answer": "研究间存在异质性，不能把简化结论当作科学共识。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-midjourney",
+    "code": "AI-022",
+    "name": "Midjourney",
+    "category": "图像设计",
+    "provider": "Midjourney",
+    "officialUrl": "https://www.midjourney.com/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://www.midjourney.com/"
+    ],
+    "seoTitle": "Midjourney｜Midjourney图片生成、功能与使用条件详解",
+    "h1": "Midjourney完整指南：图像设计功能、使用方法及费用条件",
+    "metaDescription": "生成式图像创作平台，重点研究画面构图、风格及编辑工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/midjourney/",
+    "keywords": [
+      "Midjourney官网",
+      "Midjourney提示词",
+      "Midjourney图片生成",
+      "Midjourney订阅",
+      "Midjourney商用",
+      "Midjourney与FLUX",
+      "Midjourney使用教程",
+      "Midjourney功能介绍",
+      "Midjourney收费规则",
+      "Midjourney官方入口",
+      "Midjourney常见问题",
+      "Midjourney使用条件"
+    ],
+    "answerFirst": "Midjourney：生成式图像创作平台，重点研究画面构图、风格及编辑工作流。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "商用权限、公开展示、隐私模式及输出规格依实际条款。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Midjourney是什么，主要用来做什么？",
+        "answer": "生成式图像创作平台，重点研究画面构图、风格及编辑工作流。"
+      },
+      {
+        "question": "如何评估Midjourney是否适合实际任务？",
+        "answer": "用原创提示词生成品牌概念图，检查文字、构图与授权条件。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Midjourney前有哪些条件需要检查？",
+        "answer": "商用权限、公开展示、隐私模式及输出规格依实际条款。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-chatgpt-image",
+    "code": "AI-023",
+    "name": "ChatGPT Image",
+    "category": "图像设计",
+    "provider": "OpenAI",
+    "officialUrl": "https://chatgpt.com/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://chatgpt.com/pricing/"
+    ],
+    "seoTitle": "ChatGPT Image｜GPT Image、功能与使用条件详解",
+    "h1": "ChatGPT Image完整指南：图像设计功能、使用方法及费用条件",
+    "metaDescription": "ChatGPT图像生成与编辑功能；具体模型名、分辨率和API入口随版本调整。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/chatgpt-image/",
+    "keywords": [
+      "ChatGPT图片生成",
+      "ChatGPT图片编辑",
+      "GPT Image",
+      "ChatGPT海报",
+      "ChatGPT图片提示词",
+      "ChatGPT Image与Midjourney",
+      "ChatGPT Image使用教程",
+      "ChatGPT Image功能介绍",
+      "ChatGPT Image收费规则",
+      "ChatGPT Image官方入口",
+      "ChatGPT Image常见问题",
+      "ChatGPT Image使用条件"
+    ],
+    "answerFirst": "ChatGPT Image：ChatGPT图像生成与编辑功能；具体模型名、分辨率和API入口随版本调整。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "生成图片不等于可编辑设计源文件；尊重肖像权及版权。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "ChatGPT Image是什么，主要用来做什么？",
+        "answer": "ChatGPT图像生成与编辑功能；具体模型名、分辨率和API入口随版本调整。"
+      },
+      {
+        "question": "如何评估ChatGPT Image是否适合实际任务？",
+        "answer": "用自有素材生成或编辑横幅，检查文字准确、尺寸及内容一致性。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用ChatGPT Image前有哪些条件需要检查？",
+        "answer": "生成图片不等于可编辑设计源文件；尊重肖像权及版权。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-adobe-firefly",
+    "code": "AI-024",
+    "name": "Adobe Firefly",
+    "category": "图像设计",
+    "provider": "Adobe",
+    "officialUrl": "https://firefly.adobe.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Adobe Firefly｜Firefly生成填充、功能与使用条件详解",
+    "h1": "Adobe Firefly完整指南：图像设计功能、使用方法及费用条件",
+    "metaDescription": "Adobe生成式创意产品体系，适合研究图像生成与编辑工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/adobe-firefly/",
+    "keywords": [
+      "Firefly官网",
+      "Adobe AI绘图",
+      "Firefly生成填充",
+      "Firefly积分",
+      "Firefly商用",
+      "Firefly与Midjourney",
+      "Adobe Firefly使用教程",
+      "Adobe Firefly功能介绍",
+      "Adobe Firefly收费规则",
+      "Adobe Firefly官方入口",
+      "Adobe Firefly常见问题",
+      "Adobe Firefly使用条件"
+    ],
+    "answerFirst": "Adobe Firefly：Adobe生成式创意产品体系，适合研究图像生成与编辑工作流。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不同模型和订阅的版权条款、积分及功能可能不同。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Adobe Firefly是什么，主要用来做什么？",
+        "answer": "Adobe生成式创意产品体系，适合研究图像生成与编辑工作流。"
+      },
+      {
+        "question": "如何评估Adobe Firefly是否适合实际任务？",
+        "answer": "在获准使用的设计素材中测试局部生成与边缘保留。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Adobe Firefly前有哪些条件需要检查？",
+        "answer": "不同模型和订阅的版权条款、积分及功能可能不同。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-canva-ai",
+    "code": "AI-025",
+    "name": "Canva AI",
+    "category": "图像设计",
+    "provider": "Canva",
+    "officialUrl": "https://www.canva.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Canva AI｜Canva Magic Studio、功能与使用条件详解",
+    "h1": "Canva AI完整指南：图像设计功能、使用方法及费用条件",
+    "metaDescription": "集成在设计平台内的AI创作辅助能力，可用于海报及社交设计。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/canva-ai/",
+    "keywords": [
+      "Canva AI官网",
+      "Canva AI海报",
+      "Canva Magic Studio",
+      "Canva图片编辑",
+      "Canva AI价格",
+      "Canva与Firefly",
+      "Canva AI使用教程",
+      "Canva AI功能介绍",
+      "Canva AI收费规则",
+      "Canva AI官方入口",
+      "Canva AI常见问题",
+      "Canva AI使用条件"
+    ],
+    "answerFirst": "Canva AI：集成在设计平台内的AI创作辅助能力，可用于海报及社交设计。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "模板素材、生成内容及商业使用许可需分别核实。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Canva AI是什么，主要用来做什么？",
+        "answer": "集成在设计平台内的AI创作辅助能力，可用于海报及社交设计。"
+      },
+      {
+        "question": "如何评估Canva AI是否适合实际任务？",
+        "answer": "将原创品牌素材放入设计模板，检查移动端尺寸、可编辑性及导出。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Canva AI前有哪些条件需要检查？",
+        "answer": "模板素材、生成内容及商业使用许可需分别核实。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-flux",
+    "code": "AI-026",
+    "name": "FLUX",
+    "category": "图像设计",
+    "provider": "Black Forest Labs",
+    "officialUrl": "https://bfl.ai/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "FLUX｜FLUX本地部署、功能与使用条件详解",
+    "h1": "FLUX完整指南：图像设计功能、使用方法及费用条件",
+    "metaDescription": "图像生成模型家族；API、开放权重和第三方托管属于不同使用方式。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/flux/",
+    "keywords": [
+      "FLUX模型",
+      "FLUX官网",
+      "FLUX本地部署",
+      "FLUX API",
+      "FLUX图像生成",
+      "FLUX与Midjourney",
+      "FLUX使用教程",
+      "FLUX功能介绍",
+      "FLUX收费规则",
+      "FLUX官方入口",
+      "FLUX常见问题",
+      "FLUX使用条件"
+    ],
+    "answerFirst": "FLUX：图像生成模型家族；API、开放权重和第三方托管属于不同使用方式。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不同版本许可证、硬件要求及API计费不同。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "FLUX是什么，主要用来做什么？",
+        "answer": "图像生成模型家族；API、开放权重和第三方托管属于不同使用方式。"
+      },
+      {
+        "question": "如何评估FLUX是否适合实际任务？",
+        "answer": "固定提示词与模型版本比较文字、构图及图像一致性。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用FLUX前有哪些条件需要检查？",
+        "answer": "不同版本许可证、硬件要求及API计费不同。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-ideogram",
+    "code": "AI-027",
+    "name": "Ideogram",
+    "category": "图像设计",
+    "provider": "Ideogram",
+    "officialUrl": "https://ideogram.ai/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Ideogram｜Ideogram海报、功能与使用条件详解",
+    "h1": "Ideogram完整指南：图像设计功能、使用方法及费用条件",
+    "metaDescription": "生成式图像工具，适合研究文字排版与海报视觉。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/ideogram/",
+    "keywords": [
+      "Ideogram官网",
+      "Ideogram文字生成",
+      "Ideogram海报",
+      "Ideogram Logo概念",
+      "Ideogram会员",
+      "Ideogram与Midjourney",
+      "Ideogram使用教程",
+      "Ideogram功能介绍",
+      "Ideogram收费规则",
+      "Ideogram官方入口",
+      "Ideogram常见问题",
+      "Ideogram使用条件"
+    ],
+    "answerFirst": "Ideogram：生成式图像工具，适合研究文字排版与海报视觉。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "生成Logo并不代表具有商标独占权；准确文字仍需人工校对。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Ideogram是什么，主要用来做什么？",
+        "answer": "生成式图像工具，适合研究文字排版与海报视觉。"
+      },
+      {
+        "question": "如何评估Ideogram是否适合实际任务？",
+        "answer": "使用自拟短中文和英文标题，逐字核对生成结果。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Ideogram前有哪些条件需要检查？",
+        "answer": "生成Logo并不代表具有商标独占权；准确文字仍需人工校对。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-runway",
+    "code": "AI-028",
+    "name": "Runway",
+    "category": "视频制作",
+    "provider": "Runway",
+    "officialUrl": "https://runway.com/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://runway.com/product"
+    ],
+    "seoTitle": "Runway｜Runway图生视频、功能与使用条件详解",
+    "h1": "Runway完整指南：视频制作功能、使用方法及费用条件",
+    "metaDescription": "AI媒体创作平台，适合视频生成、镜头编辑及创意制作研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/runway/",
+    "keywords": [
+      "Runway官网",
+      "Runway视频生成",
+      "Runway图生视频",
+      "Runway积分",
+      "Runway视频编辑",
+      "Runway与可灵",
+      "Runway使用教程",
+      "Runway功能介绍",
+      "Runway收费规则",
+      "Runway官方入口",
+      "Runway常见问题",
+      "Runway使用条件"
+    ],
+    "answerFirst": "Runway：AI媒体创作平台，适合视频生成、镜头编辑及创意制作研究。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "生成耗时、模型选择及版权条件依版本；不使用未经授权的人像。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Runway是什么，主要用来做什么？",
+        "answer": "AI媒体创作平台，适合视频生成、镜头编辑及创意制作研究。"
+      },
+      {
+        "question": "如何评估Runway是否适合实际任务？",
+        "answer": "使用自有图片制作短镜头，记录时长、分辨率、动作及失败重试成本。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Runway前有哪些条件需要检查？",
+        "answer": "生成耗时、模型选择及版权条件依版本；不使用未经授权的人像。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-google-flow",
+    "code": "AI-029",
+    "name": "Google Flow",
+    "category": "视频制作",
+    "provider": "Google",
+    "officialUrl": "https://labs.google/fx/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Google Flow｜Flow图生视频、功能与使用条件详解",
+    "h1": "Google Flow完整指南：视频制作功能、使用方法及费用条件",
+    "metaDescription": "Google的生成式视频创作工作流；与Veo模型及其他产品入口区分。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/google-flow/",
+    "keywords": [
+      "Google Flow官网",
+      "Veo视频生成",
+      "Flow图生视频",
+      "Flow提示词",
+      "Flow使用额度",
+      "Flow与Runway",
+      "Google Flow使用教程",
+      "Google Flow功能介绍",
+      "Google Flow收费规则",
+      "Google Flow官方入口",
+      "Google Flow常见问题",
+      "Google Flow使用条件"
+    ],
+    "answerFirst": "Google Flow：Google的生成式视频创作工作流；与Veo模型及其他产品入口区分。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "入口、模型、国家及积分条件需查当期官方页面。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Google Flow是什么，主要用来做什么？",
+        "answer": "Google的生成式视频创作工作流；与Veo模型及其他产品入口区分。"
+      },
+      {
+        "question": "如何评估Google Flow是否适合实际任务？",
+        "answer": "将自创故事板拆为短镜头，核对主体一致性及音频。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Google Flow前有哪些条件需要检查？",
+        "answer": "入口、模型、国家及积分条件需查当期官方页面。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-kling-ai",
+    "code": "AI-030",
+    "name": "可灵AI",
+    "category": "视频制作",
+    "provider": "快手",
+    "officialUrl": "https://klingai.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "可灵AI｜可灵图生视频、功能与使用条件详解",
+    "h1": "可灵AI完整指南：视频制作功能、使用方法及费用条件",
+    "metaDescription": "生成式视频与图像创作工具，重点研究图生视频、镜头及素材一致性。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/kling-ai/",
+    "keywords": [
+      "可灵AI官网",
+      "Kling AI",
+      "可灵图生视频",
+      "可灵视频提示词",
+      "可灵会员",
+      "可灵与Runway",
+      "可灵AI使用教程",
+      "可灵AI功能介绍",
+      "可灵AI收费规则",
+      "可灵AI官方入口",
+      "可灵AI常见问题",
+      "可灵AI使用条件"
+    ],
+    "answerFirst": "可灵AI：生成式视频与图像创作工具，重点研究图生视频、镜头及素材一致性。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "地区入口、积分及商用条件需核对，不保证无水印。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "可灵AI是什么，主要用来做什么？",
+        "answer": "生成式视频与图像创作工具，重点研究图生视频、镜头及素材一致性。"
+      },
+      {
+        "question": "如何评估可灵AI是否适合实际任务？",
+        "answer": "使用原创首帧测试运镜、动作与背景保留；保留生成参数。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用可灵AI前有哪些条件需要检查？",
+        "answer": "地区入口、积分及商用条件需核对，不保证无水印。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-jimeng",
+    "code": "AI-031",
+    "name": "即梦AI",
+    "category": "视频制作",
+    "provider": "字节跳动",
+    "officialUrl": "https://jimeng.jianying.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "即梦AI｜即梦AI绘画、功能与使用条件详解",
+    "h1": "即梦AI完整指南：视频制作功能、使用方法及费用条件",
+    "metaDescription": "面向图像和视频创作的产品，适合研究中文提示及短视频工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/jimeng/",
+    "keywords": [
+      "即梦AI官网",
+      "即梦图生视频",
+      "即梦AI绘画",
+      "即梦提示词",
+      "即梦会员",
+      "即梦与可灵",
+      "即梦AI使用教程",
+      "即梦AI功能介绍",
+      "即梦AI收费规则",
+      "即梦AI官方入口",
+      "即梦AI常见问题",
+      "即梦AI使用条件"
+    ],
+    "answerFirst": "即梦AI：面向图像和视频创作的产品，适合研究中文提示及短视频工作流。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "生成视频不等于原图像素无损动画；权益按当前页面。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "即梦AI是什么，主要用来做什么？",
+        "answer": "面向图像和视频创作的产品，适合研究中文提示及短视频工作流。"
+      },
+      {
+        "question": "如何评估即梦AI是否适合实际任务？",
+        "answer": "采用自己的广告横幅素材测试动态效果，检查文字变形。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用即梦AI前有哪些条件需要检查？",
+        "answer": "生成视频不等于原图像素无损动画；权益按当前页面。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-sora",
+    "code": "AI-032",
+    "name": "Sora（历史档案）",
+    "category": "视频制作",
+    "provider": "OpenAI",
+    "officialUrl": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "sourceStatusRaw": "历史档案（网页/App停止）",
+    "sources": [
+      "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+    ],
+    "seoTitle": "Sora（历史档案）｜Sora替代工具、功能与使用条件详解",
+    "h1": "Sora（历史档案）完整指南：视频制作功能、使用方法及费用条件",
+    "metaDescription": "OpenAI历史视频生成产品；官方说明网页和App体验于2026-04-26停止。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/sora/",
+    "keywords": [
+      "Sora停服",
+      "Sora历史",
+      "Sora替代工具",
+      "Sora视频生成历史",
+      "Sora账号资料",
+      "Sora与Runway",
+      "Sora使用教程",
+      "Sora功能介绍",
+      "Sora收费规则",
+      "Sora官方入口",
+      "Sora常见问题",
+      "Sora使用条件"
+    ],
+    "answerFirst": "Sora（历史档案）：OpenAI历史视频生成产品；官方说明网页和App体验于2026-04-26停止。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不得继续展示已停止服务的旧注册入口或承诺可用。",
+    "isHistorical": true,
+    "qas": [
+      {
+        "question": "Sora是什么，主要用来做什么？",
+        "answer": "OpenAI历史视频生成产品；官方说明网页和App体验于2026-04-26停止。"
+      },
+      {
+        "question": "如何评估Sora是否适合实际任务？",
+        "answer": "整理历史功能、官方停止公告和仍可用的合法替代工具。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Sora前有哪些条件需要检查？",
+        "answer": "不得继续展示已停止服务的旧注册入口或承诺可用。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-elevenlabs",
+    "code": "AI-033",
+    "name": "ElevenLabs",
+    "category": "语音音乐",
+    "provider": "ElevenLabs",
+    "officialUrl": "https://elevenlabs.io/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "ElevenLabs｜ElevenLabs语音合成、功能与使用条件详解",
+    "h1": "ElevenLabs完整指南：语音音乐功能、使用方法及费用条件",
+    "metaDescription": "AI语音合成与音频创作服务，适合旁白、多语言和语音工作流研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/elevenlabs/",
+    "keywords": [
+      "ElevenLabs官网",
+      "AI配音",
+      "ElevenLabs语音合成",
+      "ElevenLabs价格",
+      "ElevenLabs声音授权",
+      "ElevenLabs中文配音",
+      "ElevenLabs使用教程",
+      "ElevenLabs功能介绍",
+      "ElevenLabs收费规则",
+      "ElevenLabs官方入口",
+      "ElevenLabs常见问题",
+      "ElevenLabs使用条件"
+    ],
+    "answerFirst": "ElevenLabs：AI语音合成与音频创作服务，适合旁白、多语言和语音工作流研究。 适合从语音音乐场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "声音克隆必须有相应授权，禁止冒充他人；额度及商用条款需核对。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "ElevenLabs是什么，主要用来做什么？",
+        "answer": "AI语音合成与音频创作服务，适合旁白、多语言和语音工作流研究。"
+      },
+      {
+        "question": "如何评估ElevenLabs是否适合实际任务？",
+        "answer": "使用本人或获授权声音，验证发音、停顿、时长与导出。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用ElevenLabs前有哪些条件需要检查？",
+        "answer": "声音克隆必须有相应授权，禁止冒充他人；额度及商用条款需核对。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-suno",
+    "code": "AI-034",
+    "name": "Suno",
+    "category": "语音音乐",
+    "provider": "Suno",
+    "officialUrl": "https://suno.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Suno｜Suno歌词提示词、功能与使用条件详解",
+    "h1": "Suno完整指南：语音音乐功能、使用方法及费用条件",
+    "metaDescription": "生成式音乐工具，适合研究原创歌曲构思、歌词与音频输出。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/suno/",
+    "keywords": [
+      "Suno官网",
+      "Suno AI音乐",
+      "Suno歌词提示词",
+      "Suno会员",
+      "Suno商用版权",
+      "Suno与Udio",
+      "Suno使用教程",
+      "Suno功能介绍",
+      "Suno收费规则",
+      "Suno官方入口",
+      "Suno常见问题",
+      "Suno使用条件"
+    ],
+    "answerFirst": "Suno：生成式音乐工具，适合研究原创歌曲构思、歌词与音频输出。 适合从语音音乐场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不保证输出具有排他版权，不仿冒歌手或使用未授权歌词。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Suno是什么，主要用来做什么？",
+        "answer": "生成式音乐工具，适合研究原创歌曲构思、歌词与音频输出。"
+      },
+      {
+        "question": "如何评估Suno是否适合实际任务？",
+        "answer": "使用原创歌词测试结构和人声，记录所用账户权益。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Suno前有哪些条件需要检查？",
+        "answer": "不保证输出具有排他版权，不仿冒歌手或使用未授权歌词。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-udio",
+    "code": "AI-035",
+    "name": "Udio",
+    "category": "语音音乐",
+    "provider": "Udio",
+    "officialUrl": "https://www.udio.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Udio｜Udio歌曲生成、功能与使用条件详解",
+    "h1": "Udio完整指南：语音音乐功能、使用方法及费用条件",
+    "metaDescription": "AI音乐生成产品，适合研究音乐片段创作与后续编辑。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/udio/",
+    "keywords": [
+      "Udio官网",
+      "Udio AI音乐",
+      "Udio歌曲生成",
+      "Udio下载限制",
+      "Udio商用",
+      "Udio与Suno",
+      "Udio使用教程",
+      "Udio功能介绍",
+      "Udio收费规则",
+      "Udio官方入口",
+      "Udio常见问题",
+      "Udio使用条件"
+    ],
+    "answerFirst": "Udio：AI音乐生成产品，适合研究音乐片段创作与后续编辑。 适合从语音音乐场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "当前下载、分享及授权条件须逐项核实，不能照搬旧教程。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Udio是什么，主要用来做什么？",
+        "answer": "AI音乐生成产品，适合研究音乐片段创作与后续编辑。"
+      },
+      {
+        "question": "如何评估Udio是否适合实际任务？",
+        "answer": "以自创音乐主题比较生成效果、后续编辑与实际导出条件。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Udio前有哪些条件需要检查？",
+        "answer": "当前下载、分享及授权条件须逐项核实，不能照搬旧教程。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-notion-ai",
+    "code": "AI-036",
+    "name": "Notion AI",
+    "category": "办公翻译",
+    "provider": "Notion",
+    "officialUrl": "https://www.notion.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Notion AI｜Notion AI知识库、功能与使用条件详解",
+    "h1": "Notion AI完整指南：办公翻译功能、使用方法及费用条件",
+    "metaDescription": "知识工作空间中的AI能力，适合笔记、文档及授权工作区检索。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/notion-ai/",
+    "keywords": [
+      "Notion AI官网",
+      "Notion AI写作",
+      "Notion AI知识库",
+      "Notion AI订阅",
+      "Notion AI与ChatGPT",
+      "Notion AI工作区",
+      "Notion AI使用教程",
+      "Notion AI功能介绍",
+      "Notion AI收费规则",
+      "Notion AI官方入口",
+      "Notion AI常见问题",
+      "Notion AI使用条件"
+    ],
+    "answerFirst": "Notion AI：知识工作空间中的AI能力，适合笔记、文档及授权工作区检索。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "成员权限、工作区数据和外部连接器须单独管理。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Notion AI是什么，主要用来做什么？",
+        "answer": "知识工作空间中的AI能力，适合笔记、文档及授权工作区检索。"
+      },
+      {
+        "question": "如何评估Notion AI是否适合实际任务？",
+        "answer": "使用公开项目文档建立知识库，检查回答引用及访问权限。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Notion AI前有哪些条件需要检查？",
+        "answer": "成员权限、工作区数据和外部连接器须单独管理。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-gamma",
+    "code": "AI-037",
+    "name": "Gamma",
+    "category": "办公翻译",
+    "provider": "Gamma",
+    "officialUrl": "https://gamma.app/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Gamma｜Gamma演示文稿、功能与使用条件详解",
+    "h1": "Gamma完整指南：办公翻译功能、使用方法及费用条件",
+    "metaDescription": "面向演示文稿与内容表达的AI创作工具。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/gamma/",
+    "keywords": [
+      "Gamma官网",
+      "Gamma AI PPT",
+      "Gamma演示文稿",
+      "Gamma导出",
+      "Gamma价格",
+      "Gamma与Canva",
+      "Gamma使用教程",
+      "Gamma功能介绍",
+      "Gamma收费规则",
+      "Gamma官方入口",
+      "Gamma常见问题",
+      "Gamma使用条件"
+    ],
+    "answerFirst": "Gamma：面向演示文稿与内容表达的AI创作工具。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "网页演示与PPTX可编辑性可能不同；不虚构统计数据。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Gamma是什么，主要用来做什么？",
+        "answer": "面向演示文稿与内容表达的AI创作工具。"
+      },
+      {
+        "question": "如何评估Gamma是否适合实际任务？",
+        "answer": "从真实提纲生成演示，逐页核对数字、排版和导出效果。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Gamma前有哪些条件需要检查？",
+        "answer": "网页演示与PPTX可编辑性可能不同；不虚构统计数据。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-deepl",
+    "code": "AI-038",
+    "name": "DeepL",
+    "category": "办公翻译",
+    "provider": "DeepL",
+    "officialUrl": "https://www.deepl.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "DeepL｜DeepL文档翻译、功能与使用条件详解",
+    "h1": "DeepL完整指南：办公翻译功能、使用方法及费用条件",
+    "metaDescription": "机器翻译与写作辅助工具，适合多语言文档及术语管理研究。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/deepl/",
+    "keywords": [
+      "DeepL官网",
+      "DeepL翻译",
+      "DeepL文档翻译",
+      "DeepL Write",
+      "DeepL Pro",
+      "DeepL与ChatGPT",
+      "DeepL使用教程",
+      "DeepL功能介绍",
+      "DeepL收费规则",
+      "DeepL官方入口",
+      "DeepL常见问题",
+      "DeepL使用条件"
+    ],
+    "answerFirst": "DeepL：机器翻译与写作辅助工具，适合多语言文档及术语管理研究。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "敏感文档须核对数据处理及订阅条款；译文需人工复核。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "DeepL是什么，主要用来做什么？",
+        "answer": "机器翻译与写作辅助工具，适合多语言文档及术语管理研究。"
+      },
+      {
+        "question": "如何评估DeepL是否适合实际任务？",
+        "answer": "用授权的中英文技术文档验证术语、格式及数字保持。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用DeepL前有哪些条件需要检查？",
+        "answer": "敏感文档须核对数据处理及订阅条款；译文需人工复核。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-grammarly",
+    "code": "AI-039",
+    "name": "Grammarly",
+    "category": "办公翻译",
+    "provider": "Grammarly（品牌主体待核验）",
+    "officialUrl": "https://www.grammarly.com/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Grammarly｜Grammarly英文润色、功能与使用条件详解",
+    "h1": "Grammarly完整指南：办公翻译功能、使用方法及费用条件",
+    "metaDescription": "英语写作辅助与文本修订工具，关注语言、语气及写作工作流。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/grammarly/",
+    "keywords": [
+      "Grammarly官网",
+      "Grammarly语法检查",
+      "Grammarly英文润色",
+      "Grammarly会员",
+      "Grammarly浏览器扩展",
+      "Grammarly与DeepL",
+      "Grammarly使用教程",
+      "Grammarly功能介绍",
+      "Grammarly收费规则",
+      "Grammarly官方入口",
+      "Grammarly常见问题",
+      "Grammarly使用条件"
+    ],
+    "answerFirst": "Grammarly：英语写作辅助与文本修订工具，关注语言、语气及写作工作流。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "插件权限、数据处理及收费权益以当前条款为准。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Grammarly是什么，主要用来做什么？",
+        "answer": "英语写作辅助与文本修订工具，关注语言、语气及写作工作流。"
+      },
+      {
+        "question": "如何评估Grammarly是否适合实际任务？",
+        "answer": "对同一英文文章核对建议前后含义是否一致。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Grammarly前有哪些条件需要检查？",
+        "answer": "插件权限、数据处理及收费权益以当前条款为准。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-ollama",
+    "code": "AI-040",
+    "name": "Ollama",
+    "category": "本地与自动化",
+    "provider": "Ollama",
+    "officialUrl": "https://ollama.com/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://huggingface.co/docs/hub/en/ollama"
+    ],
+    "seoTitle": "Ollama｜Ollama本地模型、功能与使用条件详解",
+    "h1": "Ollama完整指南：本地与自动化功能、使用方法及费用条件",
+    "metaDescription": "用于在本地环境运行兼容模型的工具，提供命令行等工作方式。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/ollama/",
+    "keywords": [
+      "Ollama官网",
+      "Ollama安装",
+      "Ollama本地模型",
+      "Ollama硬件要求",
+      "Ollama模型下载",
+      "Ollama与LM Studio",
+      "Ollama使用教程",
+      "Ollama功能介绍",
+      "Ollama收费规则",
+      "Ollama官方入口",
+      "Ollama常见问题",
+      "Ollama使用条件"
+    ],
+    "answerFirst": "Ollama：用于在本地环境运行兼容模型的工具，提供命令行等工作方式。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "本地运行不等于所有扩展及请求均离线；模型许可及硬件需核对。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Ollama是什么，主要用来做什么？",
+        "answer": "用于在本地环境运行兼容模型的工具，提供命令行等工作方式。"
+      },
+      {
+        "question": "如何评估Ollama是否适合实际任务？",
+        "answer": "从可信来源获取兼容模型，记录量化、内存、吞吐和离线行为。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Ollama前有哪些条件需要检查？",
+        "answer": "本地运行不等于所有扩展及请求均离线；模型许可及硬件需核对。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-lm-studio",
+    "code": "AI-041",
+    "name": "LM Studio",
+    "category": "本地与自动化",
+    "provider": "LM Studio",
+    "officialUrl": "https://lmstudio.ai/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://huggingface.co/docs/hub/en/local-apps"
+    ],
+    "seoTitle": "LM Studio｜LM Studio GGUF、功能与使用条件详解",
+    "h1": "LM Studio完整指南：本地与自动化功能、使用方法及费用条件",
+    "metaDescription": "桌面本地模型管理与推理工具，适合研究图形化使用。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/lm-studio/",
+    "keywords": [
+      "LM Studio官网",
+      "LM Studio下载",
+      "LM Studio GGUF",
+      "LM Studio本地API",
+      "LM Studio显存",
+      "LM Studio与Ollama",
+      "LM Studio使用教程",
+      "LM Studio功能介绍",
+      "LM Studio收费规则",
+      "LM Studio官方入口",
+      "LM Studio常见问题",
+      "LM Studio使用条件"
+    ],
+    "answerFirst": "LM Studio：桌面本地模型管理与推理工具，适合研究图形化使用。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "支持平台、架构及模型格式取决于版本；本地API不应未经授权暴露。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "LM Studio是什么，主要用来做什么？",
+        "answer": "桌面本地模型管理与推理工具，适合研究图形化使用。"
+      },
+      {
+        "question": "如何评估LM Studio是否适合实际任务？",
+        "answer": "固定模型和量化版本，比较内存占用及输出速度。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用LM Studio前有哪些条件需要检查？",
+        "answer": "支持平台、架构及模型格式取决于版本；本地API不应未经授权暴露。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-hugging-face",
+    "code": "AI-042",
+    "name": "Hugging Face",
+    "category": "本地与自动化",
+    "provider": "Hugging Face",
+    "officialUrl": "https://huggingface.co/",
+    "sourceStatusRaw": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://huggingface.co/docs/hub/en/local-apps"
+    ],
+    "seoTitle": "Hugging Face｜GGUF模型、功能与使用条件详解",
+    "h1": "Hugging Face完整指南：本地与自动化功能、使用方法及费用条件",
+    "metaDescription": "模型、数据集及演示应用的协作平台，适合模型发现和许可证核查。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/hugging-face/",
+    "keywords": [
+      "Hugging Face官网",
+      "Hugging Face模型下载",
+      "GGUF模型",
+      "Hugging Face Spaces",
+      "模型许可证",
+      "Hugging Face与Ollama",
+      "Hugging Face使用教程",
+      "Hugging Face功能介绍",
+      "Hugging Face收费规则",
+      "Hugging Face官方入口",
+      "Hugging Face常见问题",
+      "Hugging Face使用条件"
+    ],
+    "answerFirst": "Hugging Face：模型、数据集及演示应用的协作平台，适合模型发现和许可证核查。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "平台上有第三方上传内容，不代表全部经过官方安全审核。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Hugging Face是什么，主要用来做什么？",
+        "answer": "模型、数据集及演示应用的协作平台，适合模型发现和许可证核查。"
+      },
+      {
+        "question": "如何评估Hugging Face是否适合实际任务？",
+        "answer": "阅读模型卡、来源、许可证及版本，验证下载文件与运行条件。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Hugging Face前有哪些条件需要检查？",
+        "answer": "平台上有第三方上传内容，不代表全部经过官方安全审核。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-openrouter",
+    "code": "AI-043",
+    "name": "OpenRouter",
+    "category": "本地与自动化",
+    "provider": "OpenRouter",
+    "officialUrl": "https://openrouter.ai/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "OpenRouter｜OpenRouter模型价格、功能与使用条件详解",
+    "h1": "OpenRouter完整指南：本地与自动化功能、使用方法及费用条件",
+    "metaDescription": "多模型API路由服务，可研究不同提供商、用量及费用口径。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/openrouter/",
+    "keywords": [
+      "OpenRouter官网",
+      "OpenRouter API",
+      "OpenRouter模型价格",
+      "OpenRouter免费模型",
+      "OpenRouter路由",
+      "OpenRouter与直连API",
+      "OpenRouter使用教程",
+      "OpenRouter功能介绍",
+      "OpenRouter收费规则",
+      "OpenRouter官方入口",
+      "OpenRouter常见问题",
+      "OpenRouter使用条件"
+    ],
+    "answerFirst": "OpenRouter：多模型API路由服务，可研究不同提供商、用量及费用口径。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "模型提供商、数据路由及政策变化需单独确认；不公开API密钥。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "OpenRouter是什么，主要用来做什么？",
+        "answer": "多模型API路由服务，可研究不同提供商、用量及费用口径。"
+      },
+      {
+        "question": "如何评估OpenRouter是否适合实际任务？",
+        "answer": "用非敏感短任务核对实际模型、提供商、请求费用和错误信息。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用OpenRouter前有哪些条件需要检查？",
+        "answer": "模型提供商、数据路由及政策变化需单独确认；不公开API密钥。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-dify",
+    "code": "AI-044",
+    "name": "Dify",
+    "category": "本地与自动化",
+    "provider": "Dify",
+    "officialUrl": "https://dify.ai/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "Dify｜Dify知识库、功能与使用条件详解",
+    "h1": "Dify完整指南：本地与自动化功能、使用方法及费用条件",
+    "metaDescription": "用于构建LLM应用与工作流的平台，可研究知识库及模型连接。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/dify/",
+    "keywords": [
+      "Dify官网",
+      "Dify工作流",
+      "Dify知识库",
+      "Dify部署",
+      "Dify RAG",
+      "Dify与n8n",
+      "Dify使用教程",
+      "Dify功能介绍",
+      "Dify收费规则",
+      "Dify官方入口",
+      "Dify常见问题",
+      "Dify使用条件"
+    ],
+    "answerFirst": "Dify：用于构建LLM应用与工作流的平台，可研究知识库及模型连接。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "自托管与云端服务条款不同；模型费用和数据访问不能忽略。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "Dify是什么，主要用来做什么？",
+        "answer": "用于构建LLM应用与工作流的平台，可研究知识库及模型连接。"
+      },
+      {
+        "question": "如何评估Dify是否适合实际任务？",
+        "answer": "用公开知识资料建立检索问答原型，验证引用、权限及异常处理。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用Dify前有哪些条件需要检查？",
+        "answer": "自托管与云端服务条款不同；模型费用和数据访问不能忽略。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  },
+  {
+    "toolId": "ai-n8n",
+    "code": "AI-045",
+    "name": "n8n",
+    "category": "本地与自动化",
+    "provider": "n8n",
+    "officialUrl": "https://n8n.io/",
+    "sourceStatusRaw": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [],
+    "seoTitle": "n8n｜n8n自动化、功能与使用条件详解",
+    "h1": "n8n完整指南：本地与自动化功能、使用方法及费用条件",
+    "metaDescription": "工作流自动化工具，可将授权应用和AI服务连接起来。 本指南整理入口、实际使用条件、研究方法、费用核对及常见问题。",
+    "canonicalUrl": "/ai/tools/n8n/",
+    "keywords": [
+      "n8n官网",
+      "n8n AI工作流",
+      "n8n自动化",
+      "n8n自托管",
+      "n8n凭据管理",
+      "n8n与Dify",
+      "n8n使用教程",
+      "n8n功能介绍",
+      "n8n收费规则",
+      "n8n官方入口",
+      "n8n常见问题",
+      "n8n使用条件"
+    ],
+    "answerFirst": "n8n：工作流自动化工具，可将授权应用和AI服务连接起来。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "自托管许可证与云端计费不同；不得自动发布未经审核文章或暴露凭据。",
+    "isHistorical": false,
+    "qas": [
+      {
+        "question": "n8n是什么，主要用来做什么？",
+        "answer": "工作流自动化工具，可将授权应用和AI服务连接起来。"
+      },
+      {
+        "question": "如何评估n8n是否适合实际任务？",
+        "answer": "先用测试数据连接流程，设置权限、错误分支及人工发布审批。 不以单次生成结果、营销宣传或未知测试环境直接判断整体性能。"
+      },
+      {
+        "question": "使用n8n前有哪些条件需要检查？",
+        "answer": "自托管许可证与云端计费不同；不得自动发布未经审核文章或暴露凭据。 核对当前官方定价、账户资格、服务条款及数据处理政策。"
+      }
+    ]
+  }
+]

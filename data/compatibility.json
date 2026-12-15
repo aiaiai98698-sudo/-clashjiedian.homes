@@ -1,0 +1,111 @@
+{
+  "policyDefinitions": {
+    "vendor_reported_third_party": {
+      "labelZh": "资料记载支持第三方订阅",
+      "badgeClass": "status-info",
+      "note": "品牌资料明确列出支持 Clash / Shadowrocket 等第三方订阅，但具体兼容版本与套餐限制仍须以购买页面为准，非本站逐客户端实测。"
+    },
+    "exclusive_client_only": {
+      "labelZh": "专属客户端（不提供订阅链接）",
+      "badgeClass": "status-warn",
+      "note": "品牌资料明确采用自研/专属客户端账号登录，不提供通用 Clash YAML 或第三方订阅链接，不可误标为兼容 Clash。"
+    },
+    "conditional_onetime_only": {
+      "labelZh": "条件限制（仅特定套餐支持订阅）",
+      "badgeClass": "status-warn",
+      "note": "资料限定仅特定套餐（如快狸注明仅限一次性订阅）开放 Clash/Shadowrocket 订阅，月付/年付档不可混同支持。"
+    },
+    "conflict_unverified": {
+      "labelZh": "资料存在冲突（待核实）",
+      "badgeClass": "status-conflict",
+      "note": "不同批次或旧汇总与详细正文对第三方订阅描述矛盾（如无忧链接），保持冲突状态不自动判定支持。"
+    },
+    "unknown": {
+      "labelZh": "资料未明确（未知）",
+      "badgeClass": "status-unknown",
+      "note": "原始资料未给出第三方客户端或订阅格式说明；未知不等于不支持，也不得依据 VLESS/Trojan 协议自行推断。"
+    }
+  },
+  "coreFormatMatrix": [
+    {
+      "clientName": "Clash Verge Rev",
+      "clientId": "clash-verge-rev",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "core": "Mihomo",
+      "configFormat": "Clash YAML",
+      "vless": "支持（Mihomo内核）",
+      "hysteria2": "支持（Mihomo内核）",
+      "tunSupport": "支持（需系统权限）"
+    },
+    {
+      "clientName": "Clash Party (原 Mihomo Party)",
+      "clientId": "clash-party",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "core": "Mihomo",
+      "configFormat": "Clash YAML",
+      "vless": "支持（Mihomo内核）",
+      "hysteria2": "支持（Mihomo内核）",
+      "tunSupport": "支持（需系统权限）"
+    },
+    {
+      "clientName": "FlClash",
+      "clientId": "flclash",
+      "platforms": ["Windows", "macOS", "Android", "Linux"],
+      "core": "ClashMeta / Mihomo",
+      "configFormat": "Clash YAML",
+      "vless": "支持（按发布版核对）",
+      "hysteria2": "支持（按发布版核对）",
+      "tunSupport": "支持（平台权限各异）"
+    },
+    {
+      "clientName": "Clash Mi",
+      "clientId": "clash-mi",
+      "platforms": ["Windows", "macOS", "Android", "iOS/iPadOS", "Linux"],
+      "core": "Mihomo",
+      "configFormat": "Clash YAML",
+      "vless": "支持（按发布版核对）",
+      "hysteria2": "支持（按发布版核对）",
+      "tunSupport": "支持（系统VPN权限）"
+    },
+    {
+      "clientName": "Clash Meta for Android",
+      "clientId": "clash-meta-for-android",
+      "platforms": ["Android"],
+      "core": "Mihomo / Clash.Meta",
+      "configFormat": "Clash YAML",
+      "vless": "支持",
+      "hysteria2": "支持",
+      "tunSupport": "Android VPNService"
+    },
+    {
+      "clientName": "OpenClash",
+      "clientId": "openclash",
+      "platforms": ["OpenWrt"],
+      "core": "Mihomo / Clash",
+      "configFormat": "Clash YAML",
+      "vless": "支持（需切换 Meta 内核）",
+      "hysteria2": "支持（需 Meta 内核）",
+      "tunSupport": "透明代理 / Fake-IP / Redir-Host"
+    },
+    {
+      "clientName": "Shadowrocket",
+      "clientId": "shadowrocket",
+      "platforms": ["iOS/iPadOS"],
+      "core": "专有规则引擎",
+      "configFormat": "节点URI / 托管订阅 / Conf",
+      "vless": "支持（按版本核对）",
+      "hysteria2": "支持（按版本核对）",
+      "tunSupport": "iOS NEPacketTunnel"
+    },
+    {
+      "clientName": "v2rayN",
+      "clientId": "v2rayn",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "core": "Xray / sing-box / Mihomo可选",
+      "configFormat": "节点URI / JSON / 多核心",
+      "vless": "支持（Xray / sing-box）",
+      "hysteria2": "支持（sing-box / Mihomo）",
+      "tunSupport": "支持（需管理员权限与sing-box核心）"
+    }
+  ]
+}

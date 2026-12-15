@@ -1,0 +1,2018 @@
+[
+  {
+    "resourceId": "cloudflare-speed-test",
+    "code": "FR-001",
+    "name": "Cloudflare Speed Test",
+    "provider": "Cloudflare",
+    "category": "免费网络资源与检测",
+    "platform": "浏览器",
+    "officialUrl": "https://speed.cloudflare.com/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费公共服务。",
+    "answerFirst": "检测当前连接的下载、上传、延迟等网络指标，适合记录不同时间的网络表现。",
+    "limitations": "测量目标、设备、Wi-Fi环境及测试时段都会影响结果；不等于所有应用速度，也不是机场综合排名。",
+    "keywords": [
+      "Cloudflare Speed Test官网",
+      "Cloudflare Speed Test免费吗",
+      "Cloudflare Speed Test使用教程",
+      "Cloudflare Speed Test免费条件",
+      "Cloudflare Speed Test使用限制",
+      "Cloudflare Speed Test替代工具",
+      "网络测速",
+      "下载速度测试",
+      "上传速度测试",
+      "网络延迟检测",
+      "晚高峰测速",
+      "测速结果怎么看"
+    ],
+    "candidateUrl": "/resources/network/cloudflare-speed-test/",
+    "qas": [
+      {
+        "question": "Cloudflare Speed Test是什么？",
+        "answer": "检测当前连接的下载、上传、延迟等网络指标，适合记录不同时间的网络表现。"
+      },
+      {
+        "question": "Cloudflare测速能代表所有机场的速度吗？",
+        "answer": "不能。结果仅反映当前条件下到相应测试服务的连接表现。"
+      },
+      {
+        "question": "从哪里查看Cloudflare Speed Test的免费条件及入口？",
+        "answer": "从 https://speed.cloudflare.com/ 进入，并查阅 https://speed.cloudflare.com/ 所指向的官方资料。测量目标、设备、Wi-Fi环境及测试时段都会影响结果；不等于所有应用速度，也不是机场综合排名。"
+      }
+    ]
+  },
+  {
+    "resourceId": "fast-com",
+    "code": "FR-002",
+    "name": "FAST.com",
+    "provider": "Netflix",
+    "category": "免费网络资源与检测",
+    "platform": "浏览器",
+    "officialUrl": "https://fast.com/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费公共服务。",
+    "answerFirst": "提供面向互联网连接的测速界面，可用于了解下载及更多连接指标。",
+    "limitations": "测速消耗流量；对Netflix测速基础设施的结果不等于Netflix账号可用性或视频解锁情况。",
+    "keywords": [
+      "FAST.com官网",
+      "FAST.com免费吗",
+      "FAST.com使用教程",
+      "FAST.com免费条件",
+      "FAST.com使用限制",
+      "FAST.com替代工具",
+      "FAST测速",
+      "Netflix测速",
+      "网速在线测试",
+      "下载速度检测",
+      "测速延迟",
+      "FAST与Cloudflare测速区别"
+    ],
+    "candidateUrl": "/resources/network/fast-com/",
+    "qas": [
+      {
+        "question": "FAST.com是什么？",
+        "answer": "提供面向互联网连接的测速界面，可用于了解下载及更多连接指标。"
+      },
+      {
+        "question": "FAST测速成功意味着Netflix能观看吗？",
+        "answer": "不意味着。测速与账号、内容授权及平台地区规则是不同事项。"
+      },
+      {
+        "question": "从哪里查看FAST.com的免费条件及入口？",
+        "answer": "从 https://fast.com/ 进入，并查阅 https://fast.com/ 所指向的官方资料。测速消耗流量；对Netflix测速基础设施的结果不等于Netflix账号可用性或视频解锁情况。"
+      }
+    ]
+  },
+  {
+    "resourceId": "google-public-dns",
+    "code": "FR-003",
+    "name": "Google Public DNS",
+    "provider": "Google",
+    "category": "免费网络资源与检测",
+    "platform": "支持自定义DNS的设备及网络",
+    "officialUrl": "https://developers.google.com/speed/public-dns",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费公共服务。",
+    "answerFirst": "提供公共递归DNS解析服务，用于了解域名解析及诊断DNS问题。",
+    "limitations": "DNS不等于VPN，不能保证隐藏IP、解决网络中断或解除服务限制；配置前记录原设置。",
+    "keywords": [
+      "Google Public DNS官网",
+      "Google Public DNS免费吗",
+      "Google Public DNS使用教程",
+      "Google Public DNS免费条件",
+      "Google Public DNS使用限制",
+      "Google Public DNS替代工具",
+      "免费DNS",
+      "Google DNS",
+      "公共DNS",
+      "DNS解析失败",
+      "DNS设置",
+      "DNS与VPN区别"
+    ],
+    "candidateUrl": "/resources/network/google-public-dns/",
+    "qas": [
+      {
+        "question": "Google Public DNS是什么？",
+        "answer": "提供公共递归DNS解析服务，用于了解域名解析及诊断DNS问题。"
+      },
+      {
+        "question": "更换DNS就是更换出口IP吗？",
+        "answer": "不是。DNS主要负责名称解析，通常不改变网络出口IP。"
+      },
+      {
+        "question": "从哪里查看Google Public DNS的免费条件及入口？",
+        "answer": "从 https://developers.google.com/speed/public-dns 进入，并查阅 https://developers.google.com/speed/public-dns 所指向的官方资料。DNS不等于VPN，不能保证隐藏IP、解决网络中断或解除服务限制；配置前记录原设置。"
+      }
+    ]
+  },
+  {
+    "resourceId": "ripestat",
+    "code": "FR-004",
+    "name": "RIPEstat",
+    "provider": "RIPE NCC",
+    "category": "免费网络资源与检测",
+    "platform": "浏览器",
+    "officialUrl": "https://stat.ripe.net/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费公共查询。",
+    "answerFirst": "查询IP地址、ASN及互联网路由相关数据，适合网络实体研究。",
+    "limitations": "注册地址、路由公告与真实服务器位置不是同一个概念；不应据此断言住宅IP或安全性。",
+    "keywords": [
+      "RIPEstat官网",
+      "RIPEstat免费吗",
+      "RIPEstat使用教程",
+      "RIPEstat免费条件",
+      "RIPEstat使用限制",
+      "RIPEstat替代工具",
+      "ASN查询",
+      "IP地址段查询",
+      "BGP路由查询",
+      "RIPEstat教程",
+      "IP归属查询",
+      "网络运营商查询"
+    ],
+    "candidateUrl": "/resources/network/ripestat/",
+    "qas": [
+      {
+        "question": "RIPEstat是什么？",
+        "answer": "查询IP地址、ASN及互联网路由相关数据，适合网络实体研究。"
+      },
+      {
+        "question": "ASN能证明某个节点是住宅IP吗？",
+        "answer": "不能。ASN提供网络归属等线索，住宅属性需额外可靠证据。"
+      },
+      {
+        "question": "从哪里查看RIPEstat的免费条件及入口？",
+        "answer": "从 https://stat.ripe.net/ 进入，并查阅 https://stat.ripe.net/ 所指向的官方资料。注册地址、路由公告与真实服务器位置不是同一个概念；不应据此断言住宅IP或安全性。"
+      }
+    ]
+  },
+  {
+    "resourceId": "proton-vpn-free",
+    "code": "FR-005",
+    "name": "Proton VPN Free",
+    "provider": "Proton",
+    "category": "免费网络资源与检测",
+    "platform": "官方支持平台",
+    "officialUrl": "https://protonvpn.com/free-vpn",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费基础套餐。",
+    "answerFirst": "官方提供的免费VPN产品，适合研究免费与付费VPN的服务差异。",
+    "limitations": "免费节点、设备、功能及地区条件以官方当前页面为准；不承诺平台解锁、匿名性或实际速度。",
+    "keywords": [
+      "Proton VPN Free官网",
+      "Proton VPN Free免费吗",
+      "Proton VPN Free使用教程",
+      "Proton VPN Free免费条件",
+      "Proton VPN Free使用限制",
+      "Proton VPN Free替代工具",
+      "免费VPN",
+      "Proton VPN免费版",
+      "Proton VPN下载",
+      "免费VPN限制",
+      "免费VPN隐私",
+      "免费VPN与付费VPN区别"
+    ],
+    "candidateUrl": "/resources/network/proton-vpn-free/",
+    "qas": [
+      {
+        "question": "Proton VPN Free是什么？",
+        "answer": "官方提供的免费VPN产品，适合研究免费与付费VPN的服务差异。"
+      },
+      {
+        "question": "免费版是否等于付费版全部权益？",
+        "answer": "不是。免费计划和付费计划的功能范围不同，需要查看当前官方对照表。"
+      },
+      {
+        "question": "从哪里查看Proton VPN Free的免费条件及入口？",
+        "answer": "从 https://protonvpn.com/free-vpn 进入，并查阅 https://protonvpn.com/free-vpn 所指向的官方资料。免费节点、设备、功能及地区条件以官方当前页面为准；不承诺平台解锁、匿名性或实际速度。"
+      }
+    ]
+  },
+  {
+    "resourceId": "windscribe-free",
+    "code": "FR-006",
+    "name": "Windscribe Free",
+    "provider": "Windscribe",
+    "category": "免费网络资源与检测",
+    "platform": "官方支持平台",
+    "officialUrl": "https://windscribe.com/features/use-for-free",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费基础套餐。",
+    "answerFirst": "官方免费VPN计划，可作为免费额度、地区选择与账户条件研究对象。",
+    "limitations": "流量额度及验证条件可能变化；不写未经核验的固定GB数，不保证流媒体或AI平台可用。",
+    "keywords": [
+      "Windscribe Free官网",
+      "Windscribe Free免费吗",
+      "Windscribe Free使用教程",
+      "Windscribe Free免费条件",
+      "Windscribe Free使用限制",
+      "Windscribe Free替代工具",
+      "Windscribe免费版",
+      "免费VPN流量",
+      "Windscribe下载",
+      "免费VPN地区",
+      "VPN账户验证",
+      "Windscribe与Proton对比"
+    ],
+    "candidateUrl": "/resources/network/windscribe-free/",
+    "qas": [
+      {
+        "question": "Windscribe Free是什么？",
+        "answer": "官方免费VPN计划，可作为免费额度、地区选择与账户条件研究对象。"
+      },
+      {
+        "question": "免费额度是永久无限的吗？",
+        "answer": "不应这样理解。免费计划的流量和使用条件以现行官方规则为准。"
+      },
+      {
+        "question": "从哪里查看Windscribe Free的免费条件及入口？",
+        "answer": "从 https://windscribe.com/features/use-for-free 进入，并查阅 https://windscribe.com/features/use-for-free 所指向的官方资料。流量额度及验证条件可能变化；不写未经核验的固定GB数，不保证流媒体或AI平台可用。"
+      }
+    ]
+  },
+  {
+    "resourceId": "google-search-console",
+    "code": "FR-007",
+    "name": "Google Search Console",
+    "provider": "Google",
+    "category": "免费SEO与网站检测",
+    "platform": "浏览器；需要站点权限",
+    "officialUrl": "https://search.google.com/search-console/about",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费站长工具。",
+    "answerFirst": "查看Google搜索表现、索引及抓取相关信息，辅助网站维护。",
+    "limitations": "需要验证站点所有权；数据有延迟，提交URL及Sitemap不等于收录承诺。",
+    "keywords": [
+      "Google Search Console官网",
+      "Google Search Console免费吗",
+      "Google Search Console使用教程",
+      "Google Search Console免费条件",
+      "Google Search Console使用限制",
+      "Google Search Console替代工具",
+      "GSC教程",
+      "谷歌站长工具",
+      "网站地图提交",
+      "Google收录查询",
+      "网址检查",
+      "搜索表现分析"
+    ],
+    "candidateUrl": "/resources/seo/google-search-console/",
+    "qas": [
+      {
+        "question": "Google Search Console是什么？",
+        "answer": "查看Google搜索表现、索引及抓取相关信息，辅助网站维护。"
+      },
+      {
+        "question": "提交Sitemap后是否一定收录？",
+        "answer": "不一定。Sitemap帮助发现URL，最终索引由搜索引擎决定。"
+      },
+      {
+        "question": "从哪里查看Google Search Console的免费条件及入口？",
+        "answer": "从 https://search.google.com/search-console/about 进入，并查阅 https://search.google.com/search-console/about 所指向的官方资料。需要验证站点所有权；数据有延迟，提交URL及Sitemap不等于收录承诺。"
+      }
+    ]
+  },
+  {
+    "resourceId": "bing-webmaster-tools",
+    "code": "FR-008",
+    "name": "Bing Webmaster Tools",
+    "provider": "Microsoft",
+    "category": "免费SEO与网站检测",
+    "platform": "浏览器；需要站点权限",
+    "officialUrl": "https://www.bing.com/webmasters/",
+    "verificationStatus": "入口已访问；细则待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费站长工具。",
+    "answerFirst": "用于Bing搜索表现、站点管理和索引相关工作。",
+    "limitations": "官方入口为动态页面，本轮未读取完整功能说明；具体报告、配额及验证方式待核验。",
+    "keywords": [
+      "Bing Webmaster Tools官网",
+      "Bing Webmaster Tools免费吗",
+      "Bing Webmaster Tools使用教程",
+      "Bing Webmaster Tools免费条件",
+      "Bing Webmaster Tools使用限制",
+      "Bing Webmaster Tools替代工具",
+      "Bing站长工具",
+      "必应收录",
+      "Bing网站地图",
+      "Bing网站验证",
+      "Bing SEO",
+      "IndexNow知识"
+    ],
+    "candidateUrl": "/resources/seo/bing-webmaster-tools/",
+    "qas": [
+      {
+        "question": "Bing Webmaster Tools是什么？",
+        "answer": "用于Bing搜索表现、站点管理和索引相关工作。"
+      },
+      {
+        "question": "Google收录是否代表Bing也收录？",
+        "answer": "不是。不同搜索引擎独立发现、抓取和索引网页。"
+      },
+      {
+        "question": "从哪里查看Bing Webmaster Tools的免费条件及入口？",
+        "answer": "从 https://www.bing.com/webmasters/ 进入，并查阅 https://www.bing.com/webmasters/about 所指向的官方资料。官方入口为动态页面，本轮未读取完整功能说明；具体报告、配额及验证方式待核验。"
+      }
+    ]
+  },
+  {
+    "resourceId": "pagespeed-insights",
+    "code": "FR-009",
+    "name": "PageSpeed Insights",
+    "provider": "Google",
+    "category": "免费SEO与网站检测",
+    "platform": "浏览器",
+    "officialUrl": "https://pagespeed.web.dev/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费检测工具。",
+    "answerFirst": "分析页面性能，并在有数据时展示实验室与真实用户体验指标。",
+    "limitations": "实验室分数不等同现场体验；缺少CrUX数据不代表网站故障。",
+    "keywords": [
+      "PageSpeed Insights官网",
+      "PageSpeed Insights免费吗",
+      "PageSpeed Insights使用教程",
+      "PageSpeed Insights免费条件",
+      "PageSpeed Insights使用限制",
+      "PageSpeed Insights替代工具",
+      "PageSpeed测速",
+      "网站速度检测",
+      "LCP优化",
+      "CLS优化",
+      "INP指标",
+      "Core Web Vitals"
+    ],
+    "candidateUrl": "/resources/seo/pagespeed-insights/",
+    "qas": [
+      {
+        "question": "PageSpeed Insights是什么？",
+        "answer": "分析页面性能，并在有数据时展示实验室与真实用户体验指标。"
+      },
+      {
+        "question": "性能100分是否保证排名第一？",
+        "answer": "不能。性能是用户体验相关因素之一，不是搜索排名保证。"
+      },
+      {
+        "question": "从哪里查看PageSpeed Insights的免费条件及入口？",
+        "answer": "从 https://pagespeed.web.dev/ 进入，并查阅 https://developers.google.com/speed/docs/insights/v5/about 所指向的官方资料。实验室分数不等同现场体验；缺少CrUX数据不代表网站故障。"
+      }
+    ]
+  },
+  {
+    "resourceId": "rich-results-test",
+    "code": "FR-010",
+    "name": "Rich Results Test",
+    "provider": "Google",
+    "category": "免费SEO与网站检测",
+    "platform": "浏览器",
+    "officialUrl": "https://search.google.com/test/rich-results",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费检测工具。",
+    "answerFirst": "检查页面或代码是否符合Google支持的富媒体搜索结果类型相关要求。",
+    "limitations": "检测通过不保证获得富媒体结果；并非所有Schema类型都属于Google富结果支持范围。",
+    "keywords": [
+      "Rich Results Test官网",
+      "Rich Results Test免费吗",
+      "Rich Results Test使用教程",
+      "Rich Results Test免费条件",
+      "Rich Results Test使用限制",
+      "Rich Results Test替代工具",
+      "富媒体结果测试",
+      "JSON-LD检测",
+      "Google结构化数据",
+      "Schema错误",
+      "Article Schema",
+      "Breadcrumb检测"
+    ],
+    "candidateUrl": "/resources/seo/rich-results-test/",
+    "qas": [
+      {
+        "question": "Rich Results Test是什么？",
+        "answer": "检查页面或代码是否符合Google支持的富媒体搜索结果类型相关要求。"
+      },
+      {
+        "question": "富结果测试通过是否保证显示FAQ？",
+        "answer": "不保证。展示取决于Google政策、资格及搜索系统判断。"
+      },
+      {
+        "question": "从哪里查看Rich Results Test的免费条件及入口？",
+        "answer": "从 https://search.google.com/test/rich-results 进入，并查阅 https://search.google.com/test/rich-results 所指向的官方资料。检测通过不保证获得富媒体结果；并非所有Schema类型都属于Google富结果支持范围。"
+      }
+    ]
+  },
+  {
+    "resourceId": "schema-validator",
+    "code": "FR-011",
+    "name": "Schema Markup Validator",
+    "provider": "Schema.org",
+    "category": "免费SEO与网站检测",
+    "platform": "浏览器",
+    "officialUrl": "https://validator.schema.org/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费检测工具。",
+    "answerFirst": "检查网页中的Schema.org结构化标记及相关问题。",
+    "limitations": "语法正确不代表事实正确，也不代表获得搜索结果展示资格。",
+    "keywords": [
+      "Schema Markup Validator官网",
+      "Schema Markup Validator免费吗",
+      "Schema Markup Validator使用教程",
+      "Schema Markup Validator免费条件",
+      "Schema Markup Validator使用限制",
+      "Schema Markup Validator替代工具",
+      "Schema验证",
+      "JSON-LD验证",
+      "结构化数据工具",
+      "实体关系检测",
+      "Schema.org教程",
+      "GEO结构化数据"
+    ],
+    "candidateUrl": "/resources/seo/schema-validator/",
+    "qas": [
+      {
+        "question": "Schema Markup Validator是什么？",
+        "answer": "检查网页中的Schema.org结构化标记及相关问题。"
+      },
+      {
+        "question": "GEO需要特殊Schema吗？",
+        "answer": "没有普遍必须使用的GEO专用Schema；应使用适合真实页面的标准标记。"
+      },
+      {
+        "question": "从哪里查看Schema Markup Validator的免费条件及入口？",
+        "answer": "从 https://validator.schema.org/ 进入，并查阅 https://validator.schema.org/ 所指向的官方资料。语法正确不代表事实正确，也不代表获得搜索结果展示资格。"
+      }
+    ]
+  },
+  {
+    "resourceId": "w3c-validator",
+    "code": "FR-012",
+    "name": "W3C Markup Validator",
+    "provider": "W3C",
+    "category": "免费SEO与网站检测",
+    "platform": "浏览器",
+    "officialUrl": "https://validator.w3.org/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费检测工具。",
+    "answerFirst": "检查网页标记，提供URL、上传文件或直接输入等方式。",
+    "limitations": "标记验证不能替代无障碍、浏览器、SEO和安全测试；现代HTML可另查官方Nu检查器。",
+    "keywords": [
+      "W3C Markup Validator官网",
+      "W3C Markup Validator免费吗",
+      "W3C Markup Validator使用教程",
+      "W3C Markup Validator免费条件",
+      "W3C Markup Validator使用限制",
+      "W3C Markup Validator替代工具",
+      "HTML验证",
+      "W3C在线检测",
+      "网页语法检查",
+      "HTML错误修复",
+      "静态网页验收",
+      "SEO HTML规范"
+    ],
+    "candidateUrl": "/resources/seo/w3c-validator/",
+    "qas": [
+      {
+        "question": "W3C Markup Validator是什么？",
+        "answer": "检查网页标记，提供URL、上传文件或直接输入等方式。"
+      },
+      {
+        "question": "HTML没有错误是否等于全站SEO合格？",
+        "answer": "不等于。仍需检查可索引性、内容质量、链接、规范URL与体验。"
+      },
+      {
+        "question": "从哪里查看W3C Markup Validator的免费条件及入口？",
+        "answer": "从 https://validator.w3.org/ 进入，并查阅 https://validator.w3.org/ 所指向的官方资料。标记验证不能替代无障碍、浏览器、SEO和安全测试；现代HTML可另查官方Nu检查器。"
+      }
+    ]
+  },
+  {
+    "resourceId": "github",
+    "code": "FR-013",
+    "name": "GitHub",
+    "provider": "GitHub",
+    "category": "免费建站与开发资源",
+    "platform": "网页、Git客户端",
+    "officialUrl": "https://github.com/",
+    "verificationStatus": "入口候选；现行权益待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费基础功能。",
+    "answerFirst": "代码仓库及版本协作平台，可管理博客源代码与内容更新。",
+    "limitations": "免费账号不代表所有CI、存储及企业功能免费；公共仓库会公开内容。",
+    "keywords": [
+      "GitHub官网",
+      "GitHub免费吗",
+      "GitHub使用教程",
+      "GitHub免费条件",
+      "GitHub使用限制",
+      "GitHub替代工具",
+      "GitHub免费仓库",
+      "GitHub博客源码",
+      "Git版本管理",
+      "GitHub私有仓库",
+      "GitHub Actions额度",
+      "GitHub建站"
+    ],
+    "candidateUrl": "/resources/development/github/",
+    "qas": [
+      {
+        "question": "GitHub是什么？",
+        "answer": "代码仓库及版本协作平台，可管理博客源代码与内容更新。"
+      },
+      {
+        "question": "公共仓库可以存订阅令牌吗？",
+        "answer": "不可以公开私人令牌或账户密码；误提交应立即撤销并轮换凭据。"
+      },
+      {
+        "question": "从哪里查看GitHub的免费条件及入口？",
+        "answer": "从 https://github.com/ 进入，并查阅 https://docs.github.com/ 所指向的官方资料。免费账号不代表所有CI、存储及企业功能免费；公共仓库会公开内容。"
+      }
+    ]
+  },
+  {
+    "resourceId": "github-pages",
+    "code": "FR-014",
+    "name": "GitHub Pages",
+    "provider": "GitHub",
+    "category": "免费建站与开发资源",
+    "platform": "静态HTML/CSS/JS",
+    "officialUrl": "https://pages.github.com/",
+    "verificationStatus": "正文已查阅；使用政策须另核；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费托管条件适用。",
+    "answerFirst": "可从GitHub仓库发布静态网站，适合项目文档及符合政策的站点。",
+    "limitations": "免费账户公开仓库条件及使用政策需要遵守；不能默认适合作为商业交易或商业SaaS托管。",
+    "keywords": [
+      "GitHub Pages官网",
+      "GitHub Pages免费吗",
+      "GitHub Pages使用教程",
+      "GitHub Pages免费条件",
+      "GitHub Pages使用限制",
+      "GitHub Pages替代工具",
+      "GitHub Pages免费建站",
+      "GitHub Pages域名",
+      "静态网站托管",
+      "VitePress Pages",
+      "GitHub Pages 404",
+      "GitHub Pages限制"
+    ],
+    "candidateUrl": "/resources/development/github-pages/",
+    "qas": [
+      {
+        "question": "GitHub Pages是什么？",
+        "answer": "可从GitHub仓库发布静态网站，适合项目文档及符合政策的站点。"
+      },
+      {
+        "question": "GitHub Pages适合任意商业用途吗？",
+        "answer": "不是。需先核对官方使用限制，选择符合项目性质的托管服务。"
+      },
+      {
+        "question": "从哪里查看GitHub Pages的免费条件及入口？",
+        "answer": "从 https://pages.github.com/ 进入，并查阅 https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages 所指向的官方资料。免费账户公开仓库条件及使用政策需要遵守；不能默认适合作为商业交易或商业SaaS托管。"
+      }
+    ]
+  },
+  {
+    "resourceId": "cloudflare-pages",
+    "code": "FR-015",
+    "name": "Cloudflare Pages",
+    "provider": "Cloudflare",
+    "category": "免费建站与开发资源",
+    "platform": "静态站点及适用Functions",
+    "officialUrl": "https://pages.cloudflare.com/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费额度。",
+    "answerFirst": "提供静态站点部署能力，可接入Git仓库或使用支持的上传方式。",
+    "limitations": "构建、文件、项目及Functions等资源限制随计划变化；域名注册并非随托管免费。",
+    "keywords": [
+      "Cloudflare Pages官网",
+      "Cloudflare Pages免费吗",
+      "Cloudflare Pages使用教程",
+      "Cloudflare Pages免费条件",
+      "Cloudflare Pages使用限制",
+      "Cloudflare Pages替代工具",
+      "Cloudflare Pages免费托管",
+      "Astro部署",
+      "VitePress部署",
+      "Pages自定义域名",
+      "Pages构建失败",
+      "Pages网站地图"
+    ],
+    "candidateUrl": "/resources/development/cloudflare-pages/",
+    "qas": [
+      {
+        "question": "Cloudflare Pages是什么？",
+        "answer": "提供静态站点部署能力，可接入Git仓库或使用支持的上传方式。"
+      },
+      {
+        "question": "免费托管是否包含免费自定义域名？",
+        "answer": "不必然。自定义域名通常需要另行取得，且遵守托管计划条件。"
+      },
+      {
+        "question": "从哪里查看Cloudflare Pages的免费条件及入口？",
+        "answer": "从 https://pages.cloudflare.com/ 进入，并查阅 https://developers.cloudflare.com/pages/platform/limits/ 所指向的官方资料。构建、文件、项目及Functions等资源限制随计划变化；域名注册并非随托管免费。"
+      }
+    ]
+  },
+  {
+    "resourceId": "astro",
+    "code": "FR-016",
+    "name": "Astro",
+    "provider": "Astro项目",
+    "category": "免费建站与开发资源",
+    "platform": "Node.js开发环境",
+    "officialUrl": "https://astro.build/",
+    "verificationStatus": "入口候选；版本待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "开源软件。",
+    "answerFirst": "面向内容网站的Web框架，适用于Markdown博客、静态内容与按需交互。",
+    "limitations": "开源框架不包含域名、服务器、外部API的全部成本；版本和Node要求需核对。",
+    "keywords": [
+      "Astro官网",
+      "Astro免费吗",
+      "Astro使用教程",
+      "Astro免费条件",
+      "Astro使用限制",
+      "Astro替代工具",
+      "Astro免费建站",
+      "Astro博客",
+      "Astro Markdown",
+      "Astro SEO",
+      "Astro Sitemap",
+      "Astro Pagefind"
+    ],
+    "candidateUrl": "/resources/development/astro/",
+    "qas": [
+      {
+        "question": "Astro是什么？",
+        "answer": "面向内容网站的Web框架，适用于Markdown博客、静态内容与按需交互。"
+      },
+      {
+        "question": "Astro必须部署服务器吗？",
+        "answer": "静态构建可以发布到合适的静态托管；动态渲染则需对应运行环境。"
+      },
+      {
+        "question": "从哪里查看Astro的免费条件及入口？",
+        "answer": "从 https://astro.build/ 进入，并查阅 https://docs.astro.build/ 所指向的官方资料。开源框架不包含域名、服务器、外部API的全部成本；版本和Node要求需核对。"
+      }
+    ]
+  },
+  {
+    "resourceId": "vitepress",
+    "code": "FR-017",
+    "name": "VitePress",
+    "provider": "VitePress项目",
+    "category": "免费建站与开发资源",
+    "platform": "Node.js开发环境",
+    "officialUrl": "https://vitepress.dev/",
+    "verificationStatus": "入口候选；版本待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "开源软件。",
+    "answerFirst": "基于Vite与Vue的静态站点生成器，适合知识库、技术文档及自定义主题博客。",
+    "limitations": "不是开箱即用的所有商业博客功能集合；需按实际配置实现SEO和路由。",
+    "keywords": [
+      "VitePress官网",
+      "VitePress免费吗",
+      "VitePress使用教程",
+      "VitePress免费条件",
+      "VitePress使用限制",
+      "VitePress替代工具",
+      "VitePress免费建站",
+      "VitePress主题",
+      "VitePress Markdown",
+      "VitePress SEO",
+      "VitePress Apache",
+      "VitePress Sitemap"
+    ],
+    "candidateUrl": "/resources/development/vitepress/",
+    "qas": [
+      {
+        "question": "VitePress是什么？",
+        "answer": "基于Vite与Vue的静态站点生成器，适合知识库、技术文档及自定义主题博客。"
+      },
+      {
+        "question": "VitePress可用于普通博客吗？",
+        "answer": "可以，但需要根据博客需求实现内容布局、导航及搜索等功能。"
+      },
+      {
+        "question": "从哪里查看VitePress的免费条件及入口？",
+        "answer": "从 https://vitepress.dev/ 进入，并查阅 https://vitepress.dev/guide/what-is-vitepress 所指向的官方资料。不是开箱即用的所有商业博客功能集合；需按实际配置实现SEO和路由。"
+      }
+    ]
+  },
+  {
+    "resourceId": "pagefind",
+    "code": "FR-018",
+    "name": "Pagefind",
+    "provider": "Pagefind项目",
+    "category": "免费建站与开发资源",
+    "platform": "静态HTML及浏览器",
+    "officialUrl": "https://pagefind.app/",
+    "verificationStatus": "入口候选；版本待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "开源软件。",
+    "answerFirst": "在构建后索引静态HTML，提供无需常驻搜索服务器的站内全文检索。",
+    "limitations": "中文分词、语言支持、索引大小及版本行为需确认；不等于Google/Bing索引。",
+    "keywords": [
+      "Pagefind官网",
+      "Pagefind免费吗",
+      "Pagefind使用教程",
+      "Pagefind免费条件",
+      "Pagefind使用限制",
+      "Pagefind替代工具",
+      "Pagefind中文搜索",
+      "静态博客全文搜索",
+      "Pagefind安装",
+      "Pagefind Astro",
+      "Pagefind VitePress",
+      "Pagefind索引失败"
+    ],
+    "candidateUrl": "/resources/development/pagefind/",
+    "qas": [
+      {
+        "question": "Pagefind是什么？",
+        "answer": "在构建后索引静态HTML，提供无需常驻搜索服务器的站内全文检索。"
+      },
+      {
+        "question": "Pagefind能让网站自动被Google收录吗？",
+        "answer": "不能。它提供站内搜索，不负责外部搜索引擎索引。"
+      },
+      {
+        "question": "从哪里查看Pagefind的免费条件及入口？",
+        "answer": "从 https://pagefind.app/ 进入，并查阅 https://pagefind.app/docs/ 所指向的官方资料。中文分词、语言支持、索引大小及版本行为需确认；不等于Google/Bing索引。"
+      }
+    ]
+  },
+  {
+    "resourceId": "unsplash",
+    "code": "FR-019",
+    "name": "Unsplash",
+    "provider": "Unsplash",
+    "category": "免费设计素材与字体",
+    "platform": "网页",
+    "officialUrl": "https://unsplash.com/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费授权素材与付费内容并存。",
+    "answerFirst": "提供摄影素材，适合编辑插图、博客封面及背景研究。",
+    "limitations": "区分免费授权和Unsplash+；不得把原图无实质修改转售或复制图库；人物肖像和商标权需另核。",
+    "keywords": [
+      "Unsplash官网",
+      "Unsplash免费吗",
+      "Unsplash使用教程",
+      "Unsplash免费条件",
+      "Unsplash使用限制",
+      "Unsplash替代工具",
+      "Unsplash免费图片",
+      "Unsplash商用授权",
+      "博客封面图片",
+      "免费摄影素材",
+      "Unsplash版权",
+      "Unsplash与Pexels"
+    ],
+    "candidateUrl": "/resources/design/unsplash/",
+    "qas": [
+      {
+        "question": "Unsplash是什么？",
+        "answer": "提供摄影素材，适合编辑插图、博客封面及背景研究。"
+      },
+      {
+        "question": "免费图片可以直接转售原图吗？",
+        "answer": "不能据免费授权作此推断。须遵守相应素材许可的再销售限制。"
+      },
+      {
+        "question": "从哪里查看Unsplash的免费条件及入口？",
+        "answer": "从 https://unsplash.com/ 进入，并查阅 https://unsplash.com/license 所指向的官方资料。区分免费授权和Unsplash+；不得把原图无实质修改转售或复制图库；人物肖像和商标权需另核。"
+      }
+    ]
+  },
+  {
+    "resourceId": "pexels",
+    "code": "FR-020",
+    "name": "Pexels",
+    "provider": "Pexels",
+    "category": "免费设计素材与字体",
+    "platform": "网页",
+    "officialUrl": "https://www.pexels.com/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费授权素材。",
+    "answerFirst": "提供图片及视频素材，适合博客配图、视频及视觉设计。",
+    "limitations": "免费许可不自动覆盖商标、肖像或暗示代言；不得不加修改转售素材。",
+    "keywords": [
+      "Pexels官网",
+      "Pexels免费吗",
+      "Pexels使用教程",
+      "Pexels免费条件",
+      "Pexels使用限制",
+      "Pexels替代工具",
+      "Pexels免费图片",
+      "免费视频素材",
+      "Pexels商用",
+      "Pexels版权",
+      "免费博客配图",
+      "Pexels下载"
+    ],
+    "candidateUrl": "/resources/design/pexels/",
+    "qas": [
+      {
+        "question": "Pexels是什么？",
+        "answer": "提供图片及视频素材，适合博客配图、视频及视觉设计。"
+      },
+      {
+        "question": "能把素材人物当成机场真实客户吗？",
+        "answer": "不能。素材图片不是实际客户证明，也不应暗示人物代言。"
+      },
+      {
+        "question": "从哪里查看Pexels的免费条件及入口？",
+        "answer": "从 https://www.pexels.com/ 进入，并查阅 https://www.pexels.com/license/ 所指向的官方资料。免费许可不自动覆盖商标、肖像或暗示代言；不得不加修改转售素材。"
+      }
+    ]
+  },
+  {
+    "resourceId": "pixabay",
+    "code": "FR-021",
+    "name": "Pixabay",
+    "provider": "Pixabay",
+    "category": "免费设计素材与字体",
+    "platform": "网页",
+    "officialUrl": "https://pixabay.com/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费授权素材。",
+    "answerFirst": "涵盖图像、视频、音乐、音效等内容，适合多媒体资源研究。",
+    "limitations": "不同作品可能涉及第三方权利；不得将单独素材当作可自由转售资源包，音乐还需考虑平台权利声明。",
+    "keywords": [
+      "Pixabay官网",
+      "Pixabay免费吗",
+      "Pixabay使用教程",
+      "Pixabay免费条件",
+      "Pixabay使用限制",
+      "Pixabay替代工具",
+      "Pixabay免费素材",
+      "免费音乐素材",
+      "Pixabay视频",
+      "Pixabay授权",
+      "免版税素材",
+      "Pixabay商用限制"
+    ],
+    "candidateUrl": "/resources/design/pixabay/",
+    "qas": [
+      {
+        "question": "Pixabay是什么？",
+        "answer": "涵盖图像、视频、音乐、音效等内容，适合多媒体资源研究。"
+      },
+      {
+        "question": "免版税是否等于没有版权？",
+        "answer": "不是。免版税描述授权方式，仍有版权及使用限制。"
+      },
+      {
+        "question": "从哪里查看Pixabay的免费条件及入口？",
+        "answer": "从 https://pixabay.com/ 进入，并查阅 https://pixabay.com/service/license-summary/ 所指向的官方资料。不同作品可能涉及第三方权利；不得将单独素材当作可自由转售资源包，音乐还需考虑平台权利声明。"
+      }
+    ]
+  },
+  {
+    "resourceId": "google-fonts",
+    "code": "FR-022",
+    "name": "Google Fonts",
+    "provider": "Google Fonts",
+    "category": "免费设计素材与字体",
+    "platform": "网页、字体文件",
+    "officialUrl": "https://fonts.google.com/",
+    "verificationStatus": "入口已访问；许可证细则待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "开放字体资源。",
+    "answerFirst": "用于选择网站字体、排版及字体自托管研究。",
+    "limitations": "本轮许可证页面未返回可读正文；逐字体核对许可，改名、再分发及商标条件不能概括。",
+    "keywords": [
+      "Google Fonts官网",
+      "Google Fonts免费吗",
+      "Google Fonts使用教程",
+      "Google Fonts免费条件",
+      "Google Fonts使用限制",
+      "Google Fonts替代工具",
+      "Google Fonts免费字体",
+      "免费商用字体",
+      "中文网页字体",
+      "字体自托管",
+      "字体许可证",
+      "博客字体优化"
+    ],
+    "candidateUrl": "/resources/design/google-fonts/",
+    "qas": [
+      {
+        "question": "Google Fonts是什么？",
+        "answer": "用于选择网站字体、排版及字体自托管研究。"
+      },
+      {
+        "question": "Google Fonts字体都可任意修改再分发吗？",
+        "answer": "不应概括，须遵循选定字体的具体许可证及名称限制。"
+      },
+      {
+        "question": "从哪里查看Google Fonts的免费条件及入口？",
+        "answer": "从 https://fonts.google.com/ 进入，并查阅 https://fonts.google.com/knowledge/glossary/licensing 所指向的官方资料。本轮许可证页面未返回可读正文；逐字体核对许可，改名、再分发及商标条件不能概括。"
+      }
+    ]
+  },
+  {
+    "resourceId": "lucide",
+    "code": "FR-023",
+    "name": "Lucide",
+    "provider": "Lucide项目",
+    "category": "免费设计素材与字体",
+    "platform": "SVG及前端组件",
+    "officialUrl": "https://lucide.dev/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "开源图标。",
+    "answerFirst": "提供一致的线性图标体系，可用于导航、工具及数据界面。",
+    "limitations": "遵循图标及软件许可证、保留要求的声明；不把第三方品牌图标冒充认证。",
+    "keywords": [
+      "Lucide官网",
+      "Lucide免费吗",
+      "Lucide使用教程",
+      "Lucide免费条件",
+      "Lucide使用限制",
+      "Lucide替代工具",
+      "Lucide免费图标",
+      "SVG图标库",
+      "Vue图标",
+      "Astro图标",
+      "Lucide许可证",
+      "网站导航图标"
+    ],
+    "candidateUrl": "/resources/design/lucide/",
+    "qas": [
+      {
+        "question": "Lucide是什么？",
+        "answer": "提供一致的线性图标体系，可用于导航、工具及数据界面。"
+      },
+      {
+        "question": "图标能替代按钮文字或可访问名称吗？",
+        "answer": "不能一概替代。仅图标按钮也需要明确的可访问名称。"
+      },
+      {
+        "question": "从哪里查看Lucide的免费条件及入口？",
+        "answer": "从 https://lucide.dev/ 进入，并查阅 https://lucide.dev/license 所指向的官方资料。遵循图标及软件许可证、保留要求的声明；不把第三方品牌图标冒充认证。"
+      }
+    ]
+  },
+  {
+    "resourceId": "undraw",
+    "code": "FR-024",
+    "name": "unDraw",
+    "provider": "unDraw",
+    "category": "免费设计素材与字体",
+    "platform": "SVG及网页",
+    "officialUrl": "https://undraw.co/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费授权插画。",
+    "answerFirst": "提供可用于项目的插画，适合知识专题、空状态及使用指南。",
+    "limitations": "许可禁止复制其服务、素材包再分发及特定机器学习用途；具体以官方条款为准。",
+    "keywords": [
+      "unDraw官网",
+      "unDraw免费吗",
+      "unDraw使用教程",
+      "unDraw免费条件",
+      "unDraw使用限制",
+      "unDraw替代工具",
+      "unDraw免费插画",
+      "SVG免费插画",
+      "网站空状态插画",
+      "unDraw商用",
+      "插画授权",
+      "博客插画"
+    ],
+    "candidateUrl": "/resources/design/undraw/",
+    "qas": [
+      {
+        "question": "unDraw是什么？",
+        "answer": "提供可用于项目的插画，适合知识专题、空状态及使用指南。"
+      },
+      {
+        "question": "能把unDraw素材打包做自己的资源下载站吗？",
+        "answer": "不能默认允许，官方许可明确限制素材包再分发与复制服务。"
+      },
+      {
+        "question": "从哪里查看unDraw的免费条件及入口？",
+        "answer": "从 https://undraw.co/ 进入，并查阅 https://undraw.co/license 所指向的官方资料。许可禁止复制其服务、素材包再分发及特定机器学习用途；具体以官方条款为准。"
+      }
+    ]
+  },
+  {
+    "resourceId": "pdf24",
+    "code": "FR-025",
+    "name": "PDF24 Tools",
+    "provider": "PDF24",
+    "category": "免费在线与办公工具",
+    "platform": "浏览器；另有Windows桌面工具",
+    "officialUrl": "https://tools.pdf24.org/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费在线工具。",
+    "answerFirst": "提供PDF合并、拆分、转换、压缩等工具，适合普通文档处理。",
+    "limitations": "在线处理可能上传文件；含身份证、合同、账号或订阅信息的文件优先使用可信离线方案。",
+    "keywords": [
+      "PDF24 Tools官网",
+      "PDF24 Tools免费吗",
+      "PDF24 Tools使用教程",
+      "PDF24 Tools免费条件",
+      "PDF24 Tools使用限制",
+      "PDF24 Tools替代工具",
+      "PDF24免费PDF",
+      "PDF合并",
+      "PDF压缩",
+      "PDF转图片",
+      "免费PDF工具",
+      "PDF24隐私"
+    ],
+    "candidateUrl": "/resources/utilities/pdf24/",
+    "qas": [
+      {
+        "question": "PDF24 Tools是什么？",
+        "answer": "提供PDF合并、拆分、转换、压缩等工具，适合普通文档处理。"
+      },
+      {
+        "question": "敏感PDF适合直接上传吗？",
+        "answer": "不建议默认上传。先核对隐私和处理方式，敏感材料优先离线。"
+      },
+      {
+        "question": "从哪里查看PDF24 Tools的免费条件及入口？",
+        "answer": "从 https://tools.pdf24.org/ 进入，并查阅 https://tools.pdf24.org/en/all-tools 所指向的官方资料。在线处理可能上传文件；含身份证、合同、账号或订阅信息的文件优先使用可信离线方案。"
+      }
+    ]
+  },
+  {
+    "resourceId": "squoosh",
+    "code": "FR-026",
+    "name": "Squoosh",
+    "provider": "Squoosh项目",
+    "category": "免费在线与办公工具",
+    "platform": "浏览器",
+    "officialUrl": "https://squoosh.app/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费在线图像工具。",
+    "answerFirst": "用于图像压缩、编码格式及质量对照，适合博客图片性能优化。",
+    "limitations": "有损压缩可能损失细节；不能把压缩后的图像当作未修改原始证据。",
+    "keywords": [
+      "Squoosh官网",
+      "Squoosh免费吗",
+      "Squoosh使用教程",
+      "Squoosh免费条件",
+      "Squoosh使用限制",
+      "Squoosh替代工具",
+      "Squoosh压图",
+      "免费图片压缩",
+      "WebP转换",
+      "AVIF压缩",
+      "博客图片优化",
+      "图片质量比较"
+    ],
+    "candidateUrl": "/resources/utilities/squoosh/",
+    "qas": [
+      {
+        "question": "Squoosh是什么？",
+        "answer": "用于图像压缩、编码格式及质量对照，适合博客图片性能优化。"
+      },
+      {
+        "question": "压缩越小是否越好？",
+        "answer": "不是。需要在画质、可读性和页面性能之间权衡。"
+      },
+      {
+        "question": "从哪里查看Squoosh的免费条件及入口？",
+        "answer": "从 https://squoosh.app/ 进入，并查阅 https://squoosh.app/ 所指向的官方资料。有损压缩可能损失细节；不能把压缩后的图像当作未修改原始证据。"
+      }
+    ]
+  },
+  {
+    "resourceId": "photopea",
+    "code": "FR-027",
+    "name": "Photopea",
+    "provider": "Photopea",
+    "category": "免费在线与办公工具",
+    "platform": "浏览器",
+    "officialUrl": "https://www.photopea.com/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费基础功能。",
+    "answerFirst": "提供浏览器图像编辑能力，适合简单封面、图层和设计文件处理。",
+    "limitations": "免费功能和付费权益需核对；第三方PSD模板及素材有独立授权。",
+    "keywords": [
+      "Photopea官网",
+      "Photopea免费吗",
+      "Photopea使用教程",
+      "Photopea免费条件",
+      "Photopea使用限制",
+      "Photopea替代工具",
+      "Photopea免费修图",
+      "在线PSD编辑",
+      "Photopea教程",
+      "免费设计工具",
+      "Photopea与GIMP",
+      "博客封面制作"
+    ],
+    "candidateUrl": "/resources/utilities/photopea/",
+    "qas": [
+      {
+        "question": "Photopea是什么？",
+        "answer": "提供浏览器图像编辑能力，适合简单封面、图层和设计文件处理。"
+      },
+      {
+        "question": "使用免费编辑器就能商用任意模板吗？",
+        "answer": "不能。软件使用权与模板、字体和图片的版权是不同事项。"
+      },
+      {
+        "question": "从哪里查看Photopea的免费条件及入口？",
+        "answer": "从 https://www.photopea.com/ 进入，并查阅 https://www.photopea.com/ 所指向的官方资料。免费功能和付费权益需核对；第三方PSD模板及素材有独立授权。"
+      }
+    ]
+  },
+  {
+    "resourceId": "drawio",
+    "code": "FR-028",
+    "name": "diagrams.net / draw.io",
+    "provider": "draw.io项目",
+    "category": "免费在线与办公工具",
+    "platform": "浏览器及官方桌面版本",
+    "officialUrl": "https://app.diagrams.net/",
+    "verificationStatus": "正文已查阅；具体版本权益待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费基础工具。",
+    "answerFirst": "用于流程图、架构图及技术关系图制作。",
+    "limitations": "集成产品可能有独立费用；示意架构不等于真实测试线路。",
+    "keywords": [
+      "diagrams.net / draw.io官网",
+      "diagrams.net / draw.io免费吗",
+      "diagrams.net / draw.io使用教程",
+      "diagrams.net / draw.io免费条件",
+      "diagrams.net / draw.io使用限制",
+      "diagrams.net / draw.io替代工具",
+      "draw.io免费流程图",
+      "diagrams.net教程",
+      "网络拓扑图",
+      "网站架构图",
+      "SVG流程图",
+      "drawio与Excalidraw"
+    ],
+    "candidateUrl": "/resources/utilities/drawio/",
+    "qas": [
+      {
+        "question": "diagrams.net / draw.io是什么？",
+        "answer": "用于流程图、架构图及技术关系图制作。"
+      },
+      {
+        "question": "能用示意图证明某品牌真实线路吗？",
+        "answer": "不能。真实线路需要独立证据；示意图应明确标注。"
+      },
+      {
+        "question": "从哪里查看diagrams.net / draw.io的免费条件及入口？",
+        "answer": "从 https://app.diagrams.net/ 进入，并查阅 https://www.drawio.com/ 所指向的官方资料。集成产品可能有独立费用；示意架构不等于真实测试线路。"
+      }
+    ]
+  },
+  {
+    "resourceId": "excalidraw",
+    "code": "FR-029",
+    "name": "Excalidraw",
+    "provider": "Excalidraw项目",
+    "category": "免费在线与办公工具",
+    "platform": "浏览器",
+    "officialUrl": "https://excalidraw.com/",
+    "verificationStatus": "入口已访问；细则待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "开源组件及在线基础功能。",
+    "answerFirst": "适合手绘风白板、概念图、文章解释图及早期界面草图。",
+    "limitations": "本轮应用入口未返回完整正文；同步、团队及商业服务条件需另核；分享前检查内容。",
+    "keywords": [
+      "Excalidraw官网",
+      "Excalidraw免费吗",
+      "Excalidraw使用教程",
+      "Excalidraw免费条件",
+      "Excalidraw使用限制",
+      "Excalidraw替代工具",
+      "Excalidraw免费白板",
+      "手绘流程图",
+      "Excalidraw教程",
+      "在线白板",
+      "技术知识图",
+      "Excalidraw导出"
+    ],
+    "candidateUrl": "/resources/utilities/excalidraw/",
+    "qas": [
+      {
+        "question": "Excalidraw是什么？",
+        "answer": "适合手绘风白板、概念图、文章解释图及早期界面草图。"
+      },
+      {
+        "question": "手绘图能代替完整技术文档吗？",
+        "answer": "不能。应同时提供概念、条件及事实说明。"
+      },
+      {
+        "question": "从哪里查看Excalidraw的免费条件及入口？",
+        "answer": "从 https://excalidraw.com/ 进入，并查阅 https://github.com/excalidraw/excalidraw 所指向的官方资料。本轮应用入口未返回完整正文；同步、团队及商业服务条件需另核；分享前检查内容。"
+      }
+    ]
+  },
+  {
+    "resourceId": "libreoffice",
+    "code": "FR-030",
+    "name": "LibreOffice",
+    "provider": "The Document Foundation",
+    "category": "免费在线与办公工具",
+    "platform": "Windows/macOS/Linux等官方支持系统",
+    "officialUrl": "https://www.libreoffice.org/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "开源办公软件。",
+    "answerFirst": "提供文档、电子表格及演示文稿等办公编辑能力。",
+    "limitations": "复杂Office格式、宏与字体不一定完全兼容；模板与插件需单独核对。",
+    "keywords": [
+      "LibreOffice官网",
+      "LibreOffice免费吗",
+      "LibreOffice使用教程",
+      "LibreOffice免费条件",
+      "LibreOffice使用限制",
+      "LibreOffice替代工具",
+      "LibreOffice免费下载",
+      "免费办公软件",
+      "Word替代软件",
+      "Calc表格",
+      "免费演示软件",
+      "LibreOffice兼容性"
+    ],
+    "candidateUrl": "/resources/utilities/libreoffice/",
+    "qas": [
+      {
+        "question": "LibreOffice是什么？",
+        "answer": "提供文档、电子表格及演示文稿等办公编辑能力。"
+      },
+      {
+        "question": "能保证所有Office文档完全一致吗？",
+        "answer": "不能，尤其复杂排版、宏及字体需逐份验证。"
+      },
+      {
+        "question": "从哪里查看LibreOffice的免费条件及入口？",
+        "answer": "从 https://www.libreoffice.org/ 进入，并查阅 https://www.libreoffice.org/ 所指向的官方资料。复杂Office格式、宏与字体不一定完全兼容；模板与插件需单独核对。"
+      }
+    ]
+  },
+  {
+    "resourceId": "7zip",
+    "code": "FR-031",
+    "name": "7-Zip",
+    "provider": "7-Zip项目",
+    "category": "免费开源桌面软件",
+    "platform": "Windows及官方提供的其他构建",
+    "officialUrl": "https://www.7-zip.org/",
+    "verificationStatus": "入口候选；版本待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费开源软件。",
+    "answerFirst": "用于压缩与解压缩多种归档格式。",
+    "limitations": "不同格式及平台支持有差异；密码保护压缩包不等于文件安全，来源不明文件不要运行。",
+    "keywords": [
+      "7-Zip官网",
+      "7-Zip免费吗",
+      "7-Zip使用教程",
+      "7-Zip免费条件",
+      "7-Zip使用限制",
+      "7-Zip替代工具",
+      "7-Zip下载",
+      "免费解压软件",
+      "7z文件",
+      "ZIP压缩",
+      "7-Zip教程",
+      "压缩文件安全"
+    ],
+    "candidateUrl": "/resources/software/7zip/",
+    "qas": [
+      {
+        "question": "7-Zip是什么？",
+        "answer": "用于压缩与解压缩多种归档格式。"
+      },
+      {
+        "question": "压缩文件加密能证明内容安全吗？",
+        "answer": "不能。加密保护访问不等于内容无恶意软件。"
+      },
+      {
+        "question": "从哪里查看7-Zip的免费条件及入口？",
+        "answer": "从 https://www.7-zip.org/ 进入，并查阅 https://www.7-zip.org/ 所指向的官方资料。不同格式及平台支持有差异；密码保护压缩包不等于文件安全，来源不明文件不要运行。"
+      }
+    ]
+  },
+  {
+    "resourceId": "vlc",
+    "code": "FR-032",
+    "name": "VLC media player",
+    "provider": "VideoLAN",
+    "category": "免费开源桌面软件",
+    "platform": "桌面及官方支持移动平台",
+    "officialUrl": "https://www.videolan.org/vlc/",
+    "verificationStatus": "入口候选；版本待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费开源软件。",
+    "answerFirst": "本地及支持来源的媒体播放工具，适合媒体格式及字幕知识。",
+    "limitations": "不是免费影视版权来源；播放能力不意味着合法获取任意付费内容。",
+    "keywords": [
+      "VLC media player官网",
+      "VLC media player免费吗",
+      "VLC media player使用教程",
+      "VLC media player免费条件",
+      "VLC media player使用限制",
+      "VLC media player替代工具",
+      "VLC免费下载",
+      "免费视频播放器",
+      "VLC字幕",
+      "视频格式播放",
+      "VLC安装",
+      "VLC与系统播放器"
+    ],
+    "candidateUrl": "/resources/software/vlc/",
+    "qas": [
+      {
+        "question": "VLC media player是什么？",
+        "answer": "本地及支持来源的媒体播放工具，适合媒体格式及字幕知识。"
+      },
+      {
+        "question": "VLC能免费提供所有电影吗？",
+        "answer": "不能。它是播放器，不是影视版权服务。"
+      },
+      {
+        "question": "从哪里查看VLC media player的免费条件及入口？",
+        "answer": "从 https://www.videolan.org/vlc/ 进入，并查阅 https://www.videolan.org/vlc/ 所指向的官方资料。不是免费影视版权来源；播放能力不意味着合法获取任意付费内容。"
+      }
+    ]
+  },
+  {
+    "resourceId": "obs",
+    "code": "FR-033",
+    "name": "OBS Studio",
+    "provider": "OBS Project",
+    "category": "免费开源桌面软件",
+    "platform": "Windows/macOS/Linux",
+    "officialUrl": "https://obsproject.com/",
+    "verificationStatus": "入口候选；版本待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费开源软件。",
+    "answerFirst": "用于录屏、视频采集和直播制作，适合制作真实教程。",
+    "limitations": "直播平台服务、插件和素材可能收费；录制应有权限并避免泄露订阅、密码和个人信息。",
+    "keywords": [
+      "OBS Studio官网",
+      "OBS Studio免费吗",
+      "OBS Studio使用教程",
+      "OBS Studio免费条件",
+      "OBS Studio使用限制",
+      "OBS Studio替代工具",
+      "OBS免费下载",
+      "免费录屏软件",
+      "OBS教程",
+      "OBS码率",
+      "OBS录屏设置",
+      "博客教程录制"
+    ],
+    "candidateUrl": "/resources/software/obs/",
+    "qas": [
+      {
+        "question": "OBS Studio是什么？",
+        "answer": "用于录屏、视频采集和直播制作，适合制作真实教程。"
+      },
+      {
+        "question": "录屏可以公开账号和订阅链接吗？",
+        "answer": "不应公开。制作教程时应遮盖账户凭据及私人订阅。"
+      },
+      {
+        "question": "从哪里查看OBS Studio的免费条件及入口？",
+        "answer": "从 https://obsproject.com/ 进入，并查阅 https://obsproject.com/ 所指向的官方资料。直播平台服务、插件和素材可能收费；录制应有权限并避免泄露订阅、密码和个人信息。"
+      }
+    ]
+  },
+  {
+    "resourceId": "gimp",
+    "code": "FR-034",
+    "name": "GIMP",
+    "provider": "GIMP项目",
+    "category": "免费开源桌面软件",
+    "platform": "Windows/macOS/Linux等",
+    "officialUrl": "https://www.gimp.org/",
+    "verificationStatus": "入口候选；版本待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费开源软件。",
+    "answerFirst": "本地图像编辑工具，可用于裁剪、图层、图像调整及网页配图。",
+    "limitations": "与其他编辑器的专有格式及插件兼容性需验证；不能将修图结果冒充原始测试截图。",
+    "keywords": [
+      "GIMP官网",
+      "GIMP免费吗",
+      "GIMP使用教程",
+      "GIMP免费条件",
+      "GIMP使用限制",
+      "GIMP替代工具",
+      "GIMP免费下载",
+      "免费修图软件",
+      "GIMP图层",
+      "GIMP教程",
+      "GIMP与Photopea",
+      "GIMP图片导出"
+    ],
+    "candidateUrl": "/resources/software/gimp/",
+    "qas": [
+      {
+        "question": "GIMP是什么？",
+        "answer": "本地图像编辑工具，可用于裁剪、图层、图像调整及网页配图。"
+      },
+      {
+        "question": "能用GIMP改测速数字作为实际证据吗？",
+        "answer": "不能。测试证据只能作清晰标注及必要脱敏，不得篡改测量值。"
+      },
+      {
+        "question": "从哪里查看GIMP的免费条件及入口？",
+        "answer": "从 https://www.gimp.org/ 进入，并查阅 https://www.gimp.org/ 所指向的官方资料。与其他编辑器的专有格式及插件兼容性需验证；不能将修图结果冒充原始测试截图。"
+      }
+    ]
+  },
+  {
+    "resourceId": "inkscape",
+    "code": "FR-035",
+    "name": "Inkscape",
+    "provider": "Inkscape项目",
+    "category": "免费开源桌面软件",
+    "platform": "Windows/macOS/Linux等",
+    "officialUrl": "https://inkscape.org/",
+    "verificationStatus": "入口候选；版本待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费开源软件。",
+    "answerFirst": "以矢量图形编辑为核心，适合原创Logo、图标及网络概念插图。",
+    "limitations": "字体与导入素材各有授权；品牌标识不能伪造官方认证。",
+    "keywords": [
+      "Inkscape官网",
+      "Inkscape免费吗",
+      "Inkscape使用教程",
+      "Inkscape免费条件",
+      "Inkscape使用限制",
+      "Inkscape替代工具",
+      "Inkscape免费下载",
+      "免费矢量绘图",
+      "SVG Logo设计",
+      "Inkscape教程",
+      "SVG图标制作",
+      "Inkscape与GIMP"
+    ],
+    "candidateUrl": "/resources/software/inkscape/",
+    "qas": [
+      {
+        "question": "Inkscape是什么？",
+        "answer": "以矢量图形编辑为核心，适合原创Logo、图标及网络概念插图。"
+      },
+      {
+        "question": "SVG是否适合所有照片？",
+        "answer": "不一定。照片通常适合栅格格式，SVG适合矢量形状和图标。"
+      },
+      {
+        "question": "从哪里查看Inkscape的免费条件及入口？",
+        "answer": "从 https://inkscape.org/ 进入，并查阅 https://inkscape.org/ 所指向的官方资料。字体与导入素材各有授权；品牌标识不能伪造官方认证。"
+      }
+    ]
+  },
+  {
+    "resourceId": "audacity",
+    "code": "FR-036",
+    "name": "Audacity",
+    "provider": "Audacity项目",
+    "category": "免费开源桌面软件",
+    "platform": "Windows/macOS/Linux等",
+    "officialUrl": "https://www.audacityteam.org/",
+    "verificationStatus": "入口候选；版本待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费开源软件。",
+    "answerFirst": "本地音频录制与编辑工具，适合教程旁白及音频基础知识。",
+    "limitations": "音乐、配音、插件及可选云服务有独立条款；不得录制或传播无权使用的音频。",
+    "keywords": [
+      "Audacity官网",
+      "Audacity免费吗",
+      "Audacity使用教程",
+      "Audacity免费条件",
+      "Audacity使用限制",
+      "Audacity替代工具",
+      "Audacity免费下载",
+      "免费音频编辑",
+      "Audacity录音",
+      "音频剪辑教程",
+      "教程配音",
+      "Audacity导出"
+    ],
+    "candidateUrl": "/resources/software/audacity/",
+    "qas": [
+      {
+        "question": "Audacity是什么？",
+        "answer": "本地音频录制与编辑工具，适合教程旁白及音频基础知识。"
+      },
+      {
+        "question": "免费编辑软件是否给音乐商用权？",
+        "answer": "不会。音频内容版权与编辑软件许可相互独立。"
+      },
+      {
+        "question": "从哪里查看Audacity的免费条件及入口？",
+        "answer": "从 https://www.audacityteam.org/ 进入，并查阅 https://www.audacityteam.org/ 所指向的官方资料。音乐、配音、插件及可选云服务有独立条款；不得录制或传播无权使用的音频。"
+      }
+    ]
+  },
+  {
+    "resourceId": "mdn",
+    "code": "FR-037",
+    "name": "MDN Web Docs",
+    "provider": "MDN / Mozilla",
+    "category": "免费学习、文档与电子书",
+    "platform": "网页",
+    "officialUrl": "https://developer.mozilla.org/",
+    "verificationStatus": "入口候选；版本待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费公共技术文档。",
+    "answerFirst": "Web标准、HTML、CSS、JavaScript及浏览器API学习资料。",
+    "limitations": "浏览器支持与标准演进需查阅当前兼容表；引用和代码复用遵守页面许可。",
+    "keywords": [
+      "MDN Web Docs官网",
+      "MDN Web Docs免费吗",
+      "MDN Web Docs使用教程",
+      "MDN Web Docs免费条件",
+      "MDN Web Docs使用限制",
+      "MDN Web Docs替代工具",
+      "MDN中文文档",
+      "HTML学习",
+      "CSS教程",
+      "JavaScript文档",
+      "Web API学习",
+      "前端兼容性"
+    ],
+    "candidateUrl": "/resources/learning/mdn/",
+    "qas": [
+      {
+        "question": "MDN Web Docs是什么？",
+        "answer": "Web标准、HTML、CSS、JavaScript及浏览器API学习资料。"
+      },
+      {
+        "question": "MDN中的所有API都能在所有浏览器使用吗？",
+        "answer": "不能，需要查看对应兼容性、版本及实验性状态。"
+      },
+      {
+        "question": "从哪里查看MDN Web Docs的免费条件及入口？",
+        "answer": "从 https://developer.mozilla.org/ 进入，并查阅 https://developer.mozilla.org/ 所指向的官方资料。浏览器支持与标准演进需查阅当前兼容表；引用和代码复用遵守页面许可。"
+      }
+    ]
+  },
+  {
+    "resourceId": "freecodecamp",
+    "code": "FR-038",
+    "name": "freeCodeCamp",
+    "provider": "freeCodeCamp",
+    "category": "免费学习、文档与电子书",
+    "platform": "网页",
+    "officialUrl": "https://www.freecodecamp.org/",
+    "verificationStatus": "入口候选；课程待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费学习资源。",
+    "answerFirst": "提供编程课程和练习，适合从基础向实际项目学习。",
+    "limitations": "课程、证书规则及语言覆盖会更新；学习证书不等同学位或工作保证。",
+    "keywords": [
+      "freeCodeCamp官网",
+      "freeCodeCamp免费吗",
+      "freeCodeCamp使用教程",
+      "freeCodeCamp免费条件",
+      "freeCodeCamp使用限制",
+      "freeCodeCamp替代工具",
+      "freeCodeCamp免费课程",
+      "免费编程学习",
+      "前端入门",
+      "JavaScript练习",
+      "freeCodeCamp中文",
+      "编程项目练习"
+    ],
+    "candidateUrl": "/resources/learning/freecodecamp/",
+    "qas": [
+      {
+        "question": "freeCodeCamp是什么？",
+        "answer": "提供编程课程和练习，适合从基础向实际项目学习。"
+      },
+      {
+        "question": "完成课程保证找到工作吗？",
+        "answer": "不能保证。课程能提供学习路径，但就业还取决于能力和市场条件。"
+      },
+      {
+        "question": "从哪里查看freeCodeCamp的免费条件及入口？",
+        "answer": "从 https://www.freecodecamp.org/ 进入，并查阅 https://www.freecodecamp.org/learn/ 所指向的官方资料。课程、证书规则及语言覆盖会更新；学习证书不等同学位或工作保证。"
+      }
+    ]
+  },
+  {
+    "resourceId": "mit-ocw",
+    "code": "FR-039",
+    "name": "MIT OpenCourseWare",
+    "provider": "Massachusetts Institute of Technology",
+    "category": "免费学习、文档与电子书",
+    "platform": "网页及课程提供的下载方式",
+    "officialUrl": "https://ocw.mit.edu/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "开放课程材料。",
+    "answerFirst": "公开MIT课程材料，可用于自主学习及研究。",
+    "limitations": "并非正式入学、学位或导师服务；课程资源内第三方内容许可可能不同。",
+    "keywords": [
+      "MIT OpenCourseWare官网",
+      "MIT OpenCourseWare免费吗",
+      "MIT OpenCourseWare使用教程",
+      "MIT OpenCourseWare免费条件",
+      "MIT OpenCourseWare使用限制",
+      "MIT OpenCourseWare替代工具",
+      "MIT免费课程",
+      "MIT OCW",
+      "公开课学习",
+      "计算机科学公开课",
+      "免费大学课程",
+      "MIT课程下载"
+    ],
+    "candidateUrl": "/resources/learning/mit-ocw/",
+    "qas": [
+      {
+        "question": "MIT OpenCourseWare是什么？",
+        "answer": "公开MIT课程材料，可用于自主学习及研究。"
+      },
+      {
+        "question": "学习OCW能获得MIT学位吗？",
+        "answer": "不能仅凭自主学习OCW获得MIT学位。"
+      },
+      {
+        "question": "从哪里查看MIT OpenCourseWare的免费条件及入口？",
+        "answer": "从 https://ocw.mit.edu/ 进入，并查阅 https://ocw.mit.edu/ 所指向的官方资料。并非正式入学、学位或导师服务；课程资源内第三方内容许可可能不同。"
+      }
+    ]
+  },
+  {
+    "resourceId": "khan-academy",
+    "code": "FR-040",
+    "name": "Khan Academy",
+    "provider": "Khan Academy",
+    "category": "免费学习、文档与电子书",
+    "platform": "网页及官方应用",
+    "officialUrl": "https://www.khanacademy.org/",
+    "verificationStatus": "入口候选；收费条件待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费学习资源。",
+    "answerFirst": "提供基础学科的讲解和练习资源，适合巩固知识。",
+    "limitations": "额外产品可能有不同收费规则；语言、地区和课程覆盖需核验。",
+    "keywords": [
+      "Khan Academy官网",
+      "Khan Academy免费吗",
+      "Khan Academy使用教程",
+      "Khan Academy免费条件",
+      "Khan Academy使用限制",
+      "Khan Academy替代工具",
+      "可汗学院免费课程",
+      "Khan Academy数学",
+      "免费数学学习",
+      "在线练习",
+      "基础知识课程",
+      "Khan Academy中文"
+    ],
+    "candidateUrl": "/resources/learning/khan-academy/",
+    "qas": [
+      {
+        "question": "Khan Academy是什么？",
+        "answer": "提供基础学科的讲解和练习资源，适合巩固知识。"
+      },
+      {
+        "question": "所有扩展服务都永久免费吗？",
+        "answer": "不应这样推断，需区别主要学习资源与其他产品。"
+      },
+      {
+        "question": "从哪里查看Khan Academy的免费条件及入口？",
+        "answer": "从 https://www.khanacademy.org/ 进入，并查阅 https://www.khanacademy.org/ 所指向的官方资料。额外产品可能有不同收费规则；语言、地区和课程覆盖需核验。"
+      }
+    ]
+  },
+  {
+    "resourceId": "openstax",
+    "code": "FR-041",
+    "name": "OpenStax",
+    "provider": "OpenStax / Rice University",
+    "category": "免费学习、文档与电子书",
+    "platform": "网页及对应教材格式",
+    "officialUrl": "https://openstax.org/",
+    "verificationStatus": "入口已访问；许可证及价格待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "开放教材。",
+    "answerFirst": "提供开放教材资源，适合系统学习及课堂参考。",
+    "limitations": "本轮入口需JavaScript；各教材许可证、印刷版费用及补充服务需逐项核对。",
+    "keywords": [
+      "OpenStax官网",
+      "OpenStax免费吗",
+      "OpenStax使用教程",
+      "OpenStax免费条件",
+      "OpenStax使用限制",
+      "OpenStax替代工具",
+      "OpenStax免费教材",
+      "开放教科书",
+      "免费电子教材",
+      "大学教材资源",
+      "OpenStax版权",
+      "开放教育资源"
+    ],
+    "candidateUrl": "/resources/learning/openstax/",
+    "qas": [
+      {
+        "question": "OpenStax是什么？",
+        "answer": "提供开放教材资源，适合系统学习及课堂参考。"
+      },
+      {
+        "question": "开放教材的纸质版也一定免费吗？",
+        "answer": "不一定。数字阅读、印刷和附加服务可能有不同成本。"
+      },
+      {
+        "question": "从哪里查看OpenStax的免费条件及入口？",
+        "answer": "从 https://openstax.org/ 进入，并查阅 https://openstax.org/ 所指向的官方资料。本轮入口需JavaScript；各教材许可证、印刷版费用及补充服务需逐项核对。"
+      }
+    ]
+  },
+  {
+    "resourceId": "project-gutenberg",
+    "code": "FR-042",
+    "name": "Project Gutenberg",
+    "provider": "Project Gutenberg",
+    "category": "免费学习、文档与电子书",
+    "platform": "网页、电子阅读器",
+    "officialUrl": "https://www.gutenberg.org/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "公共领域及授权电子书。",
+    "answerFirst": "提供大量合法可访问的电子书，以公版作品为重要组成。",
+    "limitations": "美国公版状态不自动适用于所有国家；每本书的版权声明及商标使用条件须核对。",
+    "keywords": [
+      "Project Gutenberg官网",
+      "Project Gutenberg免费吗",
+      "Project Gutenberg使用教程",
+      "Project Gutenberg免费条件",
+      "Project Gutenberg使用限制",
+      "Project Gutenberg替代工具",
+      "古登堡计划",
+      "免费公版电子书",
+      "Project Gutenberg下载",
+      "合法免费电子书",
+      "EPUB电子书",
+      "公版版权"
+    ],
+    "candidateUrl": "/resources/learning/project-gutenberg/",
+    "qas": [
+      {
+        "question": "Project Gutenberg是什么？",
+        "answer": "提供大量合法可访问的电子书，以公版作品为重要组成。"
+      },
+      {
+        "question": "古登堡计划所有作品在全球都无版权吗？",
+        "answer": "不能这样认定。版权期限和权利状态可能因国家及作品而异。"
+      },
+      {
+        "question": "从哪里查看Project Gutenberg的免费条件及入口？",
+        "answer": "从 https://www.gutenberg.org/ 进入，并查阅 https://www.gutenberg.org/policy/permission.html 所指向的官方资料。美国公版状态不自动适用于所有国家；每本书的版权声明及商标使用条件须核对。"
+      }
+    ]
+  },
+  {
+    "resourceId": "chatgpt-free",
+    "code": "FR-043",
+    "name": "ChatGPT Free",
+    "provider": "OpenAI",
+    "category": "免费AI资源",
+    "platform": "官方支持的网页及应用",
+    "officialUrl": "https://chatgpt.com/",
+    "verificationStatus": "正文已查阅；额度待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费基础计划。",
+    "answerFirst": "可用于对话、写作、学习及资料处理，具体功能受免费计划限制。",
+    "limitations": "免费计划不是无限模型额度、免费API或所有功能；地区与账号资格按官方政策。",
+    "keywords": [
+      "ChatGPT Free官网",
+      "ChatGPT Free免费吗",
+      "ChatGPT Free使用教程",
+      "ChatGPT Free免费条件",
+      "ChatGPT Free使用限制",
+      "ChatGPT Free替代工具",
+      "ChatGPT免费版",
+      "ChatGPT免费额度",
+      "ChatGPT官网",
+      "免费AI写作",
+      "ChatGPT免费与付费",
+      "ChatGPT API收费"
+    ],
+    "candidateUrl": "/resources/ai/chatgpt-free/",
+    "qas": [
+      {
+        "question": "ChatGPT Free是什么？",
+        "answer": "可用于对话、写作、学习及资料处理，具体功能受免费计划限制。"
+      },
+      {
+        "question": "免费ChatGPT等于免费API吗？",
+        "answer": "不等于。聊天产品和API是独立产品及计费体系。"
+      },
+      {
+        "question": "从哪里查看ChatGPT Free的免费条件及入口？",
+        "answer": "从 https://chatgpt.com/ 进入，并查阅 https://chatgpt.com/pricing/ 所指向的官方资料。免费计划不是无限模型额度、免费API或所有功能；地区与账号资格按官方政策。"
+      }
+    ]
+  },
+  {
+    "resourceId": "claude-free",
+    "code": "FR-044",
+    "name": "Claude Free",
+    "provider": "Anthropic",
+    "category": "免费AI资源",
+    "platform": "官方支持的网页及应用",
+    "officialUrl": "https://claude.ai/",
+    "verificationStatus": "正文已查阅；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费基础计划。",
+    "answerFirst": "用于对话、文本分析和写作等，官方提供零价基础计划。",
+    "limitations": "有使用限制；API、付费功能与地区支持分别核验，不公布未经确认的模型额度。",
+    "keywords": [
+      "Claude Free官网",
+      "Claude Free免费吗",
+      "Claude Free使用教程",
+      "Claude Free免费条件",
+      "Claude Free使用限制",
+      "Claude Free替代工具",
+      "Claude免费版",
+      "Claude官网",
+      "Claude免费额度",
+      "Claude文档分析",
+      "Claude会员区别",
+      "Claude与ChatGPT"
+    ],
+    "candidateUrl": "/resources/ai/claude-free/",
+    "qas": [
+      {
+        "question": "Claude Free是什么？",
+        "answer": "用于对话、文本分析和写作等，官方提供零价基础计划。"
+      },
+      {
+        "question": "Claude免费版是否无限制使用？",
+        "answer": "不是。官方免费计划有使用条件及额度限制。"
+      },
+      {
+        "question": "从哪里查看Claude Free的免费条件及入口？",
+        "answer": "从 https://claude.ai/ 进入，并查阅 https://claude.com/pricing 所指向的官方资料。有使用限制；API、付费功能与地区支持分别核验，不公布未经确认的模型额度。"
+      }
+    ]
+  },
+  {
+    "resourceId": "gemini-free",
+    "code": "FR-045",
+    "name": "Gemini",
+    "provider": "Google",
+    "category": "免费AI资源",
+    "platform": "官方支持的网页及应用",
+    "officialUrl": "https://gemini.google.com/",
+    "verificationStatus": "入口已访问；免费权益待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费基础入口候选。",
+    "answerFirst": "Google的AI助手，可用于问答、学习和创作等任务。",
+    "limitations": "本轮入口仅返回登录界面；免费模型、功能、地区及账号要求须核实。",
+    "keywords": [
+      "Gemini官网",
+      "Gemini免费吗",
+      "Gemini使用教程",
+      "Gemini免费条件",
+      "Gemini使用限制",
+      "Gemini替代工具",
+      "Gemini免费版",
+      "Gemini官网",
+      "Gemini免费额度",
+      "Google AI助手",
+      "Gemini与ChatGPT",
+      "Gemini连接问题"
+    ],
+    "candidateUrl": "/resources/ai/gemini-free/",
+    "qas": [
+      {
+        "question": "Gemini是什么？",
+        "answer": "Google的AI助手，可用于问答、学习和创作等任务。"
+      },
+      {
+        "question": "Gemini登录失败一定是网络问题吗？",
+        "answer": "不是，还可能涉及账户、地区、权限、服务状态或客户端条件。"
+      },
+      {
+        "question": "从哪里查看Gemini的免费条件及入口？",
+        "answer": "从 https://gemini.google.com/ 进入，并查阅 https://gemini.google.com/ 所指向的官方资料。本轮入口仅返回登录界面；免费模型、功能、地区及账号要求须核实。"
+      }
+    ]
+  },
+  {
+    "resourceId": "perplexity-free",
+    "code": "FR-046",
+    "name": "Perplexity",
+    "provider": "Perplexity",
+    "category": "免费AI资源",
+    "platform": "官方支持的网页及应用",
+    "officialUrl": "https://www.perplexity.ai/",
+    "verificationStatus": "入口已访问；权益待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "免费基础入口候选。",
+    "answerFirst": "面向信息检索及问答的AI工具，适合研究来源引用。",
+    "limitations": "本轮入口未返回可读完整正文；免费检索额度及高级功能条件待核实；引用仍可能错误。",
+    "keywords": [
+      "Perplexity官网",
+      "Perplexity免费吗",
+      "Perplexity使用教程",
+      "Perplexity免费条件",
+      "Perplexity使用限制",
+      "Perplexity替代工具",
+      "Perplexity免费版",
+      "AI搜索工具",
+      "Perplexity官网",
+      "AI引用来源",
+      "Perplexity免费额度",
+      "AI搜索与Google"
+    ],
+    "candidateUrl": "/resources/ai/perplexity-free/",
+    "qas": [
+      {
+        "question": "Perplexity是什么？",
+        "answer": "面向信息检索及问答的AI工具，适合研究来源引用。"
+      },
+      {
+        "question": "AI答案附带引用就一定正确吗？",
+        "answer": "不一定。需要检查引用是否真正支持结论，并核对来源可靠性。"
+      },
+      {
+        "question": "从哪里查看Perplexity的免费条件及入口？",
+        "answer": "从 https://www.perplexity.ai/ 进入，并查阅 https://www.perplexity.ai/ 所指向的官方资料。本轮入口未返回可读完整正文；免费检索额度及高级功能条件待核实；引用仍可能错误。"
+      }
+    ]
+  },
+  {
+    "resourceId": "ollama",
+    "code": "FR-047",
+    "name": "Ollama",
+    "provider": "Ollama项目",
+    "category": "免费AI资源",
+    "platform": "官方支持的计算机系统",
+    "officialUrl": "https://ollama.com/",
+    "verificationStatus": "正文已查阅；本地许可与云计划待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "本地工具与可选云服务。",
+    "answerFirst": "用于本地运行支持的AI模型，并提供相关云端产品。",
+    "limitations": "本地运行需硬件、磁盘和电力；模型有独立许可证，云端功能不默认免费。",
+    "keywords": [
+      "Ollama官网",
+      "Ollama免费吗",
+      "Ollama使用教程",
+      "Ollama免费条件",
+      "Ollama使用限制",
+      "Ollama替代工具",
+      "Ollama本地AI",
+      "Ollama安装",
+      "免费本地大模型",
+      "Ollama模型许可",
+      "本地AI硬件",
+      "Ollama与LM Studio"
+    ],
+    "candidateUrl": "/resources/ai/ollama/",
+    "qas": [
+      {
+        "question": "Ollama是什么？",
+        "answer": "用于本地运行支持的AI模型，并提供相关云端产品。"
+      },
+      {
+        "question": "本地AI是否完全零成本？",
+        "answer": "不是。即使软件不收费，也有硬件、电力及模型许可等成本。"
+      },
+      {
+        "question": "从哪里查看Ollama的免费条件及入口？",
+        "answer": "从 https://ollama.com/ 进入，并查阅 https://ollama.com/ 所指向的官方资料。本地运行需硬件、磁盘和电力；模型有独立许可证，云端功能不默认免费。"
+      }
+    ]
+  },
+  {
+    "resourceId": "lm-studio",
+    "code": "FR-048",
+    "name": "LM Studio",
+    "provider": "LM Studio",
+    "category": "免费AI资源",
+    "platform": "官方支持的计算机系统",
+    "officialUrl": "https://lmstudio.ai/",
+    "verificationStatus": "正文已查阅；免费权益待核验；整理日期2026-12-09；实际安装/使用测试：未执行。",
+    "freeType": "本地工具免费条件待核验。",
+    "answerFirst": "提供本地模型相关的桌面使用体验，适合研究图形化本地AI工作流。",
+    "limitations": "现有产品包含其他工作及代码功能；免费条件、商用许可、云端功能与硬件要求需重新核验。",
+    "keywords": [
+      "LM Studio官网",
+      "LM Studio免费吗",
+      "LM Studio使用教程",
+      "LM Studio免费条件",
+      "LM Studio使用限制",
+      "LM Studio替代工具",
+      "LM Studio下载",
+      "本地AI图形界面",
+      "本地大模型教程",
+      "LM Studio免费条件",
+      "模型量化",
+      "LM Studio与Ollama"
+    ],
+    "candidateUrl": "/resources/ai/lm-studio/",
+    "qas": [
+      {
+        "question": "LM Studio是什么？",
+        "answer": "提供本地模型相关的桌面使用体验，适合研究图形化本地AI工作流。"
+      },
+      {
+        "question": "本地模型能随意用于商业项目吗？",
+        "answer": "不能默认允许，软件条款和具体模型许可证都需要检查。"
+      },
+      {
+        "question": "从哪里查看LM Studio的免费条件及入口？",
+        "answer": "从 https://lmstudio.ai/ 进入，并查阅 https://lmstudio.ai/ 所指向的官方资料。现有产品包含其他工作及代码功能；免费条件、商用许可、云端功能与硬件要求需重新核验。"
+      }
+    ]
+  }
+]

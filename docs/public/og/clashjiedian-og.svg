@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-label="clash节点 — Signal Atlas 节点信号图鉴">
+  <rect width="1200" height="630" fill="#101827" />
+  <g stroke="#29374B" stroke-width="1">
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="0" y1="360" x2="1200" y2="360" />
+    <line x1="0" y1="480" x2="1200" y2="480" />
+    <line x1="200" y1="0" x2="200" y2="630" />
+    <line x1="400" y1="0" x2="400" y2="630" />
+    <line x1="600" y1="0" x2="600" y2="630" />
+    <line x1="800" y1="0" x2="800" y2="630" />
+    <line x1="1000" y1="0" x2="1000" y2="630" />
+  </g>
+  <rect x="72" y="72" width="1056" height="486" rx="20" fill="#172A46" fill-opacity="0.72" stroke="#334155" stroke-width="1.5" />
+  <path d="M740 420L825 275L915 340L1020 190" stroke="#29A9A3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="740" cy="420" r="10" fill="#29A9A3" />
+  <circle cx="825" cy="275" r="10" fill="#FFFFFF" />
+  <circle cx="915" cy="340" r="10" fill="#2858C4" stroke="#8BDFD5" stroke-width="3" />
+  <circle cx="1020" cy="190" r="12" fill="#8BDFD5" />
+  <text x="120" y="168" fill="#8BDFD5" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="22" font-weight="600">SIGNAL ATLAS · 节点信号图鉴</text>
+  <text x="120" y="255" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="56" font-weight="700">clash节点</text>
+  <text x="120" y="325" fill="#B3C0D1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="28">看懂每一个节点，选好每一次连接。</text>
+  <text x="120" y="395" fill="#8CA9D6" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="22">Clash节点地区 · 机场订阅 · Mihomo技术百科 · 性能证据</text>
+  <text x="120" y="495" fill="#526784" font-family="monospace" font-size="20">https://clashjiedian.homes</text>
+</svg>

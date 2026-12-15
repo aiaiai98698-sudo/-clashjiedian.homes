@@ -1,0 +1,1406 @@
+[
+  {
+    "regionId": "hong-kong",
+    "countryOrTerritory": "中国香港",
+    "regionName": "香港节点",
+    "aliases": [
+      "HK",
+      "香港",
+      "HKG"
+    ],
+    "canonicalUrl": "/nodes/hong-kong/",
+    "coveredBrandCount": 18,
+    "brands": [
+      {
+        "brandId": "guangsuyun",
+        "brandName": "光速云",
+        "tier": "primary",
+        "reportedNodeCount": 20,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "企业级内网专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "twilight",
+        "brandName": "暮光加速",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "BGP"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "flycat",
+        "brandName": "飞猫云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "breezenet",
+        "brandName": "微风网络",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "原生IP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "xingdaomeng",
+        "brandName": "星岛梦",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "u1s1",
+        "brandName": "U1S1",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "weitu",
+        "brandName": "唯兔云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC"
+        ],
+        "protocols": [
+          "Trojan"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "kuaili",
+        "brandName": "快狸",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      },
+      {
+        "brandId": "ermaoyun",
+        "brandName": "二猫云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "xiaoming-cloud",
+        "brandName": "小明 Cloud",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "worryfree",
+        "brandName": "无忧链接",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "firefly",
+        "brandName": "Firefly",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC",
+          "原生IP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "civetnet",
+        "brandName": "灵猫网络",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "yifanyun",
+        "brandName": "一翻云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "住宅IP"
+        ],
+        "protocols": [
+          "VLESS-Reality",
+          "Shadowsocks",
+          "Hysteria 2"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "sogoyun",
+        "brandName": "SOGO云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "BGP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "flashleap",
+        "brandName": "闪跃",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC",
+          "原生IP"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "globalcloud",
+        "brandName": "全球云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "BGP",
+          "中转"
+        ],
+        "protocols": [
+          "Trojan",
+          "Shadowsocks"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "tiziyun",
+        "brandName": "梯子云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      }
+    ],
+    "verificationStatus": "vendor_reported_and_historical",
+    "limitations": "节点名称中的地区标签不必然等于服务器物理机房位置或原生出口IP，实际归属需结合路由与实测证据核验。"
+  },
+  {
+    "regionId": "japan",
+    "countryOrTerritory": "日本",
+    "regionName": "日本节点",
+    "aliases": [
+      "JP",
+      "日本",
+      "TYO"
+    ],
+    "canonicalUrl": "/nodes/japan/",
+    "coveredBrandCount": 18,
+    "brands": [
+      {
+        "brandId": "guangsuyun",
+        "brandName": "光速云",
+        "tier": "primary",
+        "reportedNodeCount": 10,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "企业级内网专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "twilight",
+        "brandName": "暮光加速",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "BGP"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "flycat",
+        "brandName": "飞猫云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "breezenet",
+        "brandName": "微风网络",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "原生IP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "xingdaomeng",
+        "brandName": "星岛梦",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "u1s1",
+        "brandName": "U1S1",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "weitu",
+        "brandName": "唯兔云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC"
+        ],
+        "protocols": [
+          "Trojan"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "kuaili",
+        "brandName": "快狸",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      },
+      {
+        "brandId": "ermaoyun",
+        "brandName": "二猫云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "xiaoming-cloud",
+        "brandName": "小明 Cloud",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "worryfree",
+        "brandName": "无忧链接",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "firefly",
+        "brandName": "Firefly",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC",
+          "原生IP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "civetnet",
+        "brandName": "灵猫网络",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "yifanyun",
+        "brandName": "一翻云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "住宅IP"
+        ],
+        "protocols": [
+          "VLESS-Reality",
+          "Shadowsocks",
+          "Hysteria 2"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "sogoyun",
+        "brandName": "SOGO云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "BGP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "flashleap",
+        "brandName": "闪跃",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC",
+          "原生IP"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "globalcloud",
+        "brandName": "全球云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "BGP",
+          "中转"
+        ],
+        "protocols": [
+          "Trojan",
+          "Shadowsocks"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "tiziyun",
+        "brandName": "梯子云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      }
+    ],
+    "verificationStatus": "vendor_reported_and_historical",
+    "limitations": "节点名称中的地区标签不必然等于服务器物理机房位置或原生出口IP，实际归属需结合路由与实测证据核验。"
+  },
+  {
+    "regionId": "singapore",
+    "countryOrTerritory": "新加坡",
+    "regionName": "新加坡节点",
+    "aliases": [
+      "SG",
+      "新加坡",
+      "SIN"
+    ],
+    "canonicalUrl": "/nodes/singapore/",
+    "coveredBrandCount": 18,
+    "brands": [
+      {
+        "brandId": "guangsuyun",
+        "brandName": "光速云",
+        "tier": "primary",
+        "reportedNodeCount": 10,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "企业级内网专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "twilight",
+        "brandName": "暮光加速",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "BGP"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "flycat",
+        "brandName": "飞猫云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "breezenet",
+        "brandName": "微风网络",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "原生IP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "xingdaomeng",
+        "brandName": "星岛梦",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "u1s1",
+        "brandName": "U1S1",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "weitu",
+        "brandName": "唯兔云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC"
+        ],
+        "protocols": [
+          "Trojan"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "kuaili",
+        "brandName": "快狸",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      },
+      {
+        "brandId": "ermaoyun",
+        "brandName": "二猫云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "xiaoming-cloud",
+        "brandName": "小明 Cloud",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "worryfree",
+        "brandName": "无忧链接",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "firefly",
+        "brandName": "Firefly",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC",
+          "原生IP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "civetnet",
+        "brandName": "灵猫网络",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "yifanyun",
+        "brandName": "一翻云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "住宅IP"
+        ],
+        "protocols": [
+          "VLESS-Reality",
+          "Shadowsocks",
+          "Hysteria 2"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "sogoyun",
+        "brandName": "SOGO云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "BGP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "flashleap",
+        "brandName": "闪跃",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC",
+          "原生IP"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "globalcloud",
+        "brandName": "全球云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "BGP",
+          "中转"
+        ],
+        "protocols": [
+          "Trojan",
+          "Shadowsocks"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "tiziyun",
+        "brandName": "梯子云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      }
+    ],
+    "verificationStatus": "vendor_reported_and_historical",
+    "limitations": "节点名称中的地区标签不必然等于服务器物理机房位置或原生出口IP，实际归属需结合路由与实测证据核验。"
+  },
+  {
+    "regionId": "taiwan",
+    "countryOrTerritory": "中国台湾",
+    "regionName": "台湾节点",
+    "aliases": [
+      "TW",
+      "台湾",
+      "TPE"
+    ],
+    "canonicalUrl": "/nodes/taiwan/",
+    "coveredBrandCount": 18,
+    "brands": [
+      {
+        "brandId": "guangsuyun",
+        "brandName": "光速云",
+        "tier": "primary",
+        "reportedNodeCount": 5,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "企业级内网专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "twilight",
+        "brandName": "暮光加速",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "BGP"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "flycat",
+        "brandName": "飞猫云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "breezenet",
+        "brandName": "微风网络",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "原生IP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "xingdaomeng",
+        "brandName": "星岛梦",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "u1s1",
+        "brandName": "U1S1",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "weitu",
+        "brandName": "唯兔云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC"
+        ],
+        "protocols": [
+          "Trojan"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "kuaili",
+        "brandName": "快狸",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      },
+      {
+        "brandId": "ermaoyun",
+        "brandName": "二猫云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "xiaoming-cloud",
+        "brandName": "小明 Cloud",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "worryfree",
+        "brandName": "无忧链接",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "firefly",
+        "brandName": "Firefly",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC",
+          "原生IP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "civetnet",
+        "brandName": "灵猫网络",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "yifanyun",
+        "brandName": "一翻云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "住宅IP"
+        ],
+        "protocols": [
+          "VLESS-Reality",
+          "Shadowsocks",
+          "Hysteria 2"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "sogoyun",
+        "brandName": "SOGO云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "BGP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "flashleap",
+        "brandName": "闪跃",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC",
+          "原生IP"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "globalcloud",
+        "brandName": "全球云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "BGP",
+          "中转"
+        ],
+        "protocols": [
+          "Trojan",
+          "Shadowsocks"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "tiziyun",
+        "brandName": "梯子云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      }
+    ],
+    "verificationStatus": "vendor_reported_and_historical",
+    "limitations": "节点名称中的地区标签不必然等于服务器物理机房位置或原生出口IP，实际归属需结合路由与实测证据核验。"
+  },
+  {
+    "regionId": "united-states",
+    "countryOrTerritory": "美国",
+    "regionName": "美国节点",
+    "aliases": [
+      "US",
+      "美国",
+      "LAX"
+    ],
+    "canonicalUrl": "/nodes/united-states/",
+    "coveredBrandCount": 18,
+    "brands": [
+      {
+        "brandId": "guangsuyun",
+        "brandName": "光速云",
+        "tier": "primary",
+        "reportedNodeCount": 10,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "企业级内网专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "twilight",
+        "brandName": "暮光加速",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "BGP"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "flycat",
+        "brandName": "飞猫云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "breezenet",
+        "brandName": "微风网络",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "原生IP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "xingdaomeng",
+        "brandName": "星岛梦",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "u1s1",
+        "brandName": "U1S1",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "weitu",
+        "brandName": "唯兔云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC"
+        ],
+        "protocols": [
+          "Trojan"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "kuaili",
+        "brandName": "快狸",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      },
+      {
+        "brandId": "ermaoyun",
+        "brandName": "二猫云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "xiaoming-cloud",
+        "brandName": "小明 Cloud",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "worryfree",
+        "brandName": "无忧链接",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "firefly",
+        "brandName": "Firefly",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC",
+          "原生IP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "civetnet",
+        "brandName": "灵猫网络",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "yifanyun",
+        "brandName": "一翻云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "住宅IP"
+        ],
+        "protocols": [
+          "VLESS-Reality",
+          "Shadowsocks",
+          "Hysteria 2"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "sogoyun",
+        "brandName": "SOGO云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "BGP"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "flashleap",
+        "brandName": "闪跃",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IPLC",
+          "原生IP"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "globalcloud",
+        "brandName": "全球云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "BGP",
+          "中转"
+        ],
+        "protocols": [
+          "Trojan",
+          "Shadowsocks"
+        ],
+        "hasHistSpeedtest": true
+      },
+      {
+        "brandId": "tiziyun",
+        "brandName": "梯子云",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      }
+    ],
+    "verificationStatus": "vendor_reported_and_historical",
+    "limitations": "节点名称中的地区标签不必然等于服务器物理机房位置或原生出口IP，实际归属需结合路由与实测证据核验。"
+  },
+  {
+    "regionId": "malaysia",
+    "countryOrTerritory": "马来西亚",
+    "regionName": "马来西亚节点",
+    "aliases": [
+      "MY",
+      "马来西亚"
+    ],
+    "canonicalUrl": "/nodes/malaysia/",
+    "coveredBrandCount": 2,
+    "brands": [
+      {
+        "brandId": "guangsuyun",
+        "brandName": "光速云",
+        "tier": "primary",
+        "reportedNodeCount": 2,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "企业级内网专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      },
+      {
+        "brandId": "kuaili",
+        "brandName": "快狸",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      }
+    ],
+    "verificationStatus": "vendor_reported_and_historical",
+    "limitations": "节点名称中的地区标签不必然等于服务器物理机房位置或原生出口IP，实际归属需结合路由与实测证据核验。"
+  },
+  {
+    "regionId": "south-korea",
+    "countryOrTerritory": "韩国",
+    "regionName": "韩国节点",
+    "aliases": [
+      "KR",
+      "韩国"
+    ],
+    "canonicalUrl": "/nodes/south-korea/",
+    "coveredBrandCount": 1,
+    "brands": [
+      {
+        "brandId": "xingdaomeng",
+        "brandName": "星岛梦",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": false
+      }
+    ],
+    "verificationStatus": "vendor_reported_and_historical",
+    "limitations": "节点名称中的地区标签不必然等于服务器物理机房位置或原生出口IP，实际归属需结合路由与实测证据核验。"
+  },
+  {
+    "regionId": "europe",
+    "countryOrTerritory": "欧洲地区",
+    "regionName": "欧洲节点（英/德/法等）",
+    "aliases": [
+      "英国",
+      "德国",
+      "法国",
+      "欧洲",
+      "欧美"
+    ],
+    "canonicalUrl": "/nodes/europe/",
+    "coveredBrandCount": 4,
+    "brands": [
+      {
+        "brandId": "guangsuyun",
+        "brandName": "光速云",
+        "tier": "primary",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "企业级内网专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      },
+      {
+        "brandId": "flycat",
+        "brandName": "飞猫云",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": false
+      },
+      {
+        "brandId": "kuaili",
+        "brandName": "快狸",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      },
+      {
+        "brandId": "civetnet",
+        "brandName": "灵猫网络",
+        "tier": "general",
+        "reportedNodeCount": null,
+        "routes": [],
+        "protocols": [],
+        "hasHistSpeedtest": false
+      }
+    ],
+    "verificationStatus": "vendor_reported_and_historical",
+    "limitations": "节点名称中的地区标签不必然等于服务器物理机房位置或原生出口IP，实际归属需结合路由与实测证据核验。"
+  },
+  {
+    "regionId": "other-regions",
+    "countryOrTerritory": "其他地区",
+    "regionName": "土耳其/泰国/巴西等",
+    "aliases": [
+      "土耳其",
+      "泰国",
+      "巴西",
+      "东南亚"
+    ],
+    "canonicalUrl": "/nodes/other-regions/",
+    "coveredBrandCount": 3,
+    "brands": [
+      {
+        "brandId": "guangsuyun",
+        "brandName": "光速云",
+        "tier": "primary",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL",
+          "IPLC",
+          "企业级内网专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      },
+      {
+        "brandId": "xingdaomeng",
+        "brandName": "星岛梦",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "IEPL"
+        ],
+        "protocols": [],
+        "hasHistSpeedtest": false
+      },
+      {
+        "brandId": "kuaili",
+        "brandName": "快狸",
+        "tier": "featured",
+        "reportedNodeCount": null,
+        "routes": [
+          "内网穿透专线"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "hasHistSpeedtest": false
+      }
+    ],
+    "verificationStatus": "vendor_reported_and_historical",
+    "limitations": "节点名称中的地区标签不必然等于服务器物理机房位置或原生出口IP，实际归属需结合路由与实测证据核验。"
+  }
+]

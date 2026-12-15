@@ -1,0 +1,47 @@
+[
+  {
+    "routeId": "iepl",
+    "name": "IEPL 国际以太网专线",
+    "canonicalUrl": "/routes/iepl/",
+    "definition": "International Ethernet Private Line，电信运营商提供的点对点二层以太网跨境传输专线，通常经过国内入口网关接入后经私有传输到达境外节点。",
+    "keyDistinction": "属于底层传输通道资料分类，与具体代理协议（VLESS/Trojan/SS）和出口 IP 归属属于不同层级。",
+    "limitations": [
+      "品牌资料标注 IEPL 不等于全天候低延迟或 0 丢包。",
+      "部分品牌仅在特定高阶套餐提供专线接入，不可将其推广至全部低价档。",
+      "没有运营商拓扑证明前，不得从 IEPL 名称推断实际中转城市与出口机房。"
+    ]
+  },
+  {
+    "routeId": "iplc",
+    "name": "IPLC 国际专线租用电路",
+    "canonicalUrl": "/routes/iplc/",
+    "definition": "International Private Leased Circuit，点对点物理或虚拟电路级跨境通信专线，常用于企业内网互联及对公网绕行敏感的场景。",
+    "keyDistinction": "IPLC 与 IEPL 常在品牌宣传中被并列或混用；实际带宽、并发承载与入口运营商质量才是决定晚高峰体验的关键条件。",
+    "limitations": [
+      "带宽共享人数与上游入口拥塞（如晚高峰本地宽带出口）仍会导致延迟抖动或测速波动。",
+      "在光速云等品牌资料中，仅部分套餐（如极速版、定制套餐）明确列出全球 IPLC / 全 IPLC 接入。"
+    ]
+  },
+  {
+    "routeId": "bgp",
+    "name": "BGP 智能路由调度与多线中转",
+    "canonicalUrl": "/routes/",
+    "definition": "Border Gateway Protocol，自治系统之间的动态路由协议。BGP 多线机房通常同时接入电信、联通、移动等运营商链路并动态选路。",
+    "keyDistinction": "BGP 是路由调度机制，而非跨境物理专线本身；单靠 BGP 标识无法确认是否经过跨境专网。",
+    "limitations": [
+      "国内三网接入端质量取决于中转机房所在地区与当前拥塞状态。",
+      "BGP 智能调度不保证跨运营商（如广西移动与河北联通）获得完全一致的延迟表现。"
+    ]
+  },
+  {
+    "routeId": "ip-types",
+    "name": "原生IP、住宅家宽IP与机房IP",
+    "canonicalUrl": "/routes/",
+    "definition": "区分出口 IP 在 WHOIS/RIR 注册地、ASN 类型（ISP 家宽 vs 数据中心 IDC）及目标平台风控库中的识别状态。",
+    "keyDistinction": "节点名称中的地区字样（如香港/美国）与 IP 实际注册地、ASN 风险分及目标流媒体/AI 平台判定经常不一致。",
+    "limitations": [
+      "标称原生IP或住宅IP不能保证永久解锁 ChatGPT、Gemini 或 Netflix。",
+      "同品牌不同节点（例如光速云 2026-08-19 实测截图显示的 HK 专线 OpenAI 仅 APP(HK) 与 SG 节点解锁 Gemini）存在显著差异。"
+    ]
+  }
+]

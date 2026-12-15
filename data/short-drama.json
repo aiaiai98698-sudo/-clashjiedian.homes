@@ -1,0 +1,1726 @@
+{
+  "tools": [
+    {
+      "toolId": "sd-chatgpt",
+      "code": "SD-001",
+      "existingEntityId": "ai-chatgpt",
+      "name": "ChatGPT",
+      "category": "剧本策划与故事开发",
+      "productType": "通用AI助手",
+      "officialUrl": "https://chatgpt.com/",
+      "sourceStatus": "入口",
+      "shortDramaRole": "ChatGPT在AI短剧生产中的研究方向为故事构思、人物小传和对白编辑。这不是对其实际成片质量的承诺。",
+      "limitations": "模型输出需要事实与原创性复核，不能直接视为版权清晰的剧本。",
+      "canonicalUrl": "/ai/tools/chatgpt/",
+      "keywords": [
+        "ChatGPT官网",
+        "ChatGPT短剧制作",
+        "ChatGPT使用教程",
+        "ChatGPT收费规则",
+        "ChatGPT免费额度",
+        "ChatGPT商用授权",
+        "ChatGPT替代工具",
+        "ChatGPT常见问题",
+        "AI剧本生成",
+        "短剧剧情大纲",
+        "短剧对白",
+        "短剧分集剧本"
+      ],
+      "qas": [
+        {
+          "question": "ChatGPT可以用于AI短剧的哪个环节？",
+          "answer": "可研究故事构思、人物小传和对白编辑。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证ChatGPT是否适合自己的短剧？",
+          "answer": "将原创故事梗概拆成6集，每集写冲突、转折和结尾钩子，再人工检查人物动机。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用ChatGPT前有哪些限制需要核对？",
+          "answer": "模型输出需要事实与原创性复核，不能直接视为版权清晰的剧本。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-claude",
+      "code": "SD-002",
+      "existingEntityId": "ai-claude",
+      "name": "Claude",
+      "category": "剧本策划与故事开发",
+      "productType": "通用AI助手",
+      "officialUrl": "https://claude.ai/",
+      "sourceStatus": "候选",
+      "shortDramaRole": "Claude在AI短剧生产中的研究方向为长篇故事结构及剧本修订。这不是对其实际成片质量的承诺。",
+      "limitations": "本次入口未能读取；长文限制与账户资格待核实。",
+      "canonicalUrl": "/ai/tools/claude/",
+      "keywords": [
+        "Claude官网",
+        "Claude短剧制作",
+        "Claude使用教程",
+        "Claude收费规则",
+        "Claude免费额度",
+        "Claude商用授权",
+        "Claude替代工具",
+        "Claude常见问题",
+        "Claude写剧本",
+        "短剧人物设定",
+        "长篇剧本修改",
+        "剧情一致性"
+      ],
+      "qas": [
+        {
+          "question": "Claude可以用于AI短剧的哪个环节？",
+          "answer": "可研究长篇故事结构及剧本修订。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Claude是否适合自己的短剧？",
+          "answer": "输入自有故事设定和前两集，列出矛盾并修订后续人物行为。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Claude前有哪些限制需要核对？",
+          "answer": "本次入口未能读取；长文限制与账户资格待核实。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-gemini",
+      "code": "SD-003",
+      "existingEntityId": "ai-gemini",
+      "name": "Gemini",
+      "category": "剧本策划与故事开发",
+      "productType": "通用AI助手",
+      "officialUrl": "https://gemini.google.com/",
+      "sourceStatus": "入口",
+      "shortDramaRole": "Gemini在AI短剧生产中的研究方向为多模态素材分析与剧本构思。这不是对其实际成片质量的承诺。",
+      "limitations": "入口要求登录；附件能力依账户及版本，不等于Flow会员权益。",
+      "canonicalUrl": "/ai/tools/gemini/",
+      "keywords": [
+        "Gemini官网",
+        "Gemini短剧制作",
+        "Gemini使用教程",
+        "Gemini收费规则",
+        "Gemini免费额度",
+        "Gemini商用授权",
+        "Gemini替代工具",
+        "Gemini常见问题",
+        "Gemini写剧本",
+        "AI分镜描述",
+        "短剧素材分析",
+        "剧本视觉参考"
+      ],
+      "qas": [
+        {
+          "question": "Gemini可以用于AI短剧的哪个环节？",
+          "answer": "可研究多模态素材分析与剧本构思。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Gemini是否适合自己的短剧？",
+          "answer": "针对获准使用的参考图整理场景描述并生成分镜文字草稿。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Gemini前有哪些限制需要核对？",
+          "answer": "入口要求登录；附件能力依账户及版本，不等于Flow会员权益。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-deepseek",
+      "code": "SD-004",
+      "existingEntityId": "ai-deepseek",
+      "name": "DeepSeek",
+      "category": "剧本策划与故事开发",
+      "productType": "通用AI助手",
+      "officialUrl": "https://www.deepseek.com/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "DeepSeek在AI短剧生产中的研究方向为中文叙事逻辑与对白修订。这不是对其实际成片质量的承诺。",
+      "limitations": "网页应用与API费用、模型限制分开核对；输出须人工编辑。",
+      "canonicalUrl": "/ai/tools/deepseek/",
+      "keywords": [
+        "DeepSeek官网",
+        "DeepSeek短剧制作",
+        "DeepSeek使用教程",
+        "DeepSeek收费规则",
+        "DeepSeek免费额度",
+        "DeepSeek商用授权",
+        "DeepSeek替代工具",
+        "DeepSeek常见问题",
+        "DeepSeek写短剧",
+        "中文AI剧本",
+        "短剧剧情反转",
+        "短剧对白润色"
+      ],
+      "qas": [
+        {
+          "question": "DeepSeek可以用于AI短剧的哪个环节？",
+          "answer": "可研究中文叙事逻辑与对白修订。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证DeepSeek是否适合自己的短剧？",
+          "answer": "将一集对白按人物目标逐句审查，删去重复解释并保留剧情信息。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用DeepSeek前有哪些限制需要核对？",
+          "answer": "网页应用与API费用、模型限制分开核对；输出须人工编辑。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-kimi",
+      "code": "SD-005",
+      "existingEntityId": "ai-kimi",
+      "name": "Kimi",
+      "category": "剧本策划与故事开发",
+      "productType": "通用AI助手",
+      "officialUrl": "https://www.kimi.com/",
+      "sourceStatus": "入口",
+      "shortDramaRole": "Kimi在AI短剧生产中的研究方向为长文本资料整理与故事连续性检查。这不是对其实际成片质量的承诺。",
+      "limitations": "具体上下文、文件上传及收费条件待核验，不上传未授权小说。",
+      "canonicalUrl": "/ai/tools/kimi/",
+      "keywords": [
+        "Kimi官网",
+        "Kimi短剧制作",
+        "Kimi使用教程",
+        "Kimi收费规则",
+        "Kimi免费额度",
+        "Kimi商用授权",
+        "Kimi替代工具",
+        "Kimi常见问题",
+        "Kimi小说改编",
+        "AI故事时间线",
+        "长文本剧本",
+        "分集剧情整理"
+      ],
+      "qas": [
+        {
+          "question": "Kimi可以用于AI短剧的哪个环节？",
+          "answer": "可研究长文本资料整理与故事连续性检查。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Kimi是否适合自己的短剧？",
+          "answer": "将自有小说章节整理成事件时间线和角色状态表。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Kimi前有哪些限制需要核对？",
+          "answer": "具体上下文、文件上传及收费条件待核验，不上传未授权小说。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-doubao",
+      "code": "SD-006",
+      "existingEntityId": "ai-doubao",
+      "name": "豆包",
+      "category": "剧本策划与故事开发",
+      "productType": "通用AI助手",
+      "officialUrl": "https://www.doubao.com/chat/",
+      "sourceStatus": "入口",
+      "shortDramaRole": "豆包在AI短剧生产中的研究方向为中文短剧创意与文案辅助。这不是对其实际成片质量的承诺。",
+      "limitations": "入口动态加载；不假定包含即梦短剧工作室的权益。",
+      "canonicalUrl": "/ai/tools/doubao/",
+      "keywords": [
+        "豆包官网",
+        "豆包短剧制作",
+        "豆包使用教程",
+        "豆包收费规则",
+        "豆包免费额度",
+        "豆包商用授权",
+        "豆包替代工具",
+        "豆包常见问题",
+        "豆包写短剧",
+        "AI漫剧剧本",
+        "中文短剧文案",
+        "短剧分场"
+      ],
+      "qas": [
+        {
+          "question": "豆包可以用于AI短剧的哪个环节？",
+          "answer": "可研究中文短剧创意与文案辅助。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证豆包是否适合自己的短剧？",
+          "answer": "将原创日常题材改写成竖屏短剧分场，并标明旁白与对白。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用豆包前有哪些限制需要核对？",
+          "answer": "入口动态加载；不假定包含即梦短剧工作室的权益。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-midjourney",
+      "code": "SD-007",
+      "existingEntityId": "ai-midjourney",
+      "name": "Midjourney",
+      "category": "角色设计与分镜图像",
+      "productType": "生成式图像及视频产品",
+      "officialUrl": "https://www.midjourney.com/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Midjourney在AI短剧生产中的研究方向为角色设定、概念美术与场景参考。这不是对其实际成片质量的承诺。",
+      "limitations": "参考能力随版本变化，不能保证跨镜头一致；商用和可见性按计划核对。",
+      "canonicalUrl": "/ai/tools/midjourney/",
+      "keywords": [
+        "Midjourney官网",
+        "Midjourney短剧制作",
+        "Midjourney使用教程",
+        "Midjourney收费规则",
+        "Midjourney免费额度",
+        "Midjourney商用授权",
+        "Midjourney替代工具",
+        "Midjourney常见问题",
+        "Midjourney角色设计",
+        "AI短剧定妆照",
+        "角色参考图",
+        "电影概念设计"
+      ],
+      "qas": [
+        {
+          "question": "Midjourney可以用于AI短剧的哪个环节？",
+          "answer": "可研究角色设定、概念美术与场景参考。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Midjourney是否适合自己的短剧？",
+          "answer": "用同一原创角色描述制作正侧面和不同表情，筛选定妆图。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Midjourney前有哪些限制需要核对？",
+          "answer": "参考能力随版本变化，不能保证跨镜头一致；商用和可见性按计划核对。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-chatgpt-image",
+      "code": "SD-008",
+      "existingEntityId": "ai-chatgpt-image",
+      "name": "ChatGPT Image",
+      "category": "角色设计与分镜图像",
+      "productType": "图像生成与编辑能力",
+      "officialUrl": "https://chatgpt.com/",
+      "sourceStatus": "候选",
+      "shortDramaRole": "ChatGPT Image在AI短剧生产中的研究方向为角色草图、道具和构图迭代。这不是对其实际成片质量的承诺。",
+      "limitations": "具体图像模型、额度、入口及权益需要复核；不等于独立视频模型。",
+      "canonicalUrl": "/ai/tools/chatgpt-image/",
+      "keywords": [
+        "ChatGPT Image官网",
+        "ChatGPT Image短剧制作",
+        "ChatGPT Image使用教程",
+        "ChatGPT Image收费规则",
+        "ChatGPT Image免费额度",
+        "ChatGPT Image商用授权",
+        "ChatGPT Image替代工具",
+        "ChatGPT Image常见问题",
+        "ChatGPT生成角色图",
+        "AI分镜图",
+        "角色定妆图",
+        "AI场景图"
+      ],
+      "qas": [
+        {
+          "question": "ChatGPT Image可以用于AI短剧的哪个环节？",
+          "answer": "可研究角色草图、道具和构图迭代。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证ChatGPT Image是否适合自己的短剧？",
+          "answer": "用原创人物设定生成三种机位的参考图，记录修改前后差异。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用ChatGPT Image前有哪些限制需要核对？",
+          "answer": "具体图像模型、额度、入口及权益需要复核；不等于独立视频模型。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-firefly",
+      "code": "SD-009",
+      "existingEntityId": "ai-adobe-firefly",
+      "name": "Adobe Firefly",
+      "category": "角色设计与分镜图像",
+      "productType": "生成式创作平台",
+      "officialUrl": "https://www.adobe.com/products/firefly.html",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Adobe Firefly在AI短剧生产中的研究方向为生成及编辑场景资产、图像和视听素材。这不是对其实际成片质量的承诺。",
+      "limitations": "Adobe模型与合作模型条款不同；不可把全部输出当成无条件可商用。",
+      "canonicalUrl": "/ai/tools/adobe-firefly/",
+      "keywords": [
+        "Adobe Firefly官网",
+        "Adobe Firefly短剧制作",
+        "Adobe Firefly使用教程",
+        "Adobe Firefly收费规则",
+        "Adobe Firefly免费额度",
+        "Adobe Firefly商用授权",
+        "Adobe Firefly替代工具",
+        "Adobe Firefly常见问题",
+        "Firefly短剧素材",
+        "AI背景图",
+        "生成式填充",
+        "AI素材商用"
+      ],
+      "qas": [
+        {
+          "question": "Adobe Firefly可以用于AI短剧的哪个环节？",
+          "answer": "可研究生成及编辑场景资产、图像和视听素材。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Adobe Firefly是否适合自己的短剧？",
+          "answer": "围绕同一室内场景制作光线与构图变体，保留可追溯资产记录。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Adobe Firefly前有哪些限制需要核对？",
+          "answer": "Adobe模型与合作模型条款不同；不可把全部输出当成无条件可商用。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-canva",
+      "code": "SD-010",
+      "existingEntityId": "ai-canva-ai",
+      "name": "Canva",
+      "category": "角色设计与分镜图像",
+      "productType": "视觉设计与编辑平台",
+      "officialUrl": "https://www.canva.com/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Canva在AI短剧生产中的研究方向为封面、片头、角色卡及社交素材。这不是对其实际成片质量的承诺。",
+      "limitations": "模板、字体、音乐及生成内容许可分别检查。",
+      "canonicalUrl": "/ai/tools/canva-ai/",
+      "keywords": [
+        "Canva官网",
+        "Canva短剧制作",
+        "Canva使用教程",
+        "Canva收费规则",
+        "Canva免费额度",
+        "Canva商用授权",
+        "Canva替代工具",
+        "Canva常见问题",
+        "Canva短剧封面",
+        "AI短剧海报",
+        "竖屏封面设计",
+        "剧集标题模板"
+      ],
+      "qas": [
+        {
+          "question": "Canva可以用于AI短剧的哪个环节？",
+          "answer": "可研究封面、片头、角色卡及社交素材。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Canva是否适合自己的短剧？",
+          "answer": "统一剧集封面模板、字体、标题安全区及剧集编号。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Canva前有哪些限制需要核对？",
+          "answer": "模板、字体、音乐及生成内容许可分别检查。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-flux",
+      "code": "SD-011",
+      "existingEntityId": "ai-flux",
+      "name": "FLUX",
+      "category": "角色设计与分镜图像",
+      "productType": "生成模型系列",
+      "officialUrl": "https://bfl.ai/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "FLUX在AI短剧生产中的研究方向为角色参考、场景及图像工作流。这不是对其实际成片质量的承诺。",
+      "limitations": "不同权重、托管服务、模型版本及许可不能混用；本地算力成本单列。",
+      "canonicalUrl": "/ai/tools/flux/",
+      "keywords": [
+        "FLUX官网",
+        "FLUX短剧制作",
+        "FLUX使用教程",
+        "FLUX收费规则",
+        "FLUX免费额度",
+        "FLUX商用授权",
+        "FLUX替代工具",
+        "FLUX常见问题",
+        "FLUX角色一致性",
+        "AI漫剧出图",
+        "角色参考图生成",
+        "FLUX商用许可"
+      ],
+      "qas": [
+        {
+          "question": "FLUX可以用于AI短剧的哪个环节？",
+          "answer": "可研究角色参考、场景及图像工作流。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证FLUX是否适合自己的短剧？",
+          "answer": "固定角色描述、参考素材和具体模型版本，比较表情及服饰一致性。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用FLUX前有哪些限制需要核对？",
+          "answer": "不同权重、托管服务、模型版本及许可不能混用；本地算力成本单列。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-comfyui",
+      "code": "SD-012",
+      "existingEntityId": null,
+      "name": "ComfyUI",
+      "category": "角色设计与分镜图像",
+      "productType": "节点式生成工作流工具",
+      "officialUrl": "https://comfy.org/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "ComfyUI在AI短剧生产中的研究方向为可重复的图像与视频资产生产流程。这不是对其实际成片质量的承诺。",
+      "limitations": "节点、模型和扩展需逐个核查来源与许可；硬件要求依工作流变化。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "ComfyUI官网",
+        "ComfyUI短剧制作",
+        "ComfyUI使用教程",
+        "ComfyUI收费规则",
+        "ComfyUI免费额度",
+        "ComfyUI商用授权",
+        "ComfyUI替代工具",
+        "ComfyUI常见问题",
+        "ComfyUI短剧工作流",
+        "AI漫剧工作流",
+        "节点式分镜",
+        "本地AI出图"
+      ],
+      "qas": [
+        {
+          "question": "ComfyUI可以用于AI短剧的哪个环节？",
+          "answer": "可研究可重复的图像与视频资产生产流程。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证ComfyUI是否适合自己的短剧？",
+          "answer": "固定工作流版本、模型和输入，对同一镜头进行参数对照。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用ComfyUI前有哪些限制需要核对？",
+          "answer": "节点、模型和扩展需逐个核查来源与许可；硬件要求依工作流变化。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-kling",
+      "code": "SD-013",
+      "existingEntityId": "ai-kling-ai",
+      "name": "可灵AI Kling",
+      "category": "视频生成模型与创作平台",
+      "productType": "视频生成平台",
+      "officialUrl": "https://klingai.com/",
+      "sourceStatus": "候选",
+      "shortDramaRole": "可灵AI Kling在AI短剧生产中的研究方向为角色动作、剧情镜头及图生视频研究。这不是对其实际成片质量的承诺。",
+      "limitations": "官网本次受访问限制；具体主体参考、时长、音频、运镜功能待官方确认。",
+      "canonicalUrl": "/ai/tools/kling-ai/",
+      "keywords": [
+        "可灵AI Kling官网",
+        "可灵AI Kling短剧制作",
+        "可灵AI Kling使用教程",
+        "可灵AI Kling收费规则",
+        "可灵AI Kling免费额度",
+        "可灵AI Kling商用授权",
+        "可灵AI Kling替代工具",
+        "可灵AI Kling常见问题",
+        "可灵AI短剧",
+        "可灵图生视频",
+        "可灵角色一致性",
+        "可灵视频运镜"
+      ],
+      "qas": [
+        {
+          "question": "可灵AI Kling可以用于AI短剧的哪个环节？",
+          "answer": "可研究角色动作、剧情镜头及图生视频研究。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证可灵AI Kling是否适合自己的短剧？",
+          "answer": "用同一授权角色参考图制作推门和转身两个镜头，检查身份与动作。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用可灵AI Kling前有哪些限制需要核对？",
+          "answer": "官网本次受访问限制；具体主体参考、时长、音频、运镜功能待官方确认。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-seedance",
+      "code": "SD-014",
+      "existingEntityId": null,
+      "name": "Seedance",
+      "category": "视频生成模型与创作平台",
+      "productType": "视频生成模型系列",
+      "officialUrl": "https://seed.bytedance.com/zh/seedance2_5/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Seedance在AI短剧生产中的研究方向为多模态参考及连续叙事镜头。这不是对其实际成片质量的承诺。",
+      "limitations": "官方模型页不代表任意即梦、API或第三方入口都开放相同规格。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "Seedance官网",
+        "Seedance短剧制作",
+        "Seedance使用教程",
+        "Seedance收费规则",
+        "Seedance免费额度",
+        "Seedance商用授权",
+        "Seedance替代工具",
+        "Seedance常见问题",
+        "Seedance短剧",
+        "Seedance图生视频",
+        "Seedance多模态参考",
+        "Seedance视频模型"
+      ],
+      "qas": [
+        {
+          "question": "Seedance可以用于AI短剧的哪个环节？",
+          "answer": "可研究多模态参考及连续叙事镜头。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Seedance是否适合自己的短剧？",
+          "answer": "将自有角色、场景与对白音频分别作为参考，按入口能力进行镜头测试。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Seedance前有哪些限制需要核对？",
+          "answer": "官方模型页不代表任意即梦、API或第三方入口都开放相同规格。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-vidu",
+      "code": "SD-015",
+      "existingEntityId": null,
+      "name": "Vidu",
+      "category": "视频生成模型与创作平台",
+      "productType": "视频生成平台及API",
+      "officialUrl": "https://platform.vidu.com/docs/reference-to-video",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Vidu在AI短剧生产中的研究方向为参考生视频、多主体剧情镜头。这不是对其实际成片质量的承诺。",
+      "limitations": "参考素材数量、时长、分辨率和计费以具体模型为准，不能保证一致性。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "Vidu官网",
+        "Vidu短剧制作",
+        "Vidu使用教程",
+        "Vidu收费规则",
+        "Vidu免费额度",
+        "Vidu商用授权",
+        "Vidu替代工具",
+        "Vidu常见问题",
+        "Vidu参考生视频",
+        "Vidu多主体一致性",
+        "Vidu API",
+        "Vidu短剧制作条件"
+      ],
+      "qas": [
+        {
+          "question": "Vidu可以用于AI短剧的哪个环节？",
+          "answer": "可研究参考生视频、多主体剧情镜头。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Vidu是否适合自己的短剧？",
+          "answer": "固定两名原创角色参考图制作同场对话和反打镜头，逐帧检查身份漂移。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Vidu前有哪些限制需要核对？",
+          "answer": "参考素材数量、时长、分辨率和计费以具体模型为准，不能保证一致性。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-hailuo",
+      "code": "SD-016",
+      "existingEntityId": null,
+      "name": "海螺AI Hailuo",
+      "category": "视频生成模型与创作平台",
+      "productType": "视频生成平台",
+      "officialUrl": "https://hailuoai.video/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "海螺AI Hailuo在AI短剧生产中的研究方向为动作镜头及参考素材生成。这不是对其实际成片质量的承诺。",
+      "limitations": "具体H3等模型参数与额度须核查；品牌演示不等于本站测评。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "海螺AI Hailuo官网",
+        "海螺AI Hailuo短剧制作",
+        "海螺AI Hailuo使用教程",
+        "海螺AI Hailuo收费规则",
+        "海螺AI Hailuo免费额度",
+        "海螺AI Hailuo商用授权",
+        "海螺AI Hailuo替代工具",
+        "海螺AI Hailuo常见问题",
+        "海螺AI短剧",
+        "海螺图生视频",
+        "MiniMax视频",
+        "AI动作镜头"
+      ],
+      "qas": [
+        {
+          "question": "海螺AI Hailuo可以用于AI短剧的哪个环节？",
+          "answer": "可研究动作镜头及参考素材生成。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证海螺AI Hailuo是否适合自己的短剧？",
+          "answer": "使用自有角色图生成走动和表情变化镜头，比较动作与面部稳定性。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用海螺AI Hailuo前有哪些限制需要核对？",
+          "answer": "具体H3等模型参数与额度须核查；品牌演示不等于本站测评。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-pixverse",
+      "code": "SD-017",
+      "existingEntityId": null,
+      "name": "PixVerse",
+      "category": "视频生成模型与创作平台",
+      "productType": "视频生成及创作平台",
+      "officialUrl": "https://pixverse.ai/en",
+      "sourceStatus": "正文",
+      "shortDramaRole": "PixVerse在AI短剧生产中的研究方向为动态镜头、视觉效果与短视频素材。这不是对其实际成片质量的承诺。",
+      "limitations": "赠送额度、模板授权和导出限制可能调整；不用模板效果代替真实评测。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "PixVerse官网",
+        "PixVerse短剧制作",
+        "PixVerse使用教程",
+        "PixVerse收费规则",
+        "PixVerse免费额度",
+        "PixVerse商用授权",
+        "PixVerse替代工具",
+        "PixVerse常见问题",
+        "PixVerse短剧",
+        "PixVerse图生视频",
+        "AI短视频特效",
+        "PixVerse积分"
+      ],
+      "qas": [
+        {
+          "question": "PixVerse可以用于AI短剧的哪个环节？",
+          "answer": "可研究动态镜头、视觉效果与短视频素材。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证PixVerse是否适合自己的短剧？",
+          "answer": "用同一场景图测试轻微运镜和效果镜头，检查转场是否与叙事匹配。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用PixVerse前有哪些限制需要核对？",
+          "answer": "赠送额度、模板授权和导出限制可能调整；不用模板效果代替真实评测。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-wan",
+      "code": "SD-018",
+      "existingEntityId": null,
+      "name": "通义万相 Wan",
+      "category": "视频生成模型与创作平台",
+      "productType": "视频生成模型及服务系列",
+      "officialUrl": "https://wan.video/",
+      "sourceStatus": "入口",
+      "shortDramaRole": "通义万相 Wan在AI短剧生产中的研究方向为图生视频、文生视频及模型部署研究。这不是对其实际成片质量的承诺。",
+      "limitations": "本次入口无可读正文；各代开源权重、API及在线权益分别核验。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "通义万相 Wan官网",
+        "通义万相 Wan短剧制作",
+        "通义万相 Wan使用教程",
+        "通义万相 Wan收费规则",
+        "通义万相 Wan免费额度",
+        "通义万相 Wan商用授权",
+        "通义万相 Wan替代工具",
+        "通义万相 Wan常见问题",
+        "通义万相短剧",
+        "Wan视频生成",
+        "Wan图生视频",
+        "万相API"
+      ],
+      "qas": [
+        {
+          "question": "通义万相 Wan可以用于AI短剧的哪个环节？",
+          "answer": "可研究图生视频、文生视频及模型部署研究。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证通义万相 Wan是否适合自己的短剧？",
+          "answer": "固定一组参考图和时长，比较具体模型的输出与生成成本。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用通义万相 Wan前有哪些限制需要核对？",
+          "answer": "本次入口无可读正文；各代开源权重、API及在线权益分别核验。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-runway",
+      "code": "SD-019",
+      "existingEntityId": "ai-runway",
+      "name": "Runway",
+      "category": "视频生成模型与创作平台",
+      "productType": "生成式创作平台及API",
+      "officialUrl": "https://runway.com/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Runway在AI短剧生产中的研究方向为镜头生成、编辑及专业素材迭代。这不是对其实际成片质量的承诺。",
+      "limitations": "平台自研与合作模型分别核对，API价格不等于订阅价格。",
+      "canonicalUrl": "/ai/tools/runway/",
+      "keywords": [
+        "Runway官网",
+        "Runway短剧制作",
+        "Runway使用教程",
+        "Runway收费规则",
+        "Runway免费额度",
+        "Runway商用授权",
+        "Runway替代工具",
+        "Runway常见问题",
+        "Runway短剧",
+        "Runway图生视频",
+        "AI电影镜头",
+        "Runway生成成本"
+      ],
+      "qas": [
+        {
+          "question": "Runway可以用于AI短剧的哪个环节？",
+          "answer": "可研究镜头生成、编辑及专业素材迭代。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Runway是否适合自己的短剧？",
+          "answer": "制作同一剧情的远景、中景、近景，记录每次生成及废片原因。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Runway前有哪些限制需要核对？",
+          "answer": "平台自研与合作模型分别核对，API价格不等于订阅价格。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-google-flow",
+      "code": "SD-020",
+      "existingEntityId": "ai-google-flow",
+      "name": "Google Flow / Veo",
+      "category": "视频生成模型与创作平台",
+      "productType": "AI创作工作室；Veo为关联模型实体",
+      "officialUrl": "https://labs.google/fx/tools/flow",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Google Flow / Veo在AI短剧生产中的研究方向为视听素材、生成式镜头及创意画布。这不是对其实际成片质量的承诺。",
+      "limitations": "Flow、Veo、Gemini及Google AI计划不同；资格、功能及额度需按入口确认。",
+      "canonicalUrl": "/ai/tools/google-flow/",
+      "keywords": [
+        "Google Flow / Veo官网",
+        "Google Flow / Veo短剧制作",
+        "Google Flow / Veo使用教程",
+        "Google Flow / Veo收费规则",
+        "Google Flow / Veo免费额度",
+        "Google Flow / Veo商用授权",
+        "Google Flow / Veo替代工具",
+        "Google Flow / Veo常见问题",
+        "Google Flow短剧",
+        "Veo视频生成",
+        "AI电影制作",
+        "Flow镜头一致性"
+      ],
+      "qas": [
+        {
+          "question": "Google Flow / Veo可以用于AI短剧的哪个环节？",
+          "answer": "可研究视听素材、生成式镜头及创意画布。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Google Flow / Veo是否适合自己的短剧？",
+          "answer": "用原创故事板测试同一角色的两段连续镜头，记录模型与功能入口。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Google Flow / Veo前有哪些限制需要核对？",
+          "answer": "Flow、Veo、Gemini及Google AI计划不同；资格、功能及额度需按入口确认。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-luma",
+      "code": "SD-021",
+      "existingEntityId": null,
+      "name": "Luma Dream Machine",
+      "category": "视频生成模型与创作平台",
+      "productType": "生成式创作平台",
+      "officialUrl": "https://lumalabs.ai/app",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Luma Dream Machine在AI短剧生产中的研究方向为镜头构思、生成和素材迭代。这不是对其实际成片质量的承诺。",
+      "limitations": "旧Dream Machine入口已重定向；具体现行产品、模型和权益须核查。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "Luma Dream Machine官网",
+        "Luma Dream Machine短剧制作",
+        "Luma Dream Machine使用教程",
+        "Luma Dream Machine收费规则",
+        "Luma Dream Machine免费额度",
+        "Luma Dream Machine商用授权",
+        "Luma Dream Machine替代工具",
+        "Luma Dream Machine常见问题",
+        "Luma短剧",
+        "Dream Machine视频",
+        "AI镜头构思",
+        "Luma视频生成"
+      ],
+      "qas": [
+        {
+          "question": "Luma Dream Machine可以用于AI短剧的哪个环节？",
+          "answer": "可研究镜头构思、生成和素材迭代。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Luma Dream Machine是否适合自己的短剧？",
+          "answer": "将获准使用的概念图转化为多个镜头草案，检查画面空间连续性。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Luma Dream Machine前有哪些限制需要核对？",
+          "answer": "旧Dream Machine入口已重定向；具体现行产品、模型和权益须核查。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-pika",
+      "code": "SD-022",
+      "existingEntityId": null,
+      "name": "Pika",
+      "category": "视频生成模型与创作平台",
+      "productType": "多媒体生成平台",
+      "officialUrl": "https://pika.art/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Pika在AI短剧生产中的研究方向为特效镜头、短视频及创意试验。这不是对其实际成片质量的承诺。",
+      "limitations": "平台含多模型及应用，不能把所有能力归给同一Pika模型。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "Pika官网",
+        "Pika短剧制作",
+        "Pika使用教程",
+        "Pika收费规则",
+        "Pika免费额度",
+        "Pika商用授权",
+        "Pika替代工具",
+        "Pika常见问题",
+        "Pika短剧",
+        "Pika视频特效",
+        "AI视频延伸",
+        "AI转场镜头"
+      ],
+      "qas": [
+        {
+          "question": "Pika可以用于AI短剧的哪个环节？",
+          "answer": "可研究特效镜头、短视频及创意试验。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Pika是否适合自己的短剧？",
+          "answer": "制作一个原创道具的变化镜头并验证前后帧衔接。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Pika前有哪些限制需要核对？",
+          "answer": "平台含多模型及应用，不能把所有能力归给同一Pika模型。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-jimeng",
+      "code": "SD-023",
+      "existingEntityId": "ai-jimeng",
+      "name": "即梦AI 短剧工作室",
+      "category": "一站式创作与短剧工作室",
+      "productType": "一站式创作平台内的短剧工作室",
+      "officialUrl": "https://jimeng.jianying.com/ai-tool/home",
+      "sourceStatus": "正文",
+      "shortDramaRole": "即梦AI 短剧工作室在AI短剧生产中的研究方向为剧本、资产、分镜与视频创作流程研究。这不是对其实际成片质量的承诺。",
+      "limitations": "官网列出短剧工作室，不等于所有账户开放或无需人工；与Seedance模型分开登记。",
+      "canonicalUrl": "/ai/tools/jimeng/",
+      "keywords": [
+        "即梦AI 短剧工作室官网",
+        "即梦AI 短剧工作室短剧制作",
+        "即梦AI 短剧工作室使用教程",
+        "即梦AI 短剧工作室收费规则",
+        "即梦AI 短剧工作室免费额度",
+        "即梦AI 短剧工作室商用授权",
+        "即梦AI 短剧工作室替代工具",
+        "即梦AI 短剧工作室常见问题",
+        "即梦AI短剧",
+        "即梦短剧工作室",
+        "即梦AI漫剧",
+        "即梦分镜制作"
+      ],
+      "qas": [
+        {
+          "question": "即梦AI 短剧工作室可以用于AI短剧的哪个环节？",
+          "answer": "可研究剧本、资产、分镜与视频创作流程研究。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证即梦AI 短剧工作室是否适合自己的短剧？",
+          "answer": "以原创60秒样片为目标，在工作室中核对可用步骤和镜头导出，再人工剪辑。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用即梦AI 短剧工作室前有哪些限制需要核对？",
+          "answer": "官网列出短剧工作室，不等于所有账户开放或无需人工；与Seedance模型分开登记。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-ltx-studio",
+      "code": "SD-024",
+      "existingEntityId": null,
+      "name": "LTX Studio",
+      "category": "一站式创作与短剧工作室",
+      "productType": "影视创作工作室",
+      "officialUrl": "https://ltx.io/studio",
+      "sourceStatus": "正文",
+      "shortDramaRole": "LTX Studio在AI短剧生产中的研究方向为影视项目规划、镜头及生成编辑。这不是对其实际成片质量的承诺。",
+      "limitations": "旧域名重定向至ltx.io；具体协作、分镜及导出功能以当前计划为准。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "LTX Studio官网",
+        "LTX Studio短剧制作",
+        "LTX Studio使用教程",
+        "LTX Studio收费规则",
+        "LTX Studio免费额度",
+        "LTX Studio商用授权",
+        "LTX Studio替代工具",
+        "LTX Studio常见问题",
+        "LTX Studio短剧",
+        "AI故事板",
+        "AI影视工作流",
+        "AI分镜软件"
+      ],
+      "qas": [
+        {
+          "question": "LTX Studio可以用于AI短剧的哪个环节？",
+          "answer": "可研究影视项目规划、镜头及生成编辑。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证LTX Studio是否适合自己的短剧？",
+          "answer": "按场次建立原创故事的镜头清单，对比实际入口可用的故事板和编辑功能。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用LTX Studio前有哪些限制需要核对？",
+          "answer": "旧域名重定向至ltx.io；具体协作、分镜及导出功能以当前计划为准。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-higgsfield",
+      "code": "SD-025",
+      "existingEntityId": null,
+      "name": "Higgsfield",
+      "category": "一站式创作与短剧工作室",
+      "productType": "AI多媒体创作套件",
+      "officialUrl": "https://higgsfield.ai/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Higgsfield在AI短剧生产中的研究方向为镜头视觉研究、多模型创意生产。这不是对其实际成片质量的承诺。",
+      "limitations": "平台与底层模型分开，不能把平台演示当作模型性能排名。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "Higgsfield官网",
+        "Higgsfield短剧制作",
+        "Higgsfield使用教程",
+        "Higgsfield收费规则",
+        "Higgsfield免费额度",
+        "Higgsfield商用授权",
+        "Higgsfield替代工具",
+        "Higgsfield常见问题",
+        "Higgsfield短剧",
+        "AI运镜工具",
+        "多模型视频平台",
+        "AI电影镜头设计"
+      ],
+      "qas": [
+        {
+          "question": "Higgsfield可以用于AI短剧的哪个环节？",
+          "answer": "可研究镜头视觉研究、多模型创意生产。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Higgsfield是否适合自己的短剧？",
+          "answer": "对同一个镜头比较两个明确标记的模型和运镜方案，保存生成记录。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Higgsfield前有哪些限制需要核对？",
+          "answer": "平台与底层模型分开，不能把平台演示当作模型性能排名。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-invideo",
+      "code": "SD-026",
+      "existingEntityId": null,
+      "name": "invideo AI",
+      "category": "一站式创作与短剧工作室",
+      "productType": "AI视频创作与编辑平台",
+      "officialUrl": "https://invideo.io/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "invideo AI在AI短剧生产中的研究方向为脚本成片、旁白和宣传短片。这不是对其实际成片质量的承诺。",
+      "limitations": "自动素材组合与逐镜头角色连续叙事不同；素材授权及配额需核查。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "invideo AI官网",
+        "invideo AI短剧制作",
+        "invideo AI使用教程",
+        "invideo AI收费规则",
+        "invideo AI免费额度",
+        "invideo AI商用授权",
+        "invideo AI替代工具",
+        "invideo AI常见问题",
+        "invideo AI短剧",
+        "脚本生成视频",
+        "AI短剧预告片",
+        "AI自动成片"
+      ],
+      "qas": [
+        {
+          "question": "invideo AI可以用于AI短剧的哪个环节？",
+          "answer": "可研究脚本成片、旁白和宣传短片。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证invideo AI是否适合自己的短剧？",
+          "answer": "将原创剧情简介制作成预告片，逐项审核素材出处和对白准确性。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用invideo AI前有哪些限制需要核对？",
+          "answer": "自动素材组合与逐镜头角色连续叙事不同；素材授权及配额需核查。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-synthesia",
+      "code": "SD-027",
+      "existingEntityId": null,
+      "name": "Synthesia",
+      "category": "一站式创作与短剧工作室",
+      "productType": "数字人视频平台",
+      "officialUrl": "https://www.synthesia.io/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Synthesia在AI短剧生产中的研究方向为口播、解说及字幕配音类内容。这不是对其实际成片质量的承诺。",
+      "limitations": "数字人解说不等于多角色电影短剧；头像及声音授权必须明确。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "Synthesia官网",
+        "Synthesia短剧制作",
+        "Synthesia使用教程",
+        "Synthesia收费规则",
+        "Synthesia免费额度",
+        "Synthesia商用授权",
+        "Synthesia替代工具",
+        "Synthesia常见问题",
+        "Synthesia数字人",
+        "AI短剧解说",
+        "AI口播视频",
+        "数字人配音"
+      ],
+      "qas": [
+        {
+          "question": "Synthesia可以用于AI短剧的哪个环节？",
+          "answer": "可研究口播、解说及字幕配音类内容。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Synthesia是否适合自己的短剧？",
+          "answer": "用获准使用的头像或平台角色制作剧情导读，核对发音和字幕。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Synthesia前有哪些限制需要核对？",
+          "answer": "数字人解说不等于多角色电影短剧；头像及声音授权必须明确。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-elevenlabs",
+      "code": "SD-028",
+      "existingEntityId": "ai-elevenlabs",
+      "name": "ElevenLabs",
+      "category": "配音、音乐与音频制作",
+      "productType": "语音及音频生成平台",
+      "officialUrl": "https://elevenlabs.io/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "ElevenLabs在AI短剧生产中的研究方向为角色对白、旁白和多语言语音。这不是对其实际成片质量的承诺。",
+      "limitations": "声音克隆必须取得授权，商业权益与计费依计划和用途核对。",
+      "canonicalUrl": "/ai/tools/elevenlabs/",
+      "keywords": [
+        "ElevenLabs官网",
+        "ElevenLabs短剧制作",
+        "ElevenLabs使用教程",
+        "ElevenLabs收费规则",
+        "ElevenLabs免费额度",
+        "ElevenLabs商用授权",
+        "ElevenLabs替代工具",
+        "ElevenLabs常见问题",
+        "ElevenLabs短剧配音",
+        "AI角色配音",
+        "AI旁白",
+        "AI多语言配音"
+      ],
+      "qas": [
+        {
+          "question": "ElevenLabs可以用于AI短剧的哪个环节？",
+          "answer": "可研究角色对白、旁白和多语言语音。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证ElevenLabs是否适合自己的短剧？",
+          "answer": "为原创角色编写语音风格表，用合法音色生成两段对白并核对情绪。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用ElevenLabs前有哪些限制需要核对？",
+          "answer": "声音克隆必须取得授权，商业权益与计费依计划和用途核对。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-minimax-audio",
+      "code": "SD-029",
+      "existingEntityId": null,
+      "name": "MiniMax Audio",
+      "category": "配音、音乐与音频制作",
+      "productType": "语音生成服务",
+      "officialUrl": "https://www.minimax.io/",
+      "sourceStatus": "候选",
+      "shortDramaRole": "MiniMax Audio在AI短剧生产中的研究方向为中文对白与旁白研究。这不是对其实际成片质量的承诺。",
+      "limitations": "本次未查阅具体音频产品文档；价格、语言和音色能力待核实。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "MiniMax Audio官网",
+        "MiniMax Audio短剧制作",
+        "MiniMax Audio使用教程",
+        "MiniMax Audio收费规则",
+        "MiniMax Audio免费额度",
+        "MiniMax Audio商用授权",
+        "MiniMax Audio替代工具",
+        "MiniMax Audio常见问题",
+        "MiniMax配音",
+        "海螺语音",
+        "中文AI配音",
+        "短剧TTS"
+      ],
+      "qas": [
+        {
+          "question": "MiniMax Audio可以用于AI短剧的哪个环节？",
+          "answer": "可研究中文对白与旁白研究。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证MiniMax Audio是否适合自己的短剧？",
+          "answer": "以固定的原创中文对白测试发音、停顿及角色区分，记录模型及入口。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用MiniMax Audio前有哪些限制需要核对？",
+          "answer": "本次未查阅具体音频产品文档；价格、语言和音色能力待核实。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-suno",
+      "code": "SD-030",
+      "existingEntityId": "ai-suno",
+      "name": "Suno",
+      "category": "配音、音乐与音频制作",
+      "productType": "AI音乐生成平台",
+      "officialUrl": "https://suno.com/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Suno在AI短剧生产中的研究方向为原创配乐草案及主题曲。这不是对其实际成片质量的承诺。",
+      "limitations": "生成日期、套餐、商用许可与音乐版权分别核对，不模仿特定作品。",
+      "canonicalUrl": "/ai/tools/suno/",
+      "keywords": [
+        "Suno官网",
+        "Suno短剧制作",
+        "Suno使用教程",
+        "Suno收费规则",
+        "Suno免费额度",
+        "Suno商用授权",
+        "Suno替代工具",
+        "Suno常见问题",
+        "Suno短剧配乐",
+        "AI背景音乐",
+        "AI主题曲",
+        "短剧音乐授权"
+      ],
+      "qas": [
+        {
+          "question": "Suno可以用于AI短剧的哪个环节？",
+          "answer": "可研究原创配乐草案及主题曲。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Suno是否适合自己的短剧？",
+          "answer": "为原创短剧的情绪转折制作不同节奏的音乐草案，再对照对白响度。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Suno前有哪些限制需要核对？",
+          "answer": "生成日期、套餐、商用许可与音乐版权分别核对，不模仿特定作品。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-udio",
+      "code": "SD-031",
+      "existingEntityId": "ai-udio",
+      "name": "Udio",
+      "category": "配音、音乐与音频制作",
+      "productType": "AI音乐生成平台",
+      "officialUrl": "https://www.udio.com/",
+      "sourceStatus": "入口",
+      "shortDramaRole": "Udio在AI短剧生产中的研究方向为剧情音乐及氛围素材研究。这不是对其实际成片质量的承诺。",
+      "limitations": "本次入口无可读正文，当前下载、授权和使用条件须核验。",
+      "canonicalUrl": "/ai/tools/udio/",
+      "keywords": [
+        "Udio官网",
+        "Udio短剧制作",
+        "Udio使用教程",
+        "Udio收费规则",
+        "Udio免费额度",
+        "Udio商用授权",
+        "Udio替代工具",
+        "Udio常见问题",
+        "Udio短剧配乐",
+        "AI音乐生成",
+        "AI影视配乐",
+        "音乐商用许可"
+      ],
+      "qas": [
+        {
+          "question": "Udio可以用于AI短剧的哪个环节？",
+          "answer": "可研究剧情音乐及氛围素材研究。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Udio是否适合自己的短剧？",
+          "answer": "为同一场景设计轻柔和紧张两个音乐方向，审核导出及权利条件。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Udio前有哪些限制需要核对？",
+          "answer": "本次入口无可读正文，当前下载、授权和使用条件须核验。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-audacity",
+      "code": "SD-032",
+      "existingEntityId": null,
+      "name": "Audacity",
+      "category": "配音、音乐与音频制作",
+      "productType": "开源录音与音频编辑软件",
+      "officialUrl": "https://www.audacityteam.org/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Audacity在AI短剧生产中的研究方向为对白降噪、音量调整与音效剪辑。这不是对其实际成片质量的承诺。",
+      "limitations": "开源软件许可不自动授权输入音乐或声音；降噪可能损伤人声。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "Audacity官网",
+        "Audacity短剧制作",
+        "Audacity使用教程",
+        "Audacity收费规则",
+        "Audacity免费额度",
+        "Audacity商用授权",
+        "Audacity替代工具",
+        "Audacity常见问题",
+        "Audacity短剧配音剪辑",
+        "人声降噪",
+        "音频响度",
+        "短剧音效"
+      ],
+      "qas": [
+        {
+          "question": "Audacity可以用于AI短剧的哪个环节？",
+          "answer": "可研究对白降噪、音量调整与音效剪辑。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Audacity是否适合自己的短剧？",
+          "answer": "整理已获准使用的三段对白，消除明显噪声并统一听感。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Audacity前有哪些限制需要核对？",
+          "answer": "开源软件许可不自动授权输入音乐或声音；降噪可能损伤人声。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-heygen",
+      "code": "SD-033",
+      "existingEntityId": null,
+      "name": "HeyGen",
+      "category": "配音、音乐与音频制作",
+      "productType": "数字人与视频创作平台",
+      "officialUrl": "https://www.heygen.com/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "HeyGen在AI短剧生产中的研究方向为口播角色、宣传及多语言内容研究。这不是对其实际成片质量的承诺。",
+      "limitations": "不冒用真人肖像或声音；口型、翻译和地区权益须实际测试。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "HeyGen官网",
+        "HeyGen短剧制作",
+        "HeyGen使用教程",
+        "HeyGen收费规则",
+        "HeyGen免费额度",
+        "HeyGen商用授权",
+        "HeyGen替代工具",
+        "HeyGen常见问题",
+        "HeyGen短剧口播",
+        "AI数字人",
+        "AI口型同步",
+        "AI视频翻译"
+      ],
+      "qas": [
+        {
+          "question": "HeyGen可以用于AI短剧的哪个环节？",
+          "answer": "可研究口播角色、宣传及多语言内容研究。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证HeyGen是否适合自己的短剧？",
+          "answer": "使用自有授权肖像或平台授权角色制作短剧预告口播。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用HeyGen前有哪些限制需要核对？",
+          "answer": "不冒用真人肖像或声音；口型、翻译和地区权益须实际测试。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-adobe-podcast",
+      "code": "SD-034",
+      "existingEntityId": null,
+      "name": "Adobe Podcast",
+      "category": "配音、音乐与音频制作",
+      "productType": "音频处理平台",
+      "officialUrl": "https://podcast.adobe.com/",
+      "sourceStatus": "候选",
+      "shortDramaRole": "Adobe Podcast在AI短剧生产中的研究方向为对白清理及语音增强研究。这不是对其实际成片质量的承诺。",
+      "limitations": "本次未读取官方功能页；限制、上传隐私及额度待核验。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "Adobe Podcast官网",
+        "Adobe Podcast短剧制作",
+        "Adobe Podcast使用教程",
+        "Adobe Podcast收费规则",
+        "Adobe Podcast免费额度",
+        "Adobe Podcast商用授权",
+        "Adobe Podcast替代工具",
+        "Adobe Podcast常见问题",
+        "Adobe Podcast短剧",
+        "AI人声增强",
+        "对白降噪",
+        "短剧录音修复"
+      ],
+      "qas": [
+        {
+          "question": "Adobe Podcast可以用于AI短剧的哪个环节？",
+          "answer": "可研究对白清理及语音增强研究。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Adobe Podcast是否适合自己的短剧？",
+          "answer": "对自录对白保留原始版本，并比较增强后齿音、呼吸和环境声。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Adobe Podcast前有哪些限制需要核对？",
+          "answer": "本次未读取官方功能页；限制、上传隐私及额度待核验。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-jianying",
+      "code": "SD-035",
+      "existingEntityId": null,
+      "name": "剪映",
+      "category": "剪辑、字幕与画质交付",
+      "productType": "视频生成与剪辑软件",
+      "officialUrl": "https://www.jianying.com/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "剪映在AI短剧生产中的研究方向为时间线剪辑、字幕、片头片尾及交付。这不是对其实际成片质量的承诺。",
+      "limitations": "会员权益、字体和音乐许可需核查；与CapCut地区版本分别记录。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "剪映官网",
+        "剪映短剧制作",
+        "剪映使用教程",
+        "剪映收费规则",
+        "剪映免费额度",
+        "剪映商用授权",
+        "剪映替代工具",
+        "剪映常见问题",
+        "剪映AI短剧",
+        "剪映短剧剪辑",
+        "AI漫剧字幕",
+        "竖屏短剧导出"
+      ],
+      "qas": [
+        {
+          "question": "剪映可以用于AI短剧的哪个环节？",
+          "answer": "可研究时间线剪辑、字幕、片头片尾及交付。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证剪映是否适合自己的短剧？",
+          "answer": "导入已授权镜头和对白，按剧本剪切，校对字幕及片尾标识。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用剪映前有哪些限制需要核对？",
+          "answer": "会员权益、字体和音乐许可需核查；与CapCut地区版本分别记录。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-capcut",
+      "code": "SD-036",
+      "existingEntityId": null,
+      "name": "CapCut",
+      "category": "剪辑、字幕与画质交付",
+      "productType": "视频剪辑及AI创作平台",
+      "officialUrl": "https://www.capcut.com/",
+      "sourceStatus": "正文",
+      "shortDramaRole": "CapCut在AI短剧生产中的研究方向为竖屏剪辑、自动字幕与社交视频。这不是对其实际成片质量的承诺。",
+      "limitations": "地区、设备、会员及素材版权不等同于剪映；自动字幕须人工核对。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "CapCut官网",
+        "CapCut短剧制作",
+        "CapCut使用教程",
+        "CapCut收费规则",
+        "CapCut免费额度",
+        "CapCut商用授权",
+        "CapCut替代工具",
+        "CapCut常见问题",
+        "CapCut短剧",
+        "AI自动字幕",
+        "短剧竖屏剪辑",
+        "CapCut视频导出"
+      ],
+      "qas": [
+        {
+          "question": "CapCut可以用于AI短剧的哪个环节？",
+          "answer": "可研究竖屏剪辑、自动字幕与社交视频。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证CapCut是否适合自己的短剧？",
+          "answer": "使用同一60秒素材完成字幕、音频和竖屏构图测试。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用CapCut前有哪些限制需要核对？",
+          "answer": "地区、设备、会员及素材版权不等同于剪映；自动字幕须人工核对。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-premiere",
+      "code": "SD-037",
+      "existingEntityId": null,
+      "name": "Adobe Premiere",
+      "category": "剪辑、字幕与画质交付",
+      "productType": "专业视频剪辑软件",
+      "officialUrl": "https://www.adobe.com/products/premiere.html",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Adobe Premiere在AI短剧生产中的研究方向为多轨剪辑、镜头组织及交付。这不是对其实际成片质量的承诺。",
+      "limitations": "订阅、插件及素材许可分开；具体AI功能以版本及入口为准。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "Adobe Premiere官网",
+        "Adobe Premiere短剧制作",
+        "Adobe Premiere使用教程",
+        "Adobe Premiere收费规则",
+        "Adobe Premiere免费额度",
+        "Adobe Premiere商用授权",
+        "Adobe Premiere替代工具",
+        "Adobe Premiere常见问题",
+        "Premiere短剧剪辑",
+        "专业短剧后期",
+        "多轨视频剪辑",
+        "AI短剧调色"
+      ],
+      "qas": [
+        {
+          "question": "Adobe Premiere可以用于AI短剧的哪个环节？",
+          "answer": "可研究多轨剪辑、镜头组织及交付。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Adobe Premiere是否适合自己的短剧？",
+          "answer": "使用场次和镜头编号建立素材箱并精剪，对齐对白和画面。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Adobe Premiere前有哪些限制需要核对？",
+          "answer": "订阅、插件及素材许可分开；具体AI功能以版本及入口为准。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-davinci-resolve",
+      "code": "SD-038",
+      "existingEntityId": null,
+      "name": "DaVinci Resolve",
+      "category": "剪辑、字幕与画质交付",
+      "productType": "专业后期软件",
+      "officialUrl": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "sourceStatus": "正文",
+      "shortDramaRole": "DaVinci Resolve在AI短剧生产中的研究方向为剪辑、调色、合成和音频后期。这不是对其实际成片质量的承诺。",
+      "limitations": "免费版与Studio版、硬件及编解码能力存在差别。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "DaVinci Resolve官网",
+        "DaVinci Resolve短剧制作",
+        "DaVinci Resolve使用教程",
+        "DaVinci Resolve收费规则",
+        "DaVinci Resolve免费额度",
+        "DaVinci Resolve商用授权",
+        "DaVinci Resolve替代工具",
+        "DaVinci Resolve常见问题",
+        "达芬奇短剧调色",
+        "DaVinci Resolve剪辑",
+        "AI视频后期",
+        "短剧音频混音"
+      ],
+      "qas": [
+        {
+          "question": "DaVinci Resolve可以用于AI短剧的哪个环节？",
+          "answer": "可研究剪辑、调色、合成和音频后期。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证DaVinci Resolve是否适合自己的短剧？",
+          "answer": "统一多个AI镜头的白平衡、肤色及画面风格，再检查声音。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用DaVinci Resolve前有哪些限制需要核对？",
+          "answer": "免费版与Studio版、硬件及编解码能力存在差别。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-whisper",
+      "code": "SD-039",
+      "existingEntityId": null,
+      "name": "Whisper",
+      "category": "剪辑、字幕与画质交付",
+      "productType": "语音识别模型及开源项目",
+      "officialUrl": "https://github.com/openai/whisper",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Whisper在AI短剧生产中的研究方向为对白转录及字幕草稿。这不是对其实际成片质量的承诺。",
+      "limitations": "语音识别非配音工具；模型部署、语言表现和标点需测试。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "Whisper官网",
+        "Whisper短剧制作",
+        "Whisper使用教程",
+        "Whisper收费规则",
+        "Whisper免费额度",
+        "Whisper商用授权",
+        "Whisper替代工具",
+        "Whisper常见问题",
+        "Whisper短剧字幕",
+        "AI语音转文字",
+        "字幕时间轴",
+        "自动转录校对"
+      ],
+      "qas": [
+        {
+          "question": "Whisper可以用于AI短剧的哪个环节？",
+          "answer": "可研究对白转录及字幕草稿。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Whisper是否适合自己的短剧？",
+          "answer": "对已授权的对白录音生成文字及时间戳，再人工校对人名和语气。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Whisper前有哪些限制需要核对？",
+          "answer": "语音识别非配音工具；模型部署、语言表现和标点需测试。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    },
+    {
+      "toolId": "sd-topaz-video",
+      "code": "SD-040",
+      "existingEntityId": null,
+      "name": "Topaz Video",
+      "category": "剪辑、字幕与画质交付",
+      "productType": "视频画质增强软件",
+      "officialUrl": "https://www.topazlabs.com/topaz-video",
+      "sourceStatus": "正文",
+      "shortDramaRole": "Topaz Video在AI短剧生产中的研究方向为放大、降噪及画质修复研究。这不是对其实际成片质量的承诺。",
+      "limitations": "增强不能恢复不存在的事实细节；硬件、功能及许可依当前版本。",
+      "canonicalUrl": "/ai/short-drama/",
+      "keywords": [
+        "Topaz Video官网",
+        "Topaz Video短剧制作",
+        "Topaz Video使用教程",
+        "Topaz Video收费规则",
+        "Topaz Video免费额度",
+        "Topaz Video商用授权",
+        "Topaz Video替代工具",
+        "Topaz Video常见问题",
+        "Topaz Video短剧",
+        "AI视频超分辨率",
+        "AI视频补帧",
+        "短剧画质修复"
+      ],
+      "qas": [
+        {
+          "question": "Topaz Video可以用于AI短剧的哪个环节？",
+          "answer": "可研究放大、降噪及画质修复研究。具体功能及可用性需按当前官方入口确认，不能据此宣称已经成功制作短剧。"
+        },
+        {
+          "question": "如何验证Topaz Video是否适合自己的短剧？",
+          "answer": "对同一低分辨率镜头做前后对照，检查脸部、纹理和运动伪影。对照相同输入、目标及成本统计，并保留实际结果。"
+        },
+        {
+          "question": "使用Topaz Video前有哪些限制需要核对？",
+          "answer": "增强不能恢复不存在的事实细节；硬件、功能及许可依当前版本。还应核对项目素材权利、价格、账户及输出用途。"
+        }
+      ]
+    }
+  ],
+  "topicQas": [
+    {
+      "question": "AI短剧是什么？",
+      "answer": "在短篇叙事视频制作中使用生成式AI的作品，具体AI参与环节应如实标注。"
+    },
+    {
+      "question": "AI漫剧和AI真人风格短剧有什么区别？",
+      "answer": "前者主要采用漫画、插画或动画视觉，后者模拟真人影视风格，两者都需要剧情、连续性、后期及权利审核。"
+    },
+    {
+      "question": "一款工具可以做完整AI短剧吗？",
+      "answer": "部分工作室覆盖多个环节，但剧本审校、角色一致性、音频、剪辑及版权仍需人工确认。"
+    },
+    {
+      "question": "新手先买会员还是先做样片？",
+      "answer": "优先用合法可用的额度或低成本测试完成一段样片，再根据实际限制决定付费需求。"
+    },
+    {
+      "question": "AI短剧制作必须使用很多工具吗？",
+      "answer": "不必；根据当前工具的实际功能补足缺失环节即可。"
+    },
+    {
+      "question": "AI短剧角色怎么保持一致？",
+      "answer": "建立角色卡、固定参考素材和版本，按镜头检查身份、服饰、动作及场景；不能保证每次都一致。"
+    },
+    {
+      "question": "随机种子相同就能保证角色一致吗？",
+      "answer": "不能，模型、参考素材、参数与构图变化都可能影响结果。"
+    },
+    {
+      "question": "AI短剧一定要做成竖屏吗？",
+      "answer": "不一定，根据目标平台及叙事构图选择画幅，核对实际交付规范。"
+    },
+    {
+      "question": "一分钟短剧需要生成一分钟视频吗？",
+      "answer": "最终成片长度与实际计费生成长度不同，重试、废片、重叠与剪辑均会增加生成量。"
+    },
+    {
+      "question": "AI短剧成本怎么算？",
+      "answer": "汇总实际生成、会员分摊、素材、配音、人工和其他费用，记录具体计费单位。"
+    },
+    {
+      "question": "免费AI视频工具一定可以商用吗？",
+      "answer": "不一定，免费额度、输出水印、商业许可和素材权利需分别核查。"
+    },
+    {
+      "question": "AI配音可以克隆真人声音吗？",
+      "answer": "必须取得明确授权并遵守适用政策，不得冒充真人或误导受众。"
+    },
+    {
+      "question": "可以直接用热门小说制作AI漫剧吗？",
+      "answer": "需要核查改编、复制、传播等适用权利，不能因作品公开可读就默认允许改编。"
+    },
+    {
+      "question": "AI生成的视频一定有版权吗？",
+      "answer": "权利归属取决于适用法律、人的创作贡献、工具条款及输入素材等，应具体核对。"
+    },
+    {
+      "question": "AI短剧生成失败一定是网络问题吗？",
+      "answer": "不一定，可能是输入、额度、平台服务、模型限制、政策或网络等因素。"
+    },
+    {
+      "question": "自动字幕可以直接发布吗？",
+      "answer": "建议人工校对人名、语义、断句、时间轴和画面安全区。"
+    },
+    {
+      "question": "AI短剧能保证赚钱吗？",
+      "answer": "不能，收入取决于真实发行条件、受众、运营成本及实际表现，不应使用虚假收益宣传。"
+    },
+    {
+      "question": "即梦与Seedance是不是同一个产品？",
+      "answer": "不是同一实体；即梦是创作平台，Seedance是视频生成模型系列，具体接入及权益需要核对。"
+    },
+    {
+      "question": "Google Flow与Veo有什么区别？",
+      "answer": "Flow是创作工作室，Veo是关联的视频模型系列；具体可用模型与账户条件由实际入口决定。"
+    },
+    {
+      "question": "AI短剧网站一定要买机场才能使用AI工具吗？",
+      "answer": "不能这样断言，工具的官方服务地区、账户资格、网络连接、设备及付费条件相互独立，应按实际官方规则使用。"
+    }
+  ]
+}

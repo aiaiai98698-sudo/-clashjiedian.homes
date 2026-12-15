@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="36" viewBox="0 0 168 36" fill="none" role="img" aria-label="clash节点 深色标志">
+  <rect x="2" y="2" width="32" height="32" rx="8" fill="#2858C4" />
+  <path d="M9 24L15.5 14.5L21 19L27 11" stroke="#8BDFD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="9" cy="24" r="2.5" fill="#8BDFD5" />
+  <circle cx="15.5" cy="14.5" r="2.5" fill="#FFFFFF" />
+  <circle cx="21" cy="19" r="2.5" fill="#172A46" stroke="#8BDFD5" stroke-width="1.2" />
+  <circle cx="27" cy="11" r="2.5" fill="#29A9A3" />
+  <text x="43" y="24" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" letter-spacing="-0.3">clash节点</text>
+</svg>

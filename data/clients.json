@@ -1,0 +1,1499 @@
+[
+  {
+    "clientId": "clash-verge-rev",
+    "order": 1,
+    "name": "Clash Verge Rev",
+    "aliases": [
+      "Clash Verge Rev"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、macOS、Linux",
+    "core": "Mihomo (Clash.Meta)",
+    "isClashEcosystem": true,
+    "isArchived": false,
+    "officialUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "checkedAt": "2026-12-09",
+    "facts": "桌面图形客户端，项目说明支持Windows、macOS与Linux；原资料记录Mihomo、规则及TUN。",
+    "researchFocus": "Mihomo、Clash YAML、系统代理与TUN",
+    "answerFirst": "Clash Verge Rev是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究Mihomo、Clash YAML、系统代理与TUN，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。桌面图形客户端，项目说明支持Windows、macOS与Linux；原资料记录Mihomo、规则及TUN。",
+    "seoTitle": "Clash Verge Rev下载与使用指南：Mihomo、Clash YAML、系统代理与TUN",
+    "h1": "Clash Verge Rev客户端详解：Mihomo、Clash YAML、系统代理与TUN、安装条件与常见问题",
+    "metaDescription": "了解Clash Verge Rev的官方入口、Mihomo、Clash YAML、系统代理与TUN、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/clash-verge-rev/",
+    "keywords": [
+      "Clash Verge Rev",
+      "Clash Verge Rev下载",
+      "Clash Verge Rev官方入口",
+      "Clash Verge Rev使用教程",
+      "Clash Verge Rev订阅导入",
+      "Clash Verge Rev配置格式",
+      "Clash Verge Rev系统要求",
+      "Clash Verge Rev版本更新",
+      "Clash Verge Rev连接失败",
+      "Clash Verge Rev兼容性",
+      "Clash Verge Rev Mihomo",
+      "Clash Verge Rev 与 Clash Party 区别"
+    ],
+    "qas": [
+      {
+        "question": "开启系统代理是否就等于开启TUN？",
+        "answer": "不是。系统代理依赖应用遵循代理设置，TUN是另一类流量接管机制；具体权限、路由及行为取决于系统和客户端版本。"
+      },
+      {
+        "question": "Clash Verge Rev官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/clash-verge-rev/clash-verge-rev。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Clash Verge Rev能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Verge Rev当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "v2rayn",
+    "order": 2,
+    "name": "v2rayN",
+    "aliases": [
+      "v2rayN"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、macOS、Linux",
+    "core": "sing-box",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://github.com/2dust/v2rayN",
+    "checkedAt": "2026-12-09",
+    "facts": "项目说明支持Xray、sing-box等核心及三大桌面平台；具体协议按选用核心与版本核对。",
+    "researchFocus": "多核心、节点管理与配置格式",
+    "answerFirst": "v2rayN是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究多核心、节点管理与配置格式，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明支持Xray、sing-box等核心及三大桌面平台；具体协议按选用核心与版本核对。",
+    "seoTitle": "v2rayN下载与使用指南：多核心、节点管理与配置格式",
+    "h1": "v2rayN客户端详解：多核心、节点管理与配置格式、安装条件与常见问题",
+    "metaDescription": "了解v2rayN的官方入口、多核心、节点管理与配置格式、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/v2rayn/",
+    "keywords": [
+      "v2rayN",
+      "v2rayN下载",
+      "v2rayN官方入口",
+      "v2rayN使用教程",
+      "v2rayN订阅导入",
+      "v2rayN配置格式",
+      "v2rayN系统要求",
+      "v2rayN版本更新",
+      "v2rayN连接失败",
+      "v2rayN兼容性",
+      "v2rayN 多核心",
+      "v2rayN 与 Clash Verge Rev 区别"
+    ],
+    "qas": [
+      {
+        "question": "为什么同一节点换核心后可能无法连接？",
+        "answer": "核心实现、传输参数与版本能力可能不同；应核对节点协议、TLS及传输配置，不能认为所有核心完全兼容。"
+      },
+      {
+        "question": "v2rayN官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/2dust/v2rayN。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "v2rayN能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及v2rayN当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "flclash",
+    "order": 3,
+    "name": "FlClash",
+    "aliases": [
+      "FlClash"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Android",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、Android、macOS、Linux",
+    "core": "Mihomo (Clash.Meta)",
+    "isClashEcosystem": true,
+    "isArchived": false,
+    "officialUrl": "https://github.com/concord-net/FlClash",
+    "checkedAt": "2026-12-09",
+    "facts": "原仓库chen08209/FlClash本次访问跳转至concord-net/FlClash；保留原地址供历史教程识别。项目基于ClashMeta。",
+    "researchFocus": "跨平台规则管理与Clash配置",
+    "answerFirst": "FlClash是面向Windows、Android、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台规则管理与Clash配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原仓库chen08209/FlClash本次访问跳转至concord-net/FlClash；保留原地址供历史教程识别。项目基于ClashMeta。",
+    "seoTitle": "FlClash下载与使用指南：跨平台规则管理与Clash配置",
+    "h1": "FlClash客户端详解：跨平台规则管理与Clash配置、安装条件与常见问题",
+    "metaDescription": "了解FlClash的官方入口、跨平台规则管理与Clash配置、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/flclash/",
+    "keywords": [
+      "FlClash",
+      "FlClash下载",
+      "FlClash官方入口",
+      "FlClash使用教程",
+      "FlClash订阅导入",
+      "FlClash配置格式",
+      "FlClash系统要求",
+      "FlClash版本更新",
+      "FlClash连接失败",
+      "FlClash兼容性",
+      "FlClash 跨平台规则管理与Clash配置",
+      "FlClash 与 Clash Verge Rev 区别"
+    ],
+    "qas": [
+      {
+        "question": "旧版下载链接是否需要更新？",
+        "answer": "需要检查项目迁移后的发布页与安装包签名；旧仓库跳转不代表任意镜像或同名安装包都可信。"
+      },
+      {
+        "question": "FlClash官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/concord-net/FlClash。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "FlClash能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及FlClash当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "clash-nyanpasu",
+    "order": 4,
+    "name": "Clash Nyanpasu",
+    "aliases": [
+      "Clash Nyanpasu"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、macOS、Linux",
+    "core": "未知/多核心",
+    "isClashEcosystem": true,
+    "isArchived": false,
+    "officialUrl": "https://github.com/LibNyanpasu/clash-nyanpasu",
+    "checkedAt": "2026-12-09",
+    "facts": "原资料记录桌面配置管理及多内核；各核心与平台的具体发行资产以项目版本为准。",
+    "researchFocus": "桌面配置增强、内核与迁移",
+    "answerFirst": "Clash Nyanpasu是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究桌面配置增强、内核与迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原资料记录桌面配置管理及多内核；各核心与平台的具体发行资产以项目版本为准。",
+    "seoTitle": "Clash Nyanpasu下载与使用指南：桌面配置增强、内核与迁移",
+    "h1": "Clash Nyanpasu客户端详解：桌面配置增强、内核与迁移、安装条件与常见问题",
+    "metaDescription": "了解Clash Nyanpasu的官方入口、桌面配置增强、内核与迁移、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/clash-nyanpasu/",
+    "keywords": [
+      "Clash Nyanpasu",
+      "Clash Nyanpasu下载",
+      "Clash Nyanpasu官方入口",
+      "Clash Nyanpasu使用教程",
+      "Clash Nyanpasu订阅导入",
+      "Clash Nyanpasu配置格式",
+      "Clash Nyanpasu系统要求",
+      "Clash Nyanpasu版本更新",
+      "Clash Nyanpasu连接失败",
+      "Clash Nyanpasu兼容性",
+      "Clash Nyanpasu 桌面配置增强",
+      "Clash Nyanpasu 与 Clash Verge Rev 区别"
+    ],
+    "qas": [
+      {
+        "question": "能直接复用其他Clash客户端的全部设置吗？",
+        "answer": "不能保证。订阅内容、应用偏好、覆写脚本与内核设置是不同层次，迁移时须分别核对。"
+      },
+      {
+        "question": "Clash Nyanpasu官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/LibNyanpasu/clash-nyanpasu。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Clash Nyanpasu能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Nyanpasu当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "hiddify",
+    "order": 5,
+    "name": "Hiddify",
+    "aliases": [
+      "Hiddify",
+      "Hiddify App"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS/iPadOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+    "core": "sing-box",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://github.com/hiddify/hiddify-app",
+    "checkedAt": "2026-12-09",
+    "facts": "项目资料列出sing-box、Xray及多种协议支持；具体功能以平台发行版为准。",
+    "researchFocus": "跨平台多协议及配置导入",
+    "answerFirst": "Hiddify是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台多协议及配置导入，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目资料列出sing-box、Xray及多种协议支持；具体功能以平台发行版为准。",
+    "seoTitle": "Hiddify下载与使用指南：跨平台多协议及配置导入",
+    "h1": "Hiddify客户端详解：跨平台多协议及配置导入、安装条件与常见问题",
+    "metaDescription": "了解Hiddify的官方入口、跨平台多协议及配置导入、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/hiddify/",
+    "keywords": [
+      "Hiddify",
+      "Hiddify下载",
+      "Hiddify官方入口",
+      "Hiddify使用教程",
+      "Hiddify订阅导入",
+      "Hiddify配置格式",
+      "Hiddify系统要求",
+      "Hiddify版本更新",
+      "Hiddify连接失败",
+      "Hiddify兼容性",
+      "Hiddify 跨平台多协议及配置导入",
+      "Hiddify 与 Karing 区别"
+    ],
+    "qas": [
+      {
+        "question": "自动选择节点是否保证最快？",
+        "answer": "不保证。选择逻辑依赖测试目标、网络波动与配置；一次探测的结果不等于长期体验。"
+      },
+      {
+        "question": "Hiddify官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/hiddify/hiddify-app。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Hiddify能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Hiddify当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "karing",
+    "order": 6,
+    "name": "Karing",
+    "aliases": [
+      "Karing"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS/iPadOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+    "core": "sing-box",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://github.com/KaringX/karing",
+    "checkedAt": "2026-12-09",
+    "facts": "项目说明支持Clash/sing-box路由规则；原资料将其列为sing-box系跨平台客户端。",
+    "researchFocus": "多订阅、路由规则与sing-box生态",
+    "answerFirst": "Karing是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究多订阅、路由规则与sing-box生态，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明支持Clash/sing-box路由规则；原资料将其列为sing-box系跨平台客户端。",
+    "seoTitle": "Karing下载与使用指南：多订阅、路由规则与sing-box生态",
+    "h1": "Karing客户端详解：多订阅、路由规则与sing-box生态、安装条件与常见问题",
+    "metaDescription": "了解Karing的官方入口、多订阅、路由规则与sing-box生态、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/karing/",
+    "keywords": [
+      "Karing",
+      "Karing下载",
+      "Karing官方入口",
+      "Karing使用教程",
+      "Karing订阅导入",
+      "Karing配置格式",
+      "Karing系统要求",
+      "Karing版本更新",
+      "Karing连接失败",
+      "Karing兼容性",
+      "Karing 多订阅",
+      "Karing 与 Hiddify 区别"
+    ],
+    "qas": [
+      {
+        "question": "支持Clash规则是否意味着所有Clash YAML都能直接使用？",
+        "answer": "不是。规则支持、配置解析与节点协议兼容性分别核对，不能以其中一项推断全部兼容。"
+      },
+      {
+        "question": "Karing官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/KaringX/karing。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Karing能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Karing当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "clash-mi",
+    "order": 7,
+    "name": "Clash Mi",
+    "aliases": [
+      "Clash Mi"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS/iPadOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+    "core": "Mihomo (Clash.Meta)",
+    "isClashEcosystem": true,
+    "isArchived": false,
+    "officialUrl": "https://github.com/KaringX/clashmi",
+    "checkedAt": "2026-12-09",
+    "facts": "项目名称及说明明确覆盖上述五类系统；具体发布包和系统要求以版本为准。",
+    "researchFocus": "跨平台Mihomo与YAML配置",
+    "answerFirst": "Clash Mi是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台Mihomo与YAML配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目名称及说明明确覆盖上述五类系统；具体发布包和系统要求以版本为准。",
+    "seoTitle": "Clash Mi下载与使用指南：跨平台Mihomo与YAML配置",
+    "h1": "Clash Mi客户端详解：跨平台Mihomo与YAML配置、安装条件与常见问题",
+    "metaDescription": "了解Clash Mi的官方入口、跨平台Mihomo与YAML配置、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/clash-mi/",
+    "keywords": [
+      "Clash Mi",
+      "Clash Mi下载",
+      "Clash Mi官方入口",
+      "Clash Mi使用教程",
+      "Clash Mi订阅导入",
+      "Clash Mi配置格式",
+      "Clash Mi系统要求",
+      "Clash Mi版本更新",
+      "Clash Mi连接失败",
+      "Clash Mi兼容性",
+      "Clash Mi 跨平台Mihomo与YAML配置",
+      "Clash Mi 与 Karing 区别"
+    ],
+    "qas": [
+      {
+        "question": "Clash Mi和Karing是同一个软件吗？",
+        "answer": "不是。它们是不同软件实体；应分别记录内核、配置能力、发行渠道与适用条件。"
+      },
+      {
+        "question": "Clash Mi官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/KaringX/clashmi。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Clash Mi能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Mi当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "clash-party",
+    "order": 8,
+    "name": "Clash Party",
+    "aliases": [
+      "Mihomo Party",
+      "Clash Party"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "platformsRaw": "Windows（原资料）；macOS、Linux安装包需按发行版核对",
+    "core": "Mihomo (Clash.Meta)",
+    "isClashEcosystem": true,
+    "isArchived": false,
+    "officialUrl": "https://github.com/mihomo-party-org/clash-party",
+    "checkedAt": "2026-12-09",
+    "facts": "本次核验项目已使用Clash Party名称，官方发布页仍可见发布记录。旧名称保留为别名。",
+    "researchFocus": "项目更名、配置迁移及覆写",
+    "answerFirst": "Clash Party是面向Windows（原资料）；macOS、Linux安装包需按发行版核对的网络配置与连接管理软件档案。本文重点研究项目更名、配置迁移及覆写，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次核验项目已使用Clash Party名称，官方发布页仍可见发布记录。旧名称保留为别名。",
+    "seoTitle": "Clash Party下载与使用指南：项目更名、配置迁移及覆写",
+    "h1": "Clash Party客户端详解：项目更名、配置迁移及覆写、安装条件与常见问题",
+    "metaDescription": "了解Clash Party的官方入口、项目更名、配置迁移及覆写、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/clash-party/",
+    "keywords": [
+      "Clash Party",
+      "Clash Party下载",
+      "Clash Party官方入口",
+      "Clash Party使用教程",
+      "Clash Party订阅导入",
+      "Clash Party配置格式",
+      "Clash Party系统要求",
+      "Clash Party版本更新",
+      "Clash Party连接失败",
+      "Clash Party兼容性",
+      "Clash Party 项目更名",
+      "Clash Party 与 Clash Verge Rev 区别"
+    ],
+    "qas": [
+      {
+        "question": "Mihomo Party是不是停更了？",
+        "answer": "不能仅凭旧名称判断。原项目已以Clash Party名称发布；旧教程须标注对应版本，升级前备份配置。"
+      },
+      {
+        "question": "Clash Party官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/mihomo-party-org/clash-party。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Clash Party能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Party当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "v2rayng",
+    "order": 9,
+    "name": "v2rayNG",
+    "aliases": [
+      "v2rayNG"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "platformsRaw": "Android",
+    "core": "Xray / v2fly",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://github.com/2dust/v2rayNG",
+    "checkedAt": "2026-12-09",
+    "facts": "项目说明为Android客户端，支持Xray及v2fly核心；不要与桌面v2rayN混同。",
+    "researchFocus": "Android节点管理、Xray与v2fly",
+    "answerFirst": "v2rayNG是面向Android的网络配置与连接管理软件档案。本文重点研究Android节点管理、Xray与v2fly，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为Android客户端，支持Xray及v2fly核心；不要与桌面v2rayN混同。",
+    "seoTitle": "v2rayNG下载与使用指南：Android节点管理、Xray与v2fly",
+    "h1": "v2rayNG客户端详解：Android节点管理、Xray与v2fly、安装条件与常见问题",
+    "metaDescription": "了解v2rayNG的官方入口、Android节点管理、Xray与v2fly、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/v2rayng/",
+    "keywords": [
+      "v2rayNG",
+      "v2rayNG下载",
+      "v2rayNG官方入口",
+      "v2rayNG使用教程",
+      "v2rayNG订阅导入",
+      "v2rayNG配置格式",
+      "v2rayNG系统要求",
+      "v2rayNG版本更新",
+      "v2rayNG连接失败",
+      "v2rayNG兼容性",
+      "v2rayNG Android节点管理",
+      "v2rayNG 与 Clash Meta for Android 区别"
+    ],
+    "qas": [
+      {
+        "question": "v2rayNG和v2rayN有什么区别？",
+        "answer": "前者面向Android，后者是桌面客户端，核心、界面及配置导入能力须按各自版本判断。"
+      },
+      {
+        "question": "v2rayNG官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/2dust/v2rayNG。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "v2rayNG能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及v2rayNG当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "clash-meta-for-android",
+    "order": 10,
+    "name": "Clash Meta for Android",
+    "aliases": [
+      "Clash Meta for Android",
+      "CMFA"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "platformsRaw": "Android",
+    "core": "Mihomo (Clash.Meta)",
+    "isClashEcosystem": true,
+    "isArchived": false,
+    "officialUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+    "checkedAt": "2026-12-09",
+    "facts": "官方仓库说明为Android规则隧道应用；包名com.github.metacubex.clash.meta。",
+    "researchFocus": "Android规则配置、VPN权限及订阅",
+    "answerFirst": "Clash Meta for Android是面向Android的网络配置与连接管理软件档案。本文重点研究Android规则配置、VPN权限及订阅，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方仓库说明为Android规则隧道应用；包名com.github.metacubex.clash.meta。",
+    "seoTitle": "Clash Meta for Android下载与使用指南：Android规则配置、VPN权限及订阅",
+    "h1": "Clash Meta for Android客户端详解：Android规则配置、VPN权限及订阅、安装条件与常见问题",
+    "metaDescription": "了解Clash Meta for Android的官方入口、Android规则配置、VPN权限及订阅、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/clash-meta-for-android/",
+    "keywords": [
+      "Clash Meta for Android",
+      "Clash Meta for Android下载",
+      "Clash Meta for Android官方入口",
+      "Clash Meta for Android使用教程",
+      "Clash Meta for Android订阅导入",
+      "Clash Meta for Android配置格式",
+      "Clash Meta for Android系统要求",
+      "Clash Meta for Android版本更新",
+      "Clash Meta for Android连接失败",
+      "Clash Meta for Android兼容性",
+      "Clash Meta for Android Android规则配置",
+      "Clash Meta for Android 与 FlClash 区别"
+    ],
+    "qas": [
+      {
+        "question": "与旧Clash for Android是什么关系？",
+        "answer": "两者不能仅凭名称视为相同发行包。应核实项目仓库、包名、维护状态与配置能力，旧教程单独标注。"
+      },
+      {
+        "question": "Clash Meta for Android官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/MetaCubeX/ClashMetaForAndroid。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Clash Meta for Android能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Clash Meta for Android当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "nekobox-android",
+    "order": 11,
+    "name": "NekoBox for Android",
+    "aliases": [
+      "NekoBox for Android",
+      "NekoBox"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "platformsRaw": "Android",
+    "core": "未知/多核心",
+    "isClashEcosystem": false,
+    "isArchived": true,
+    "officialUrl": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+    "checkedAt": "2026-12-09",
+    "facts": "原项目于2026-11-21归档；原资料亦记录其同名Google Play版本被第三方控制的警告。",
+    "researchFocus": "历史客户端、维护归档及迁移",
+    "answerFirst": "NekoBox for Android是面向Android的网络配置与连接管理软件档案。本文重点研究历史客户端、维护归档及迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原项目于2026-11-21归档；原资料亦记录其同名Google Play版本被第三方控制的警告。",
+    "seoTitle": "NekoBox for Android下载与使用指南：历史客户端、维护归档及迁移",
+    "h1": "NekoBox for Android客户端详解：历史客户端、维护归档及迁移、安装条件与常见问题",
+    "metaDescription": "了解NekoBox for Android的官方入口、历史客户端、维护归档及迁移、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/nekobox-android/",
+    "keywords": [
+      "NekoBox for Android",
+      "NekoBox for Android下载",
+      "NekoBox for Android官方入口",
+      "NekoBox for Android使用教程",
+      "NekoBox for Android订阅导入",
+      "NekoBox for Android配置格式",
+      "NekoBox for Android系统要求",
+      "NekoBox for Android版本更新",
+      "NekoBox for Android连接失败",
+      "NekoBox for Android兼容性",
+      "NekoBox for Android 历史客户端",
+      "NekoBox for Android 与 v2rayNG 区别"
+    ],
+    "qas": [
+      {
+        "question": "现在还适合把NekoBox列为首选吗？",
+        "answer": "不宜无条件推荐原归档项目。可保留历史资料与合法迁移指南，其他同名或分叉项目须单独验证。"
+      },
+      {
+        "question": "NekoBox for Android官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/MatsuriDayo/NekoBoxForAndroid。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "NekoBox for Android能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及NekoBox for Android当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "sing-box-android",
+    "order": 12,
+    "name": "sing-box for Android",
+    "aliases": [
+      "SFA",
+      "sing-box for Android"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "platformsRaw": "Android",
+    "core": "sing-box",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://sing-box.sagernet.org/clients/",
+    "checkedAt": "2026-12-09",
+    "facts": "官方客户端目录确认Android入口；配置与协议应按sing-box文档及实际版本核对。",
+    "researchFocus": "官方图形客户端与原生配置",
+    "answerFirst": "sing-box for Android是面向Android的网络配置与连接管理软件档案。本文重点研究官方图形客户端与原生配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方客户端目录确认Android入口；配置与协议应按sing-box文档及实际版本核对。",
+    "seoTitle": "sing-box for Android下载与使用指南：官方图形客户端与原生配置",
+    "h1": "sing-box for Android客户端详解：官方图形客户端与原生配置、安装条件与常见问题",
+    "metaDescription": "了解sing-box for Android的官方入口、官方图形客户端与原生配置、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/sing-box-android/",
+    "keywords": [
+      "sing-box for Android",
+      "sing-box for Android下载",
+      "sing-box for Android官方入口",
+      "sing-box for Android使用教程",
+      "sing-box for Android订阅导入",
+      "sing-box for Android配置格式",
+      "sing-box for Android系统要求",
+      "sing-box for Android版本更新",
+      "sing-box for Android连接失败",
+      "sing-box for Android兼容性",
+      "sing-box for Android 官方图形客户端与原生配置",
+      "sing-box for Android 与 Hiddify 区别"
+    ],
+    "qas": [
+      {
+        "question": "SFA能否导入任意机场订阅？",
+        "answer": "不能保证。原生配置、节点URI及其他客户端订阅格式不是同一概念，应核实当前客户端实际解析能力。"
+      },
+      {
+        "question": "sing-box for Android官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://sing-box.sagernet.org/clients/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "sing-box for Android能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for Android当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "shadowrocket",
+    "order": 13,
+    "name": "Shadowrocket",
+    "aliases": [
+      "Shadowrocket",
+      "小火箭"
+    ],
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+    "core": "闭源 App Store 规则内核",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "checkedAt": "2026-12-09",
+    "facts": "App Store产品页已核对；软件是网络工具，不附送机场服务或节点。",
+    "researchFocus": "Apple设备规则代理、订阅及购买条件",
+    "answerFirst": "Shadowrocket是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究Apple设备规则代理、订阅及购买条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；软件是网络工具，不附送机场服务或节点。",
+    "seoTitle": "Shadowrocket下载与使用指南：Apple设备规则代理、订阅及购买条件",
+    "h1": "Shadowrocket客户端详解：Apple设备规则代理、订阅及购买条件、安装条件与常见问题",
+    "metaDescription": "了解Shadowrocket的官方入口、Apple设备规则代理、订阅及购买条件、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/shadowrocket/",
+    "keywords": [
+      "Shadowrocket",
+      "Shadowrocket下载",
+      "Shadowrocket官方入口",
+      "Shadowrocket使用教程",
+      "Shadowrocket订阅导入",
+      "Shadowrocket配置格式",
+      "Shadowrocket系统要求",
+      "Shadowrocket版本更新",
+      "Shadowrocket连接失败",
+      "Shadowrocket兼容性",
+      "Shadowrocket Apple设备规则代理",
+      "Shadowrocket 与 Stash 区别"
+    ],
+    "qas": [
+      {
+        "question": "购买小火箭后还需要购买机场吗？",
+        "answer": "如果没有已有的兼容网络服务或服务器配置，仍需要另行取得合法可用的服务；软件购买与服务订阅不是同一费用。"
+      },
+      {
+        "question": "Shadowrocket官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/shadowrocket/id932747118。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Shadowrocket能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Shadowrocket当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "stash",
+    "order": 14,
+    "name": "Stash",
+    "aliases": [
+      "Stash"
+    ],
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS（原资料）；Apple TV等以商店为准",
+    "core": "闭源 App Store 规则内核",
+    "isClashEcosystem": true,
+    "isArchived": false,
+    "officialUrl": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+    "checkedAt": "2026-12-09",
+    "facts": "App Store产品页已核对；具体协议、覆写及平台支持参考对应版本。",
+    "researchFocus": "Clash风格规则、策略组与覆写",
+    "answerFirst": "Stash是面向iOS/iPadOS（原资料）；Apple TV等以商店为准的网络配置与连接管理软件档案。本文重点研究Clash风格规则、策略组与覆写，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；具体协议、覆写及平台支持参考对应版本。",
+    "seoTitle": "Stash下载与使用指南：Clash风格规则、策略组与覆写",
+    "h1": "Stash客户端详解：Clash风格规则、策略组与覆写、安装条件与常见问题",
+    "metaDescription": "了解Stash的官方入口、Clash风格规则、策略组与覆写、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/stash/",
+    "keywords": [
+      "Stash",
+      "Stash下载",
+      "Stash官方入口",
+      "Stash使用教程",
+      "Stash订阅导入",
+      "Stash配置格式",
+      "Stash系统要求",
+      "Stash版本更新",
+      "Stash连接失败",
+      "Stash兼容性",
+      "Stash Clash风格规则",
+      "Stash 与 Shadowrocket 区别"
+    ],
+    "qas": [
+      {
+        "question": "Stash支持Clash配置是否代表完全兼容Mihomo？",
+        "answer": "不能如此推断。配置字段、策略组、覆写和协议实现存在版本差异，须核对文档与实际配置。"
+      },
+      {
+        "question": "Stash官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Stash能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Stash当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "quantumult-x",
+    "order": 15,
+    "name": "Quantumult X",
+    "aliases": [
+      "Quantumult X",
+      "圈X",
+      "圈 X"
+    ],
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+    "core": "闭源 App Store 规则内核",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+    "checkedAt": "2026-12-09",
+    "facts": "App Store产品页已核对；原资料记录高级规则、重写、脚本功能。",
+    "researchFocus": "规则、请求重写、脚本与DNS",
+    "answerFirst": "Quantumult X是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究规则、请求重写、脚本与DNS，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料记录高级规则、重写、脚本功能。",
+    "seoTitle": "Quantumult X下载与使用指南：规则、请求重写、脚本与DNS",
+    "h1": "Quantumult X客户端详解：规则、请求重写、脚本与DNS、安装条件与常见问题",
+    "metaDescription": "了解Quantumult X的官方入口、规则、请求重写、脚本与DNS、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/quantumult-x/",
+    "keywords": [
+      "Quantumult X",
+      "Quantumult X下载",
+      "Quantumult X官方入口",
+      "Quantumult X使用教程",
+      "Quantumult X订阅导入",
+      "Quantumult X配置格式",
+      "Quantumult X系统要求",
+      "Quantumult X版本更新",
+      "Quantumult X连接失败",
+      "Quantumult X兼容性",
+      "Quantumult X 规则",
+      "Quantumult X 与 Stash 区别"
+    ],
+    "qas": [
+      {
+        "question": "Quantumult X能直接使用所有Clash订阅吗？",
+        "answer": "不保证。应区分专用配置格式、节点订阅及规则资源，第三方脚本或证书须审慎审核。"
+      },
+      {
+        "question": "Quantumult X官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/quantumult-x/id1443988620。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Quantumult X能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Quantumult X当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "surge-ios",
+    "order": 16,
+    "name": "Surge 5",
+    "aliases": [
+      "Surge 5",
+      "Surge iOS"
+    ],
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS",
+    "core": "Surge 专有内核",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://apps.apple.com/us/app/surge-5/id1442620678",
+    "checkedAt": "2026-12-09",
+    "facts": "App Store产品页已核对；原资料记录应用内购买，具体授权和功能按地区与版本核对。",
+    "researchFocus": "移动端网络诊断、规则与授权",
+    "answerFirst": "Surge 5是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究移动端网络诊断、规则与授权，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料记录应用内购买，具体授权和功能按地区与版本核对。",
+    "seoTitle": "Surge 5下载与使用指南：移动端网络诊断、规则与授权",
+    "h1": "Surge 5客户端详解：移动端网络诊断、规则与授权、安装条件与常见问题",
+    "metaDescription": "了解Surge 5的官方入口、移动端网络诊断、规则与授权、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/surge-ios/",
+    "keywords": [
+      "Surge 5",
+      "Surge 5下载",
+      "Surge 5官方入口",
+      "Surge 5使用教程",
+      "Surge 5订阅导入",
+      "Surge 5配置格式",
+      "Surge 5系统要求",
+      "Surge 5版本更新",
+      "Surge 5连接失败",
+      "Surge 5兼容性",
+      "Surge 5 移动端网络诊断",
+      "Surge 5 与 Quantumult X 区别"
+    ],
+    "qas": [
+      {
+        "question": "购买iOS版本是否自动获得Mac授权？",
+        "answer": "不能假定。不同平台及授权类型可能具有不同购买条件，以官方授权说明为准。"
+      },
+      {
+        "question": "Surge 5官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/surge-5/id1442620678。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Surge 5能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Surge 5当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "sing-box-ios",
+    "order": 17,
+    "name": "sing-box for iOS",
+    "aliases": [
+      "SFI",
+      "sing-box（SFI）"
+    ],
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS",
+    "core": "sing-box",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://sing-box.sagernet.org/clients/apple/",
+    "checkedAt": "2026-12-09",
+    "facts": "官方Apple平台文档确认SFI/SFM/SFT命名体系；App Store名称与分发渠道可能变化，实际入口需从该文档复核。",
+    "researchFocus": "Apple官方客户端、配置及分发状态",
+    "answerFirst": "sing-box for iOS是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究Apple官方客户端、配置及分发状态，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方Apple平台文档确认SFI/SFM/SFT命名体系；App Store名称与分发渠道可能变化，实际入口需从该文档复核。",
+    "seoTitle": "sing-box for iOS下载与使用指南：Apple官方客户端、配置及分发状态",
+    "h1": "sing-box for iOS客户端详解：Apple官方客户端、配置及分发状态、安装条件与常见问题",
+    "metaDescription": "了解sing-box for iOS的官方入口、Apple官方客户端、配置及分发状态、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/sing-box-ios/",
+    "keywords": [
+      "sing-box for iOS",
+      "sing-box for iOS下载",
+      "sing-box for iOS官方入口",
+      "sing-box for iOS使用教程",
+      "sing-box for iOS订阅导入",
+      "sing-box for iOS配置格式",
+      "sing-box for iOS系统要求",
+      "sing-box for iOS版本更新",
+      "sing-box for iOS连接失败",
+      "sing-box for iOS兼容性",
+      "sing-box for iOS Apple官方客户端",
+      "sing-box for iOS 与 Hiddify 区别"
+    ],
+    "qas": [
+      {
+        "question": "找不到旧名称的sing-box应用怎么办？",
+        "answer": "先检查项目官方Apple分发文档及当前商店入口；不能仅凭名称安装同名应用，也不建议使用来历不明的安装包。"
+      },
+      {
+        "question": "sing-box for iOS官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://sing-box.sagernet.org/clients/apple/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "sing-box for iOS能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for iOS当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "streisand",
+    "order": 18,
+    "name": "Streisand",
+    "aliases": [
+      "Streisand"
+    ],
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS",
+    "core": "闭源 App Store 规则内核",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://apps.apple.com/us/app/streisand/id6450534064",
+    "checkedAt": "2026-12-09",
+    "facts": "App Store产品页已核对；原资料列举VLESS、VMess、Trojan及Hysteria等，具体版本支持需确认。",
+    "researchFocus": "多协议节点及Apple端版本条件",
+    "answerFirst": "Streisand是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究多协议节点及Apple端版本条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料列举VLESS、VMess、Trojan及Hysteria等，具体版本支持需确认。",
+    "seoTitle": "Streisand下载与使用指南：多协议节点及Apple端版本条件",
+    "h1": "Streisand客户端详解：多协议节点及Apple端版本条件、安装条件与常见问题",
+    "metaDescription": "了解Streisand的官方入口、多协议节点及Apple端版本条件、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/streisand/",
+    "keywords": [
+      "Streisand",
+      "Streisand下载",
+      "Streisand官方入口",
+      "Streisand使用教程",
+      "Streisand订阅导入",
+      "Streisand配置格式",
+      "Streisand系统要求",
+      "Streisand版本更新",
+      "Streisand连接失败",
+      "Streisand兼容性",
+      "Streisand 多协议节点及Apple端版本条件",
+      "Streisand 与 Shadowrocket 区别"
+    ],
+    "qas": [
+      {
+        "question": "是否支持所有Hysteria版本？",
+        "answer": "不能只凭协议家族名称确认。Hysteria与Hysteria 2以及传输参数应按当前版本逐项核对。"
+      },
+      {
+        "question": "Streisand官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/streisand/id6450534064。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Streisand能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Streisand当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "potatso",
+    "order": 19,
+    "name": "Potatso",
+    "aliases": [
+      "Potatso"
+    ],
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS（原资料）",
+    "core": "Mihomo (Clash.Meta)",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://apps.apple.com/us/app/potatso/id1239860606",
+    "checkedAt": "2026-12-09",
+    "facts": "本次商店资料称其兼容Mihomo(Clash)，并列出月订阅、年订阅或一次性购买；原旧协议描述作为历史资料。",
+    "researchFocus": "协议兼容、产品变化及软件付费",
+    "answerFirst": "Potatso是面向iOS/iPadOS（原资料）的网络配置与连接管理软件档案。本文重点研究协议兼容、产品变化及软件付费，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次商店资料称其兼容Mihomo(Clash)，并列出月订阅、年订阅或一次性购买；原旧协议描述作为历史资料。",
+    "seoTitle": "Potatso下载与使用指南：协议兼容、产品变化及软件付费",
+    "h1": "Potatso客户端详解：协议兼容、产品变化及软件付费、安装条件与常见问题",
+    "metaDescription": "了解Potatso的官方入口、协议兼容、产品变化及软件付费、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/potatso/",
+    "keywords": [
+      "Potatso",
+      "Potatso下载",
+      "Potatso官方入口",
+      "Potatso使用教程",
+      "Potatso订阅导入",
+      "Potatso配置格式",
+      "Potatso系统要求",
+      "Potatso版本更新",
+      "Potatso连接失败",
+      "Potatso兼容性",
+      "Potatso 协议兼容",
+      "Potatso 与 Shadowrocket 区别"
+    ],
+    "qas": [
+      {
+        "question": "Potatso还是只支持旧版Shadowsocks吗？",
+        "answer": "不是可靠的当前概括。当前商店说明已涉及Mihomo兼容，具体协议与收费规则应按版本及地区重新核对。"
+      },
+      {
+        "question": "Potatso官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/potatso/id1239860606。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Potatso能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Potatso当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "oneclick",
+    "order": 20,
+    "name": "OneClick",
+    "aliases": [
+      "OneClick"
+    ],
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+    "core": "闭源 App Store 规则内核",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197",
+    "checkedAt": "2026-12-09",
+    "facts": "商店资料列出Shadowsocks、Trojan、VMess等；原资料还记录订阅链接能力，须按版本核对。",
+    "researchFocus": "轻量客户端与软件身份辨别",
+    "answerFirst": "OneClick是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究轻量客户端与软件身份辨别，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。商店资料列出Shadowsocks、Trojan、VMess等；原资料还记录订阅链接能力，须按版本核对。",
+    "seoTitle": "OneClick下载与使用指南：轻量客户端与软件身份辨别",
+    "h1": "OneClick客户端详解：轻量客户端与软件身份辨别、安装条件与常见问题",
+    "metaDescription": "了解OneClick的官方入口、轻量客户端与软件身份辨别、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/oneclick/",
+    "keywords": [
+      "OneClick",
+      "OneClick下载",
+      "OneClick官方入口",
+      "OneClick使用教程",
+      "OneClick订阅导入",
+      "OneClick配置格式",
+      "OneClick系统要求",
+      "OneClick版本更新",
+      "OneClick连接失败",
+      "OneClick兼容性",
+      "OneClick 轻量客户端与软件身份辨别",
+      "OneClick 与 Streisand 区别"
+    ],
+    "qas": [
+      {
+        "question": "OneClick是否代表所有同名应用都兼容？",
+        "answer": "不是。必须根据App Store产品ID及开发者身份确定软件，不能按同名搜索结果随意下载安装。"
+      },
+      {
+        "question": "OneClick官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "OneClick能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及OneClick当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "surge-mac",
+    "order": 21,
+    "name": "Surge Mac",
+    "aliases": [
+      "Surge Mac"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "platformsRaw": "macOS",
+    "core": "Surge 专有内核",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://nssurge.com/support/mac/release-notes/",
+    "checkedAt": "2026-12-09",
+    "facts": "官方网站提供Mac版本发布说明，官方购买FAQ明确Mac版并非Mac App Store分发。",
+    "researchFocus": "桌面网络调试、授权及版本迁移",
+    "answerFirst": "Surge Mac是面向macOS的网络配置与连接管理软件档案。本文重点研究桌面网络调试、授权及版本迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方网站提供Mac版本发布说明，官方购买FAQ明确Mac版并非Mac App Store分发。",
+    "seoTitle": "Surge Mac下载与使用指南：桌面网络调试、授权及版本迁移",
+    "h1": "Surge Mac客户端详解：桌面网络调试、授权及版本迁移、安装条件与常见问题",
+    "metaDescription": "了解Surge Mac的官方入口、桌面网络调试、授权及版本迁移、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/surge-mac/",
+    "keywords": [
+      "Surge Mac",
+      "Surge Mac下载",
+      "Surge Mac官方入口",
+      "Surge Mac使用教程",
+      "Surge Mac订阅导入",
+      "Surge Mac配置格式",
+      "Surge Mac系统要求",
+      "Surge Mac版本更新",
+      "Surge Mac连接失败",
+      "Surge Mac兼容性",
+      "Surge Mac 桌面网络调试",
+      "Surge Mac 与 Surge 5 区别"
+    ],
+    "qas": [
+      {
+        "question": "Surge Mac应该去哪里下载？",
+        "answer": "从开发者官网的发布与下载入口核对适用版本；不要把iOS应用商店版本与Mac独立安装程序混为一谈。"
+      },
+      {
+        "question": "Surge Mac官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://nssurge.com/support/mac/release-notes/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Surge Mac能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Surge Mac当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "sing-box-macos",
+    "order": 22,
+    "name": "sing-box for macOS",
+    "aliases": [
+      "SFM",
+      "sing-box for macOS"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "platformsRaw": "macOS",
+    "core": "sing-box",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://sing-box.sagernet.org/clients/apple/",
+    "checkedAt": "2026-12-09",
+    "facts": "官方Apple平台文档列出SFM，具体安装方式与CPU架构以官方文档和发布资产为准。",
+    "researchFocus": "Apple原生配置与独立安装包",
+    "answerFirst": "sing-box for macOS是面向macOS的网络配置与连接管理软件档案。本文重点研究Apple原生配置与独立安装包，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方Apple平台文档列出SFM，具体安装方式与CPU架构以官方文档和发布资产为准。",
+    "seoTitle": "sing-box for macOS下载与使用指南：Apple原生配置与独立安装包",
+    "h1": "sing-box for macOS客户端详解：Apple原生配置与独立安装包、安装条件与常见问题",
+    "metaDescription": "了解sing-box for macOS的官方入口、Apple原生配置与独立安装包、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/sing-box-macos/",
+    "keywords": [
+      "sing-box for macOS",
+      "sing-box for macOS下载",
+      "sing-box for macOS官方入口",
+      "sing-box for macOS使用教程",
+      "sing-box for macOS订阅导入",
+      "sing-box for macOS配置格式",
+      "sing-box for macOS系统要求",
+      "sing-box for macOS版本更新",
+      "sing-box for macOS连接失败",
+      "sing-box for macOS兼容性",
+      "sing-box for macOS Apple原生配置与独立安装包",
+      "sing-box for macOS 与 Clash Verge Rev 区别"
+    ],
+    "qas": [
+      {
+        "question": "SFM与sing-box命令行内核相同吗？",
+        "answer": "不是同一交付形态。图形客户端提供平台管理功能，命令行核心侧重配置执行；版本及安装包须分别核对。"
+      },
+      {
+        "question": "sing-box for macOS官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://sing-box.sagernet.org/clients/apple/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "sing-box for macOS能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for macOS当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "v2raya",
+    "order": 23,
+    "name": "v2rayA",
+    "aliases": [
+      "v2rayA"
+    ],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "platformsRaw": "Linux、部分路由与网关（原资料）；项目亦列Windows、macOS",
+    "core": "Xray / v2fly",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://github.com/v2rayA/v2rayA",
+    "checkedAt": "2026-12-09",
+    "facts": "项目说明为Web客户端，涉及Xray系核心及Linux、Windows、macOS；各平台透明代理能力需按文档确认。",
+    "researchFocus": "Web管理、Linux主机及透明代理",
+    "answerFirst": "v2rayA是面向Linux、部分路由与网关（原资料）；项目亦列Windows、macOS的网络配置与连接管理软件档案。本文重点研究Web管理、Linux主机及透明代理，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为Web客户端，涉及Xray系核心及Linux、Windows、macOS；各平台透明代理能力需按文档确认。",
+    "seoTitle": "v2rayA下载与使用指南：Web管理、Linux主机及透明代理",
+    "h1": "v2rayA客户端详解：Web管理、Linux主机及透明代理、安装条件与常见问题",
+    "metaDescription": "了解v2rayA的官方入口、Web管理、Linux主机及透明代理、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/v2raya/",
+    "keywords": [
+      "v2rayA",
+      "v2rayA下载",
+      "v2rayA官方入口",
+      "v2rayA使用教程",
+      "v2rayA订阅导入",
+      "v2rayA配置格式",
+      "v2rayA系统要求",
+      "v2rayA版本更新",
+      "v2rayA连接失败",
+      "v2rayA兼容性",
+      "v2rayA Web管理",
+      "v2rayA 与 v2rayN 区别"
+    ],
+    "qas": [
+      {
+        "question": "没有桌面环境的Linux设备能使用v2rayA吗？",
+        "answer": "原资料将其列为适合无传统桌面的场景。需核对服务运行环境、权限、管理界面访问范围与网络配置。"
+      },
+      {
+        "question": "v2rayA官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/v2rayA/v2rayA。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "v2rayA能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及v2rayA当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "sing-box-desktop",
+    "order": 24,
+    "name": "sing-box for Desktop",
+    "aliases": [
+      "sing-box for Desktop",
+      "SFW",
+      "SFL（名称按发行版核实）"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "platformsRaw": "Linux（原资料）；官方目录另列Windows",
+    "core": "sing-box",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://sing-box.sagernet.org/clients/",
+    "checkedAt": "2026-12-09",
+    "facts": "本次官方图形客户端目录已明确列出Windows及Linux的Desktop入口。",
+    "researchFocus": "官方桌面客户端与核心程序区分",
+    "answerFirst": "sing-box for Desktop是面向Linux（原资料）；官方目录另列Windows的网络配置与连接管理软件档案。本文重点研究官方桌面客户端与核心程序区分，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次官方图形客户端目录已明确列出Windows及Linux的Desktop入口。",
+    "seoTitle": "sing-box for Desktop下载与使用指南：官方桌面客户端与核心程序区分",
+    "h1": "sing-box for Desktop客户端详解：官方桌面客户端与核心程序区分、安装条件与常见问题",
+    "metaDescription": "了解sing-box for Desktop的官方入口、官方桌面客户端与核心程序区分、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/sing-box-desktop/",
+    "keywords": [
+      "sing-box for Desktop",
+      "sing-box for Desktop下载",
+      "sing-box for Desktop官方入口",
+      "sing-box for Desktop使用教程",
+      "sing-box for Desktop订阅导入",
+      "sing-box for Desktop配置格式",
+      "sing-box for Desktop系统要求",
+      "sing-box for Desktop版本更新",
+      "sing-box for Desktop连接失败",
+      "sing-box for Desktop兼容性",
+      "sing-box for Desktop 官方桌面客户端与核心程序区分",
+      "sing-box for Desktop 与 SFA 区别"
+    ],
+    "qas": [
+      {
+        "question": "sing-box Desktop和命令行版本需要分别写教程吗？",
+        "answer": "可以合并在一个软件实体下分章节，明确图形版及核心程序的安装、配置方式差异，不应混用安装命令。"
+      },
+      {
+        "question": "sing-box for Desktop官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://sing-box.sagernet.org/clients/。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "sing-box for Desktop能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及sing-box for Desktop当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "openclash",
+    "order": 25,
+    "name": "OpenClash",
+    "aliases": [
+      "OpenClash"
+    ],
+    "platforms": [
+      "OpenWrt"
+    ],
+    "platformsRaw": "OpenWrt",
+    "core": "Mihomo (Clash.Meta)",
+    "isClashEcosystem": true,
+    "isArchived": false,
+    "officialUrl": "https://github.com/vernesong/OpenClash",
+    "checkedAt": "2026-12-09",
+    "facts": "项目说明为OpenWrt的Clash客户端；原资料记录Mihomo/Clash规则代理及透明代理。",
+    "researchFocus": "路由器规则代理与依赖核查",
+    "answerFirst": "OpenClash是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究路由器规则代理与依赖核查，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为OpenWrt的Clash客户端；原资料记录Mihomo/Clash规则代理及透明代理。",
+    "seoTitle": "OpenClash下载与使用指南：路由器规则代理与依赖核查",
+    "h1": "OpenClash客户端详解：路由器规则代理与依赖核查、安装条件与常见问题",
+    "metaDescription": "了解OpenClash的官方入口、路由器规则代理与依赖核查、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/openclash/",
+    "keywords": [
+      "OpenClash",
+      "OpenClash下载",
+      "OpenClash官方入口",
+      "OpenClash使用教程",
+      "OpenClash订阅导入",
+      "OpenClash配置格式",
+      "OpenClash系统要求",
+      "OpenClash版本更新",
+      "OpenClash连接失败",
+      "OpenClash兼容性",
+      "OpenClash 路由器规则代理与依赖核查",
+      "OpenClash 与 Nikki 区别"
+    ],
+    "qas": [
+      {
+        "question": "为什么路由器能安装插件却可能无法正常联网？",
+        "answer": "插件、核心、CPU架构、固件、防火墙和DNS配置分别影响运行；应依据日志定位，不宜盲目替换网络规则。"
+      },
+      {
+        "question": "OpenClash官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/vernesong/OpenClash。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "OpenClash能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及OpenClash当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "passwall2",
+    "order": 26,
+    "name": "PassWall2",
+    "aliases": [
+      "PassWall2",
+      "luci-app-passwall2"
+    ],
+    "platforms": [
+      "OpenWrt"
+    ],
+    "platformsRaw": "OpenWrt",
+    "core": "sing-box",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+    "checkedAt": "2026-12-09",
+    "facts": "项目说明为OpenWrt LuCI代理应用；原资料记录Xray、sing-box及访问控制。",
+    "researchFocus": "LuCI、多核心及访问控制",
+    "answerFirst": "PassWall2是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究LuCI、多核心及访问控制，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为OpenWrt LuCI代理应用；原资料记录Xray、sing-box及访问控制。",
+    "seoTitle": "PassWall2下载与使用指南：LuCI、多核心及访问控制",
+    "h1": "PassWall2客户端详解：LuCI、多核心及访问控制、安装条件与常见问题",
+    "metaDescription": "了解PassWall2的官方入口、LuCI、多核心及访问控制、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/passwall2/",
+    "keywords": [
+      "PassWall2",
+      "PassWall2下载",
+      "PassWall2官方入口",
+      "PassWall2使用教程",
+      "PassWall2订阅导入",
+      "PassWall2配置格式",
+      "PassWall2系统要求",
+      "PassWall2版本更新",
+      "PassWall2连接失败",
+      "PassWall2兼容性",
+      "PassWall2 LuCI",
+      "PassWall2 与 OpenClash 区别"
+    ],
+    "qas": [
+      {
+        "question": "PassWall2与PassWall是同一个安装包吗？",
+        "answer": "不应混同。确认项目名、插件包名、固件及依赖，分别阅读文档并保留恢复方案。"
+      },
+      {
+        "question": "PassWall2官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/Openwrt-Passwall/openwrt-passwall2。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "PassWall2能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及PassWall2当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "nikki",
+    "order": 27,
+    "name": "Nikki",
+    "aliases": [
+      "Nikki",
+      "luci-app-nikki"
+    ],
+    "platforms": [
+      "OpenWrt"
+    ],
+    "platformsRaw": "OpenWrt",
+    "core": "Mihomo (Clash.Meta)",
+    "isClashEcosystem": true,
+    "isArchived": false,
+    "officialUrl": "https://github.com/nikkinikki-org/OpenWrt-nikki",
+    "checkedAt": "2026-12-09",
+    "facts": "本次项目README列出OpenWrt不低于24.10、Linux内核不低于5.13及firewall4。",
+    "researchFocus": "Mihomo透明代理与固件前置条件",
+    "answerFirst": "Nikki是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究Mihomo透明代理与固件前置条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次项目README列出OpenWrt不低于24.10、Linux内核不低于5.13及firewall4。",
+    "seoTitle": "Nikki下载与使用指南：Mihomo透明代理与固件前置条件",
+    "h1": "Nikki客户端详解：Mihomo透明代理与固件前置条件、安装条件与常见问题",
+    "metaDescription": "了解Nikki的官方入口、Mihomo透明代理与固件前置条件、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/nikki/",
+    "keywords": [
+      "Nikki",
+      "Nikki下载",
+      "Nikki官方入口",
+      "Nikki使用教程",
+      "Nikki订阅导入",
+      "Nikki配置格式",
+      "Nikki系统要求",
+      "Nikki版本更新",
+      "Nikki连接失败",
+      "Nikki兼容性",
+      "Nikki Mihomo透明代理与固件前置条件",
+      "Nikki 与 OpenClash 区别"
+    ],
+    "qas": [
+      {
+        "question": "OpenWrt 23.05可以直接使用当前Nikki吗？",
+        "answer": "当前所查README要求OpenWrt 24.10及以上，不能按当前版本直接承诺兼容23.05；历史版本单独核实。"
+      },
+      {
+        "question": "Nikki官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/nikkinikki-org/OpenWrt-nikki。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "Nikki能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及Nikki当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  },
+  {
+    "clientId": "homeproxy",
+    "order": 28,
+    "name": "HomeProxy",
+    "aliases": [
+      "HomeProxy"
+    ],
+    "platforms": [
+      "OpenWrt"
+    ],
+    "platformsRaw": "OpenWrt/ImmortalWrt环境（具体固件需核实）",
+    "core": "sing-box",
+    "isClashEcosystem": false,
+    "isArchived": false,
+    "officialUrl": "https://github.com/immortalwrt/homeproxy",
+    "checkedAt": "2026-12-09",
+    "facts": "项目说明定位ImmortalWrt，明确ARM64/AMD64；不能将其描述为适配全部OpenWrt设备。",
+    "researchFocus": "sing-box路由代理、固件与架构",
+    "answerFirst": "HomeProxy是面向OpenWrt/ImmortalWrt环境（具体固件需核实）的网络配置与连接管理软件档案。本文重点研究sing-box路由代理、固件与架构，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明定位ImmortalWrt，明确ARM64/AMD64；不能将其描述为适配全部OpenWrt设备。",
+    "seoTitle": "HomeProxy下载与使用指南：sing-box路由代理、固件与架构",
+    "h1": "HomeProxy客户端详解：sing-box路由代理、固件与架构、安装条件与常见问题",
+    "metaDescription": "了解HomeProxy的官方入口、sing-box路由代理、固件与架构、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/homeproxy/",
+    "keywords": [
+      "HomeProxy",
+      "HomeProxy下载",
+      "HomeProxy官方入口",
+      "HomeProxy使用教程",
+      "HomeProxy订阅导入",
+      "HomeProxy配置格式",
+      "HomeProxy系统要求",
+      "HomeProxy版本更新",
+      "HomeProxy连接失败",
+      "HomeProxy兼容性",
+      "HomeProxy sing-box路由代理",
+      "HomeProxy 与 PassWall2 区别"
+    ],
+    "qas": [
+      {
+        "question": "所有OpenWrt路由器都支持HomeProxy吗？",
+        "answer": "不能保证。应检查固件分支、CPU架构、依赖包及项目支持范围，先备份再进行合法网络管理。"
+      },
+      {
+        "question": "HomeProxy官方下载入口在哪里？",
+        "answer": "本次核对的项目或产品页为https://github.com/immortalwrt/homeproxy。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+      },
+      {
+        "question": "HomeProxy能使用所有机场套餐吗？",
+        "answer": "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及HomeProxy当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+      }
+    ]
+  }
+]

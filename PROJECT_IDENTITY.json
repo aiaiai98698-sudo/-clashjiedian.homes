@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0.0",
+  "siteId": "clashjiedian-homes",
+  "domain": "https://clashjiedian.homes",
+  "hostname": "clashjiedian.homes",
+  "brandNameZh": "clash节点",
+  "brandNameEn": "",
+  "slogan": "看懂每一个节点，选好每一次连接。",
+  "subtitle": "Clash节点推荐、机场订阅、Mihomo技术百科与网络性能研究。",
+  "visualTheme": "Signal Atlas · 节点信号图鉴",
+  "language": "zh-CN",
+  "primaryBrandId": "guangsuyun",
+  "primaryBrandName": "光速云",
+  "featuredOrder": [
+    "guangsuyun",
+    "twilight",
+    "flycat",
+    "breezenet",
+    "dalaoyun",
+    "xingdaomeng",
+    "jilianyun",
+    "speedworld",
+    "invisible",
+    "u1s1",
+    "weitu",
+    "guangnianti",
+    "kuaili",
+    "ermaoyun",
+    "roxi"
+  ],
+  "homepageFixedPlanIds": [
+    "guangsuyun-jisuban",
+    "guangsuyun-liangziban",
+    "guangsuyun-qingliangban",
+    "guangsuyun-147-once"
+  ],
+  "affiliateDisclosure": "含推广链接，通过链接注册可能为本站带来佣金。",
+  "telegramHandle": "@XXFF555333",
+  "telegramUrl": "https://t.me/XXFF555333",
+  "watermark": "clash节点 · clashjiedian.homes",
+  "defaultIndexable": true,
+  "deployment": {
+    "primary": "apache",
+    "backup": "cloudflare-pages",
+    "distDir": "docs/.vitepress/dist"
+  },
+  "assets": {
+    "logo": "/brand/logo.svg",
+    "mark": "/brand/mark.svg",
+    "favicon": "/brand/favicon.svg",
+    "ogImage": "/og/clashjiedian-og.svg"
+  }
+}

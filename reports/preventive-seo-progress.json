@@ -1,0 +1,38 @@
+{
+  "auditVersion": "V2.0 (2026-12-10) — Post-Fix Retest Verified",
+  "projectId": "clashjiedian-homes",
+  "brandNameZh": "clash节点",
+  "intendedDomain": "https://clashjiedian.homes",
+  "baselineAuditedAt": "2026-12-15T14:35:00+08:00",
+  "retestVerifiedAt": "2026-12-15T14:43:31+08:00",
+  "mode": "baseline-audit -> authorized-local-remediation -> full-rebuild-and-independent-retest",
+  "environment": "local-vitepress-static-preview (INDEXABLE=false default, http://localhost:4173/) + verified INDEXABLE=true candidate build",
+  "baseline": {
+    "framework": "VitePress 1.6.4 + Vue 3.5.13 + TypeScript 5.7.2 + Pagefind 1.6.0 Extended",
+    "nodeVersionTarget": "22 (.node-version) / engines >=20",
+    "distHtmlPages": 145,
+    "e3PlaywrightRoutesSampled": 35,
+    "brandsCount": 34,
+    "clientsCount": 28,
+    "evidenceCount": 23
+  },
+  "baselineScore": {
+    "overallCoveragePct": 87.5,
+    "provisionalWeightedScore": 87.62,
+    "summaryCounts": { "PASS": 16, "FAIL": 1, "WARN": 4, "BLOCKED": 2, "NOT_RUN": 1, "N/A": 0 }
+  },
+  "postFixScore": {
+    "overallCoveragePct": 87.5,
+    "provisionalWeightedScore": 97.14,
+    "scoreNote": "仅代表本地可执行检查权重在修复复测后的工程健康得分（不代表 Google/Bing 官方评分、降权概率或排名预测）。",
+    "dimensions": {
+      "D1_CrawlIndexCanonical": { "weightPct": 25, "coveragePct": 83.33, "scorePct": 100.0 },
+      "D2_ContentIntentCompliance": { "weightPct": 20, "coveragePct": 100.0, "scorePct": 100.0 },
+      "D3_GeoAeoCompleteness": { "weightPct": 20, "coveragePct": 75.0, "scorePct": 100.0 },
+      "D4_EEATFactsEvidence": { "weightPct": 15, "coveragePct": 100.0, "scorePct": 83.33 },
+      "D5_HeadSchemaSerp": { "weightPct": 10, "coveragePct": 100.0, "scorePct": 100.0 },
+      "D6_MobilePerfSearchDeploy": { "weightPct": 10, "coveragePct": 66.67, "scorePct": 100.0 }
+    },
+    "summaryCounts": { "PASS": 20, "FAIL": 0, "WARN": 1, "BLOCKED": 2, "NOT_RUN": 1, "N/A": 0 }
+  }
+}

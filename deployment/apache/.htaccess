@@ -1,0 +1,36 @@
+# Apache .htaccess Candidate for clashjiedian.homes static dist/
+Options -Indexes +FollowSymLinks
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Enforce HTTPS and non-www canonical when behind TLS proxy/origin
+    RewriteCond %{HTTPS} !=on [OR]
+    RewriteCond %{HTTP_HOST} ^www\.clashjiedian\.homes$ [NC]
+    RewriteRule ^ https://clashjiedian.homes%{REQUEST_URI} [R=301,L]
+
+    # Do NOT rewrite missing routes to /index.html 200; let ErrorDocument 404 handle unknown paths!
+</IfModule>
+
+<IfModule mod_mime.c>
+    AddType application/javascript .js .mjs
+    AddType application/wasm .wasm
+    AddType image/svg+xml .svg
+    AddType application/xml .xml
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+
+    <Files "robots.txt">
+        Header set Cache-Control "public, max-age=300"
+    </Files>
+    <FilesMatch "^(sitemap\.xml|rss\.xml)$">
+        Header set Cache-Control "public, max-age=0, must-revalidate"
+    </FilesMatch>
+</IfModule>
